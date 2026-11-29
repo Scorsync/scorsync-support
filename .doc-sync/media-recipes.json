@@ -1,0 +1,334 @@
+{
+  "assets": {
+    "src/content/docs/judges/chair/images/getting-started-dashboard.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/chair/index.mdx",
+      "description": "Chair's Dashboard: athlete on the floor, Start Scoring and Open Flight, the panel list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/3/CH",
+        "goto /judge",
+        "wait role=link[name='Start Scoring']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1194,
+        "height": 575
+      },
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/runbook/images/chair-confirm-official.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/runbook/scorsync-cloud.mdx",
+      "description": "Chair's Flight review with the Confirm Flight A Trampoline official? dialog",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/CH",
+        "goto /judge",
+        "click role=link[name=/^Flight tra L5 F Demo/]",
+        "click role=button[name='Confirm official']",
+        "wait role=button[name='Yes, confirm official']",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/judges/chair/images/confirm-flight-official-sheet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/chair/confirm-flight-official.mdx",
+      "description": "The Confirm Flight A Trampoline official? dialog alone",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/CH",
+        "goto /judge",
+        "click role=link[name=/^Flight tra L5 F Demo/]",
+        "click role=button[name='Confirm official']",
+        "wait role=button[name='Yes, confirm official']",
+        "screenshot element=[aria-labelledby='official-confirm-title']"
+      ],
+      "crop": null,
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/judges/images/fix-a-score-sent.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/fix-a-score.mdx",
+      "description": "E1 after submitting 8.3: sent to the chair, with Revise score",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "click role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.5 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Submit Score']",
+        "wait text=sent to the chair",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1194,
+        "height": 430
+      },
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/judges/images/fix-a-score-change-mark.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/fix-a-score.mdx",
+      "description": "E1 revising: execution pad with Element 4 selected at -0.5, running score 8.3",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "click role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.5 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Submit Score']",
+        "wait text=sent to the chair",
+        "click role=button[name='Revise score']",
+        "click text=\"Element 4\"",
+        "wait text=Entering Element 4",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/judges/images/fix-a-score-resent.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/fix-a-score.mdx",
+      "description": "E1 after resubmitting 8.7: sent to the chair, replacing the earlier mark",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "click role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.5 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Submit Score']",
+        "wait text=sent to the chair",
+        "click role=button[name='Revise score']",
+        "click text=\"Element 4\"",
+        "wait text=Entering Element 4",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Submit Score']",
+        "wait text=replacing the earlier mark",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1194,
+        "height": 430
+      },
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-all-credentials.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
+      "description": "Judge assignments with the Print menu open: Assignment sheet and Credentials",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click role=button[name='Scorsync Demo Invitational']",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Print']",
+        "wait role=link[name='Credentials']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 240
+      },
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/scoring-table/images/sign-in-from-a-seat.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+      "description": "A selected filled seat on Judge assignments with Sign in and Replace",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click role=button[name='Scorsync Demo Invitational']",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name=/CH seat, Trampoline panel/]",
+        "wait role=button[name='Sign in']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 96,
+        "y": 380,
+        "width": 760,
+        "height": 310
+      },
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/host/before-meet-day/images/print-start-lists-print-menu.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+      "description": "The Print menu opened from Meet Builder Reports: Whole meet, then By session",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click role=button[name='Scorsync Demo Invitational']",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Reports \u25be']",
+        "click role=button[name='All printouts\u2026']",
+        "wait text=Whole meet",
+        "screenshot element=section.sc-printouts >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/help/images/tips-paper-backup.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/help/tips.mdx",
+      "description": "The Print menu opened from Meet Builder Reports: Whole meet, then By session",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click role=button[name='Scorsync Demo Invitational']",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Reports \u25be']",
+        "click role=button[name='All printouts\u2026']",
+        "wait text=Whole meet",
+        "screenshot element=section.sc-printouts >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/host/before-meet-day/images/print-start-lists-session-print.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+      "description": "Sessions page with the row's Print menu open: Start lists PDF, Score sheets PDF, Execution sheets PDF",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click role=button[name='Scorsync Demo Invitational']",
+        "goto /admin/sessions",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Print']",
+        "wait text=Score sheets PDF",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 64,
+        "y": 45,
+        "width": 1216,
+        "height": 440
+      },
+      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    }
+  }
+}
