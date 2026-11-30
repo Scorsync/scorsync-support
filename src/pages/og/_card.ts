@@ -53,8 +53,13 @@ const Logo = (height: number): CardNode => ({
   props: {
     width: Math.round((height * logo.width) / logo.height),
     height,
-    viewBox: `0 0 ${logo.width} ${logo.height}`,
-    children: logo.paths.map((d) => ({ type: "path", props: { d, fill: FOREGROUND } })),
+    viewBox: logo.viewBox,
+    children: logo.strokes.flatMap((g) =>
+      g.paths.map((d) => ({
+        type: "path",
+        props: { d, fill: "none", stroke: FOREGROUND, strokeWidth: g.width, strokeLinecap: "round", strokeLinejoin: "round" },
+      })),
+    ),
   },
 });
 
