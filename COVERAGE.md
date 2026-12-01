@@ -19,14 +19,14 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/` | Getting started as a host | Host | 56, 71 | 8 | yes | 0 |
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 1 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
-| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 12 | partly | 1 |
+| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 11 | partly | 1 |
 | `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 4 | yes | 0 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
 | `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 3 | yes | 0 |
 | `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 3 | yes | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | partly | 0 |
-| `/host/before-meet-day/go-live/` | Go live | Host | 71, 72 | 3 | partly | 0 |
+| `/host/before-meet-day/go-live/` | Go live | Host | 71, 72 | 4 | partly | 0 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
 | `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | yes | 0 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 5 | yes | 0 |
@@ -74,7 +74,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/help/faq/` | Frequently asked questions | Everyone | 7, 8, 14, 24, 27–29, 56, 70, 72, 99, 122, 124, 126 | 0 | partly | 0 |
 | `/help/tips/` | Things you might not know | Hosts, scoring table, chairs | 6, 52, 70, 78, 79, 102 | 5 | yes | 0 |
 
-**Totals:** 62 public pages, 223 screenshots, 15 open `:::review` callouts: hardware checks still pending (macOS prompts, Windows install, sleep, installing over an existing install), Desktop error reports wording, connecting from Scorsync Desktop, Scorsync Cloud sign-up on production, and scoring-policy questions from the Nov 21 refresh (host sign-off, keying a mark as host, the E-range override, the data-entry account confirming official, Foreign changes). Not checked in the app at all: 0 pages. Partly checked: 17 pages.
+**Totals:** 62 public pages, 222 screenshots, 15 open `:::review` callouts: hardware checks still pending (macOS prompts, Windows install, sleep, installing over an existing install), Desktop error reports wording, connecting from Scorsync Desktop, Scorsync Cloud sign-up on production, and scoring-policy questions from the Nov 21 refresh (host sign-off, keying a mark as host, the E-range override, the data-entry account confirming official, Foreign changes). Not checked in the app at all: 0 pages. Partly checked: 17 pages.
 
 ## Not documented, and why
 
