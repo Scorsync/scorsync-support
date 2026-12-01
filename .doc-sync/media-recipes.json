@@ -225,31 +225,33 @@
     "src/content/docs/scoring-table/images/sign-in-from-a-seat.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
-      "description": "A selected filled seat on Judge assignments with Sign in and Replace",
+      "description": "The ⋯ menu on Leora Slocum's CH seat: Sign in, Replace, Impersonate, Cover DD with CJP, Remove from seat",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
         "login_role": "admin",
-        "viewport": "1280x800",
+        "viewport": "1440x900",
         "device_scale_factor": 1,
         "color_scheme": "light"
       },
       "steps": [
         "goto /admin/meet-picker",
-        "click role=button[name='Scorsync Demo Invitational']",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name=/CH seat, Trampoline panel/]",
-        "wait role=button[name='Sign in']",
+        "wait role=button[name='Sign in a judge']",
+        "wait text=How will scores be entered?",
+        "click role=button[name='Actions for Leora Slocum, CH']",
+        "wait text=Remove from seat",
         "screenshot fullPage=false"
       ],
       "crop": {
         "x": 96,
         "y": 380,
-        "width": 760,
+        "width": 510,
         "height": 310
       },
-      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
     },
     "src/content/docs/host/before-meet-day/images/print-start-lists-print-menu.png": {
       "type": "screenshot",
@@ -268,8 +270,8 @@
         "click role=button[name='Scorsync Demo Invitational']",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Reports \u25be']",
-        "click role=button[name='All printouts\u2026']",
+        "click role=button[name='Reports ▾']",
+        "click role=button[name='All printouts…']",
         "wait text=Whole meet",
         "screenshot element=section.sc-printouts >> visible=true"
       ],
@@ -293,8 +295,8 @@
         "click role=button[name='Scorsync Demo Invitational']",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Reports \u25be']",
-        "click role=button[name='All printouts\u2026']",
+        "click role=button[name='Reports ▾']",
+        "click role=button[name='All printouts…']",
         "wait text=Whole meet",
         "screenshot element=section.sc-printouts >> visible=true"
       ],
@@ -329,6 +331,322 @@
         "height": 440
       },
       "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+    },
+    "src/content/docs/judges/images/score-when-wifi-drops-held.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/score-when-wifi-drops.mdx",
+      "description": "E1 tablet after Submit while offline: OFFLINE banner names the held score, button reads Queued — auto-submits on reconnect",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "click role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "offline",
+        "wait text=Keep scoring",
+        "click role=button[name=/Submit/]",
+        "wait text=saved on this device",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 100,
+        "width": 1194,
+        "height": 734
+      },
+      "last_updated_commit": "5b4c4f2b14ea1f48f11f9f8f4b51c561bbdfc6e7"
+    },
+    "src/content/docs/host/before-meet-day/images/go-live-cant-return-to-build.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
+      "description": "Command Center ⋯ › Return to Build… on a live meet that has scores: Can’t return to Build dialog",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "click role=button[name=/^More/]",
+        "click [data-testid=cmdbar-more-return-to-build] >> visible=true",
+        "wait [data-test=return-to-build-reset]",
+        "screenshot element=[data-test=return-to-build-modal] >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/print-start-lists-score-sheet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+      "description": "Page 1 of the session's Score sheets PDF: Flight A on Trampoline A, boxes in USAG sheet order (E1, E2, HD, ToF, DD, Total, ND, Score), chair signature line",
+      "generator": "playwright+pdftoppm",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/sessions",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Print']",
+        "wait text=Score sheets PDF",
+        "pdfshot link=a:has-text('Score sheets PDF') page=1 width=1210"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1210,
+        "height": 900
+      },
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-seat-own-devices.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Judge assignments with the How will scores be entered? card (Own tablets, Data entry, Mix) above the station cards. Run on a fresh build seed: closing the card is saved.",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in a judge']",
+        "wait text=How will scores be entered?",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-seat-fill-the-next.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Fill the next N at the right of the session tabs, hovered",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in a judge']",
+        "hover role=button[name=/^Fill the next/]",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-judge-assignments.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "After Fill the next: Trampoline E1 open, Seating Trampoline · E1 above the Judges list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in a judge']",
+        "click role=button[name=/^Fill the next/]",
+        "wait text=Seating",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-done.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Demo Session tab with N empty, and the seat ⋯ menu open with Remove from seat",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in a judge']",
+        "click role=button[name='Actions for Leora Slocum, CH']",
+        "wait text=Remove from seat",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-tab.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Judge assignments on the Demo Session tab (N empty) with its station cards; the scores card closed",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in a judge']",
+        "clickif role=button[name='Close'] >> visible=true",
+        "wait role=button[name='Own devices or data entry?']",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-panel-input.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
+      "description": "Double Mini station's Panel settings (gear) menu: Input with Own devices ticked and Data entry, then # Execution. Needs the scores card closed (run after build-your-meet-seat-session-tab).",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in a judge']",
+        "clickif role=button[name='Close'] >> visible=true",
+        "click role=button[name='Panel settings'] >> nth=1",
+        "wait text=# Execution >> visible=true",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 400,
+        "y": 236,
+        "width": 310,
+        "height": 400
+      },
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-seat-judges-menu.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Meet Builder side nav with Judges open: Assignments, Data entry judges, PINs",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Judges']",
+        "wait role=link[name='Assignments']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 88,
+        "width": 270,
+        "height": 320
+      },
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/host/before-meet-day/images/go-live-return-to-build.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
+      "description": "Command Center ⋯ › Return to Build… on a live meet with no scores: Return to Build? The schedule unlocks. Cancel / Yes, return to Build",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "clickif role=link[name='Confirm: Confirm the scoring method']",
+        "clickif role=button[name=/Confirm scoring method|Save and confirm/]",
+        "goto /meet-control/build-readiness",
+        "click role=button[name='Start meet']",
+        "click role=button[name='Yes, start meet']",
+        "wait networkidle",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "click role=button[name=/^More/]",
+        "click [data-testid=cmdbar-more-return-to-build] >> visible=true",
+        "wait [data-test=return-to-build-confirm]",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 540
+      },
+      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
     }
   }
 }
