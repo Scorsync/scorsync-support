@@ -1,0 +1,109 @@
+---
+/**
+ * Video hosted on DigitalOcean Spaces. `clip` = silent looping GIF-style loop;
+ * `walkthrough` = captioned video with controls.
+ * Wrapped in a <p> so spacing matches a markdown screenshot (`<p><img></p>`).
+ */
+interface Props {
+  slug: string;
+  version: string;
+  kind: "clip" | "walkthrough";
+  title: string;
+  width: number;
+  height: number;
+}
+
+const BASE = "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support";
+const { slug, version, kind, title, width, height } = Astro.props;
+const dir = `${BASE}/${slug}/${version}`;
+const src = `${dir}/${slug}.mp4`;
+const poster = `${dir}/poster.jpg`;
+const captions = `${dir}/captions.vtt`;
+---
+
+<p>
+  {
+    kind === "clip" ? (
+      <video
+        class="support-video"
+        data-support-clip
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="metadata"
+        poster={poster}
+        crossorigin="anonymous"
+        width={width}
+        height={height}
+        aria-label={title}
+        style={`aspect-ratio: ${width} / ${height}`}
+      >
+        <source src={src} type="video/mp4" />
+        <a href={src}>{title} (video)</a>
+      </video>
+    ) : (
+      <video
+        class="support-video"
+        controls
+        playsinline
+        preload="metadata"
+        poster={poster}
+        crossorigin="anonymous"
+        width={width}
+        height={height}
+        aria-label={title}
+        style={`aspect-ratio: ${width} / ${height}`}
+      >
+        <source src={src} type="video/mp4" />
+        <track kind="captions" srclang="en" label="English" src={captions} default />
+        <a href={src}>{title} (video)</a>
+      </video>
+    )
+  }
+</p>
+
+<style is:global>
+  /* Same box as a content screenshot: block, fluid, 0.25rem radius (the
+     image-zoom trigger's radius), no border. Browser-default colours, so
+     light and dark both follow the page. */
+  video.support-video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.25rem;
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    if (window.__supportVideoInit) return;
+    window.__supportVideoInit = true;
+    const run = () => {
+      const clips = document.querySelectorAll("video[data-support-clip]");
+      if (!clips.length) return;
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+      const apply = () => {
+        clips.forEach((v) => {
+          if (reduce.matches) {
+            v.pause();
+            v.setAttribute("controls", "");
+          } else {
+            v.removeAttribute("controls");
+          }
+        });
+      };
+      apply();
+      reduce.addEventListener("change", apply);
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(({ target, isIntersecting }) => {
+          if (!isIntersecting || reduce.matches) target.pause();
+          else target.play().catch(() => {});
+        });
+      });
+      clips.forEach((v) => io.observe(v));
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+    else run();
+  })();
+</script>

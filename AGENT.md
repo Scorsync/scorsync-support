@@ -14,6 +14,20 @@
 
 Astro-based docs. The `nimbus-docs` package handles content schemas, sidebar/TOC, MDX→markdown, build hooks, and the `nimbus-docs` CLI. Install dependencies first, then run it as `npx @cloudflare/nimbus-docs <command>`: npx uses the project's installed version. Before an install, npx fetches the latest release instead, which may differ from the site's version and give different results. The scoped name keeps npx from fetching the unrelated `nimbus-docs` package. Everything in `src/` is yours to edit.
 
+## Videos
+
+Videos live on DigitalOcean Spaces, not in the repo. Embed with the `@/` alias (tsconfig `paths`):
+
+```mdx
+import SupportVideo from '@/components/SupportVideo.astro';
+
+<SupportVideo slug="create-a-meet" version="v3" kind="clip" title="Creating a meet" width={1280} height={720} />
+```
+
+`kind="clip"` loops silently (pauses off screen and under reduced motion); `kind="walkthrough"` has controls and captions. Files: `<base>/<slug>/<version>/{<slug>.mp4,poster.jpg,captions.vtt}`.
+
+Video PRs are machine-made: branch `media/*`, changing only `.doc-sync/media/` and adding `import SupportVideo` / single-line `<SupportVideo />` lines in `.mdx` pages. CI auto-merges them once the build passes, after `.github/scripts/media-pr-guard.sh` accepts the diff. Any other change in a `media/*` PR fails the guard; do not mix prose edits into one.
+
 ## File layout
 
 ```
