@@ -15,7 +15,8 @@ while IFS= read -r f; do
     .doc-sync/media/*) continue ;;
     src/content/docs/*.mdx)
       while IFS= read -r line; do
-        case "$line" in '+++'*|'---'*) continue ;; esac
+        # file headers only: a removed body line can also start with "---" (frontmatter)
+        [[ "$line" =~ ^(\+\+\+|---)\ (a/|b/|/dev/null) ]] && continue
         case "$line" in [+-]*) ;; *) continue ;; esac
         body="${line:1}"
         [[ "$body" =~ ^[[:space:]]*$ ]] && continue

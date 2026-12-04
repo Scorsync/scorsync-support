@@ -6,7 +6,7 @@ tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
 cd "$tmp"
 git init -q -b main . && git config user.email t@t && git config user.name t
 mkdir -p src/content/docs .doc-sync/media
-printf '# Page\n\nText\n' > src/content/docs/a.mdx
+printf -- '---\ntitle: A\n---\n\n# Page\n\nText\n' > src/content/docs/a.mdx
 echo x > other.txt
 git add -A && git commit -qm base
 git update-ref refs/remotes/origin/main HEAD
@@ -34,5 +34,8 @@ echo changed > other.txt; commit; expect "other file fails" 1
 printf 'import SupportVideo from "x";\n' > src/content/docs/new.txt; commit; expect "non-mdx doc file fails" 1
 
 sed -i.bak 's/Text/Texty/' src/content/docs/a.mdx; rm -f src/content/docs/a.mdx.bak; commit; expect "modified existing line fails" 1
+
+# a removed body line that starts with "---" (frontmatter fence) is not a diff header
+sed -i.bak '1d' src/content/docs/a.mdx; rm -f src/content/docs/a.mdx.bak; commit; expect "removed frontmatter fence fails" 1
 
 exit $fails
