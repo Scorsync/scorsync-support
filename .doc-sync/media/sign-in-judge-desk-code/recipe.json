@@ -8,20 +8,59 @@
   "viewport": "1280x800",
   "scale": 2,
   "setup": [
-    { "goto": "/dev-login/admin" },
-    { "goto": "/admin/meet-picker" },
-    { "click": "role=button[name='Scorsync Demo Invitational' s]" },
-    { "goto": "/meet-control/stations" }
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/stations"
+    }
   ],
   "steps": [
-    { "pause": 600, "checkpoint": "stations" },
-    { "click": "role=link[name='Sign in someone']", "checkpoint": "desk" },
-    { "type": "role=searchbox[name='Judge name, seat code or station']", "text": "Sarah", "hold": 500 },
-    { "click": "role=dialog >> text=Sarah Chen", "zoom": 1.35, "hold": 2600, "checkpoint": "code" },
-    { "click": "role=button[name='Next judge']", "zoom": 1, "hold": 1200, "checkpoint": "next" }
+    {
+      "pause": 600,
+      "checkpoint": "stations"
+    },
+    {
+      "click": "role=link[name='Sign in someone']",
+      "checkpoint": "desk"
+    },
+    {
+      "type": "role=searchbox[name='Judge name, seat code or station']",
+      "text": "Sarah",
+      "hold": 500
+    },
+    {
+      "click": "role=dialog >> text=Sarah Chen",
+      "zoom": 1.35,
+      "hold": 2600,
+      "checkpoint": "code"
+    },
+    {
+      "click": "role=button[name='Next judge']",
+      "zoom": 1,
+      "hold": 1200,
+      "checkpoint": "next"
+    }
   ],
   "style": "[data-testid=sign-in-code-qr] svg, [data-testid=sign-in-code-fallback] .sc-text--mono, [data-testid=sign-in-code-url] { filter: blur(7px); }",
-  "mask": ["[data-testid=sign-in-code]"],
-  "text_mask": ["\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?", "\\d{3} ?\\d{3}", "\\b\\d{5}\\b", "Code( \\d){6}"],
+  "mask": [
+    "[data-testid=sign-in-code]",
+    "text=/\\d+ devices? connected/",
+    "[data-testid=sign-in-code-qr]",
+    "[data-testid=sign-in-code-fallback]"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\d{3} ?\\d{3}",
+    "\\b\\d{5}\\b",
+    "Code( \\d){6}",
+    "\\d+ devices? connected"
+  ],
   "end_hold": 800
 }
