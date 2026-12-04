@@ -31,3 +31,26 @@ jobs:
       - run: npx nimbus-docs check
       - run: npx astro check
       - run: npm run build
+
+  automerge:
+    name: Auto-merge media PR
+    needs: build
+    if: >-
+      github.event_name == 'pull_request' &&
+      startsWith(github.head_ref, 'media/') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: bash .github/scripts/media-pr-guard.sh "$BASE"
+        env:
+          BASE: ${{ github.base_ref }}
+      - run: gh pr merge ${{ github.event.pull_request.number }} --squash --delete-branch
+        env:
+          GH_TOKEN: ${{ github.token }}
