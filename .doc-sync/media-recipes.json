@@ -196,7 +196,7 @@
     "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-all-credentials.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
-      "description": "Judge assignments with the Print menu open: Assignment sheet and Credentials",
+      "description": "Judges › Panels with the Print menu open at the top right: Assignment sheet and Credentials",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -207,11 +207,12 @@
       },
       "steps": [
         "goto /admin/meet-picker",
-        "click role=button[name='Scorsync Demo Invitational']",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in…']",
         "click role=button[name='Print']",
-        "wait role=link[name='Credentials']",
+        "wait text=Credentials >> visible=true",
         "screenshot fullPage=false"
       ],
       "crop": {
@@ -220,12 +221,12 @@
         "width": 1280,
         "height": 240
       },
-      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
     },
     "src/content/docs/scoring-table/images/sign-in-from-a-seat.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
-      "description": "The ⋯ menu on Leora Slocum's CH seat: Sign in, Replace, Impersonate, Cover DD with CJP, Remove from seat",
+      "description": "The ⋯ menu on Leora Slocum's CH seat: Sign in, New PIN, Replace, Impersonate, Cover DD with CJP, Remove from seat",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -239,19 +240,18 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
-        "wait text=How will scores be entered?",
+        "wait role=button[name='Sign in…']",
         "click role=button[name='Actions for Leora Slocum, CH']",
         "wait text=Remove from seat",
         "screenshot fullPage=false"
       ],
       "crop": {
         "x": 96,
-        "y": 380,
+        "y": 430,
         "width": 510,
-        "height": 310
+        "height": 345
       },
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
     },
     "src/content/docs/host/before-meet-day/images/print-start-lists-print-menu.png": {
       "type": "screenshot",
@@ -504,7 +504,7 @@
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-done.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
-      "description": "Demo Session tab with N empty, and the seat ⋯ menu open with Remove from seat",
+      "description": "Judges with the ⋯ menu open on Leora Slocum's CH seat: Sign in, New PIN, Replace, Impersonate, Cover DD with CJP, Remove from seat",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -518,13 +518,13 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
+        "wait role=button[name='Sign in…']",
         "click role=button[name='Actions for Leora Slocum, CH']",
         "wait text=Remove from seat",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-tab.png": {
       "type": "screenshot",
@@ -585,7 +585,7 @@
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-judges-menu.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
-      "description": "Meet Builder side nav with Judges open: Assignments, Data entry judges, PINs",
+      "description": "Meet Builder list on the left with Judges selected, and the Judges page title with Panels and People",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -599,17 +599,18 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Judges']",
-        "wait role=link[name='Assignments']",
+        "click role=link[name='Judges']",
+        "wait role=button[name='Sign in…']",
+        "wait networkidle",
         "screenshot fullPage=false"
       ],
       "crop": {
         "x": 0,
-        "y": 88,
-        "width": 270,
-        "height": 320
+        "y": 44,
+        "width": 560,
+        "height": 300
       },
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
     },
     "src/content/docs/host/before-meet-day/images/go-live-return-to-build.png": {
       "type": "screenshot",
@@ -647,6 +648,345 @@
         "height": 540
       },
       "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+    },
+    "src/content/docs/scoring-table/images/getting-started-run-labelled.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/index.mdx",
+      "description": "Command Center Floor › Schedule with 8 numbered labels: meet name, Meet Builder/Command Center, clock, left list, Schedule/To-Do + search, panel name, ⋯ menu, latest scores strip",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control",
+        "clickif role=button[name='Not now']",
+        "wait role=button[name='Trampoline A']",
+        "wait networkidle",
+        "eval const F=(t,sel='a,button')=>[...document.querySelectorAll(sel)].find(e=>e.offsetParent!==null&&((e.getAttribute('aria-label')||'').startsWith(t)||e.innerText.trim().startsWith(t)));const B=(e,n,dx=0,dy=0,side='right')=>{const r=e.getBoundingClientRect();const b=document.createElement('div');b.textContent=n;Object.assign(b.style,{position:'fixed',left:((side==='left'?r.left:r.right)+dx-11)+'px',top:(r.top+dy-11)+'px',width:'22px',height:'22px',borderRadius:'50%',background:'#d4111e',color:'#fff',font:'700 13px/22px system-ui,sans-serif',textAlign:'center',zIndex:99999,boxShadow:'0 0 0 2px #fff'});document.body.appendChild(b);};B(F('LIVE'),1,2,4);B(F('Command Center','a'),2,12,4);B([...document.querySelectorAll('button')].find(e=>/\\d:\\d\\d:\\d\\d/.test(e.innerText)),3,6,4);B(F('Floor','a'),4,-4,6);B(F('To-Do','a'),5,12,4);B(F('Trampoline A','button'),6,118,4,'left');B(F('More','button'),7,2,4);B(F('Pause latest scores','button'),8,-222,2,'left');",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/help/images/tips-run-triage-view.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/help/tips.mdx",
+      "description": "Command Center in the To-Do view: The floor table of panels and the Needs you list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control",
+        "clickif role=button[name='Not now']",
+        "click role=link[name=/^To-Do/]",
+        "wait text=Needs you",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 700
+      },
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/scoring-table/images/open-a-station-stations.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/open-a-station.mdx",
+      "description": "Command Center › Stations: Station codes cards (Athlete check-in, Flight staging, Awards desk, Announcer) with Show QR, then Judge panels, Data entry and Scoreboard",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "wait text=Station codes",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 64,
+        "y": 44,
+        "width": 1216,
+        "height": 312
+      },
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/scoring-table/images/sign-in-a-judge-search.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+      "description": "Who's at the desk? with Sarah typed: Sarah Chen, Trampoline E1",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Sign in…']",
+        "wait [placeholder='Name, seat code or station']",
+        "fill [placeholder='Name, seat code or station'] value=Sarah",
+        "wait text=Trampoline E1",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/scoring-table/images/desk-code-window.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+      "description": "Sarah Chen's sign-in card: Now line, address, 6-digit code, QR, Fallback email and PIN (PIN and QR blurred, address shown as Desktop's scorsync.local:8000)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Sign in Sarah Chen']",
+        "wait text=Fallback",
+        "wait networkidle",
+        "eval (()=>{const d=[...document.querySelectorAll('.fi-modal-window, [role=dialog]')].find(e=>e.offsetParent!==null)||document;const w=document.createTreeWalker(d,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.nodeValue.includes('doc-sync.test'))n.nodeValue=n.nodeValue.replace('doc-sync.test','scorsync.local:8000');}d.querySelectorAll('strong,b,span,code').forEach(e=>{if(/^\\s*\\d{5}\\s*$/.test(e.textContent))e.style.filter='blur(5px)'});d.querySelectorAll('svg').forEach(s=>{if(s.getBoundingClientRect().width>150)s.style.filter='blur(6px)'});})()",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/scoring-table/images/replace-a-judge-replace-window.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/replace-a-judge.mdx",
+      "description": "Replace judge window from a seat's ⋯ menu on Command Center › Judges: Replacement judge, Reason (optional), Submit",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/judge-assignments-page",
+        "click role=button[name='Actions for Leora Slocum, CH']",
+        "click [popover]:popover-open >> text=Replace",
+        "wait text=Replacement judge",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 256,
+        "y": 128,
+        "width": 928,
+        "height": 389
+      },
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/scoring-table/images/show-or-reset-a-pin-people.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/show-or-reset-a-pin.mdx",
+      "description": "Judges › People: filter chips, one row per judge with Today seats, Status, PIN (blurred), Sign in and ⋯",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page?view=people",
+        "clickif role=button[name='Close checklist']",
+        "wait text=Not signed in",
+        "wait networkidle",
+        "eval document.querySelectorAll('[data-ja=person-pin] .sc-text--mono').forEach(e=>e.style.filter='blur(5px)')",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 64,
+        "y": 44,
+        "width": 1376,
+        "height": 470
+      },
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/host/images/getting-started-cohost-manage.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Meet Builder selected at the top, Settings in the list on the left, and the Settings list: Meet info … Co-hosts, Reset or delete",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "wait role=link[name='Co-hosts']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/host/images/getting-started-cohost-meet-setup.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Settings › Co-hosts: Hosts list, empty Co-hosts list, Invite co-host",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Co-hosts']",
+        "wait role=button[name='Invite co-host']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/host/before-meet-day/images/invite-a-co-host-drawer.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/invite-a-co-host.mdx",
+      "description": "Settings › Co-hosts: Hosts list, empty Co-hosts list, Invite co-host",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Co-hosts']",
+        "wait role=button[name='Invite co-host']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/scoring-table/images/open-a-station-active.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/open-a-station.mdx",
+      "description": "Announcer card under Station codes after the station was opened: Active, its code, Show QR, Open here, New code, Revoke",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "wait text=Station codes",
+        "clickif role=button[name='Show QR'] >> nth=3",
+        "clickif role=button[name='Done']",
+        "wait [data-testid=station-code-announcer]",
+        "redeem [data-testid=station-code-announcer]",
+        "goto /meet-control/stations",
+        "wait [data-testid=station-row-announcer] >> text=Opened",
+        "screenshot element=[data-testid=station-row-announcer]"
+      ],
+      "crop": null,
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-data-entry-cards.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
+      "description": "Judges › People with the Print menu open: Judge cards and Data entry cards (after Add person › Data entry person added Jamie Lane)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page?view=people",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Add person']",
+        "click text=Data entry person >> visible=true",
+        "wait text=Add a data entry person",
+        "fill role=dialog >> role=textbox[name=/Name/] value=Jamie Lane",
+        "fill role=dialog >> role=textbox[name=/Email/] value=jamie.lane@example.com",
+        "click role=button[name='Create login']",
+        "wait text=Jamie Lane >> visible=true",
+        "clickif role=button[name='Close'] >> visible=true",
+        "press Escape",
+        "click role=button[name='Print']",
+        "wait text=Data entry cards >> visible=true",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 260
+      },
+      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
     }
   }
 }

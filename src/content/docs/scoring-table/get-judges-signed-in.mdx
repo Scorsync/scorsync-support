@@ -15,13 +15,13 @@ There are four ways in all, and they end in the same place. The screenshots come
 | -- | -- | -- |
 | [A desk code](#a-desk-code) | The judge is standing at the table | Any tablet with a browser |
 | [Email and PIN](#email-and-pin) | The judge has their sign-in sheet | Any tablet with a browser |
-| [A sign-in QR](#a-sign-in-qr) | The tablet has a camera | A camera |
+| [A sign-in QR](#a-sign-in-qr) | The judge is at the table and the tablet has a camera | A camera |
 | [The chair's panel sign-in](/judges/chair/sign-in-your-panel/) | The whole panel arrives at once | A camera, or a short code |
 
 ## Before you start
 
 - You're signed in to Meet Control as the host or a scoring table operator.
-- Judges are seated on the panel (Command Center → **Judges**, or Meet Builder → **Judges** → **Assignments**).
+- Judges are seated on the panel (Command Center → **Judges**, or Meet Builder → **Judges**).
 - Each judge's tablet is on the scoring Wi-Fi and can open the judges' address. See [Set up Scorsync Desktop and the venue network](/offline-host/set-up-the-venue-network/).
 
 ## A desk code
@@ -30,17 +30,17 @@ There are four ways in all, and they end in the same place. The screenshots come
 
 1. In the Command Center, select **Stations** in the list on the left.
 
-2. On the **Judge panels** card, select **Sign in someone**. Judge assignments opens on "Who's at the desk?". (Already on Judge assignments? Select **Sign in a judge**, or select **⋯** on the judge's seat, then **Sign in**, and go to step 4.)
+2. On the **Judge panels** card, select **Sign in someone**. **Judges** opens on "Who's at the desk?". (Already on **Judges**? Select **Sign in…** at the top right. Or select **Sign in** on the judge's seat, or **⋯** on the seat, then **Sign in**, and go to step 4.)
 
-   ![The ⋯ menu on a seat on Judge assignments, with Sign in at the top](./images/sign-in-from-a-seat.png)
+   ![The ⋯ menu on a seat on Judges: Sign in, New PIN, Replace, Impersonate, Cover DD with CJP and Remove from seat](./images/sign-in-from-a-seat.png)
 
 3. Type the judge's name or seat code, then select the judge in the list.
 
-   ![The "Who's at the desk?" search, with Diane Holloway, Trampoline CH, found](./images/sign-in-a-judge-search.png)
+   ![The "Who's at the desk?" search, with Sarah typed and Sarah Chen, Trampoline E1, found](./images/sign-in-a-judge-search.png)
 
-4. Read the judge the address after **Go to** and the six-digit code. The code works once and lasts 10 minutes. It signs the judge in to this meet only: for another meet, give them a new code. A host, meet referee or staff account gets no code: the window says "… signs in with their own email and password" (or PIN), with the address and a QR code to scan.
+4. Read the judge the address and the six-digit code. The line above them says which seat the judge is in now (**Now:**). The code works once and lasts 10 minutes. It signs the judge in to this meet only: for another meet, give them a new code. A host, meet referee or staff account gets no code: the window says "… signs in with their own email and password" (or PIN), with the address and a QR code to scan.
 
-   ![The desk code window for Diane Holloway: go to scorsync.local\:8000/go and enter 202 001](./images/desk-code-window.png)
+   ![The sign-in window for Sarah Chen: Now: Demo Session · Trampoline E1, the address scorsync.local\:8000/go, a six-digit code with Copy, a QR code, and the Fallback email and PIN. The QR code and PIN are blurred in this picture](./images/desk-code-window.png)
 
 5. On the judge's tablet, open that address, type the code under **Sign-in code**, and select **Sign in**.
 
@@ -56,7 +56,7 @@ There are four ways in all, and they end in the same place. The screenshots come
 
 <Steps>
 
-1. Find the judge's sign-in email and PIN. They're on the **Fallback** line of the desk code window (steps 1–4 above), and on the Judge credentials page (Meet Builder → **Judges** → **PINs**).
+1. Find the judge's sign-in email and PIN. They're on the **Fallback** line of the sign-in window (steps 1–4 above). The PIN is also in the **PIN** column of **Judges** → **People**.
 
 2. On the judge's tablet, open the judges' address. The tablet shows **Log in to Scorsync**.
 
@@ -73,20 +73,18 @@ Judges added from a pasted list get a made-up email such as `official.9920001@ju
 :::
 
 :::caution
-The Judge credentials page shows every judge's PIN at once. Keep that screen turned away from the room.
+**Judges** → **People** shows every judge's PIN at once. Keep that screen turned away from the room.
 :::
 
 ## A sign-in QR
 
 <Steps>
 
-1. In Meet Builder, select **Judges**, then **PINs**. The Judge credentials page opens.
+1. Open the judge's sign-in window, as in steps 1–3 of [A desk code](#a-desk-code).
 
-2. On the judge's row, select **Sign-in QR**. It works once, and lasts 5 minutes.
+2. Select **Show to judge** to show the code and QR code full screen, or turn your screen to the judge. The QR code works once, and lasts 10 minutes, like the code.
 
-   ![The "Sign-in QR for Wade Corrigan" window over the credentials list. The QR code and PINs are blurred in this picture](./images/sign-in-qr-window.png)
-
-3. Ask the judge to scan the code with the camera of the tablet they'll judge on.
+3. Ask the judge to scan the QR code with the camera of the tablet they'll judge on.
 
 4. Check that the tablet opens the judge's **Dashboard**, then select **Done**.
 
@@ -147,20 +145,16 @@ The sentence on the difficulty judge's penalties in routine 1 is new (SCO-2191).
 
 ## If something goes wrong
 
-- **"That code didn't work. Check the digits, or ask the meet host for a new one."** The desk code was mistyped, already used or more than 10 minutes old. Select **New code** in the desk code window and try again.
+- **"That code didn't work. Check the digits, or ask the meet host for a new one."** The desk code was mistyped, already used or more than 10 minutes old. Select **New code** in the sign-in window and try again. The QR code works the same way.
 
   ![The tablet's Sign in with a code page with "That code didn't work. Check the digits, or ask the meet host for a new one."](./images/tablet-go-code-refused.png)
 
-- **"That email and password or PIN do not match."** Check the email and PIN on the Fallback line or on the Judge credentials page, and type them again. If it still fails, use a desk code instead.
+- **"That email and password or PIN do not match."** Check the email and PIN on the Fallback line or in **Judges** → **People**, and type them again. If it still fails, use a desk code instead.
 
   ![Log in to Scorsync with "That email and password or PIN do not match. Check them and try again."](./images/tablet-pin-refused.png)
 
-- **"QR code already used."** Each sign-in QR works once. Select **Sign-in QR** again for a fresh one.
-
-  ![Log in to Scorsync with "QR code already used. Ask for a fresh code, or sign in with your email and PIN."](./images/tablet-qr-already-used.png)
-
 - **"This page takes the 6-digit code. A code with letters is a panel code."** The judge typed the chair's panel code. Select **Use this code on Panel sign-in** under the message.
-- **You're a co-host, and a judge isn't in the "Who's at the desk?" list or has no Sign-in QR.** The judge also works another meet of this organization, so their sign-in belongs to the organization. Ask the organization's host for it, or have the chair sign the judge in with [panel sign-in](/judges/chair/sign-in-your-panel/).
+- **You're a co-host, and a judge isn't in the "Who's at the desk?" list.** The judge also works another meet of this organization, so their sign-in belongs to the organization. Ask the organization's host for it, or have the chair sign the judge in with [panel sign-in](/judges/chair/sign-in-your-panel/).
 - **The QR code opens nothing, or "can't find the server"** (Scorsync Desktop). Check the tablet is on the scoring Wi-Fi. QR codes hold the laptop's number address (the one after **Or** in the Scorsync menu), so a code printed before the laptop's address changed no longer works. Show a fresh QR code, or sign in with a desk code.
 - **A tablet can't open Scorsync** (Scorsync Cloud). Check the tablet has internet: it can open another website. Then sign the judge in with a desk code.
 - **"Level 8 maximum DD is 6.0. 6.0 will be stored."** The difficulty judge typed a total above the level's maximum. Their tablet says so as they type, and the button reads **Use 6.0**. Check the total against the paper. If it's right, select **Use 6.0**. The chair sees the same warning when they type a DD on the difficulty card.
