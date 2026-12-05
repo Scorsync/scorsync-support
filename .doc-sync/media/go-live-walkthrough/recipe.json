@@ -1,0 +1,115 @@
+{
+  "slug": "go-live-walkthrough",
+  "kind": "walkthrough",
+  "title": "Go live on meet morning",
+  "page": "src/content/docs/host/before-meet-day/go-live.mdx",
+  "anchor": "## Go live",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Command Center shows Start meet at the top right.",
+      "pause": 1200,
+      "checkpoint": "command-center"
+    },
+    {
+      "click": "role=link[name^='Start meet \u00b7']",
+      "caption": "If it reads Start meet \u00b7 1 to fix, select it.",
+      "zoom": 1.6,
+      "hold": 400
+    },
+    {
+      "caption": "Ready to start? opens. It lists what to fix.",
+      "pause": 1400,
+      "zoom": 1,
+      "checkpoint": "ready-to-start"
+    },
+    {
+      "click": "role=link[name='Confirm: Confirm the scoring method']",
+      "caption": "Select Confirm or Open next to each row that needs it.",
+      "zoom": 1.4,
+      "hold": 900,
+      "checkpoint": "scoring"
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "caption": "Check the scoring method.",
+      "zoom": 1.5,
+      "hold": 700
+    },
+    {
+      "click": "role=button[name='Confirm scoring method']",
+      "caption": "Select Confirm scoring method.",
+      "zoom": 1.5,
+      "hold": 1000,
+      "checkpoint": "confirmed"
+    },
+    {
+      "click": "role=link[name='Command Center']",
+      "caption": "Select Command Center to come back.",
+      "zoom": 1,
+      "hold": 900,
+      "checkpoint": "ready"
+    },
+    {
+      "click": "role=button[name='Start meet']",
+      "caption": "Select Start meet.",
+      "zoom": 1.6,
+      "hold": 1400,
+      "checkpoint": "start-confirm"
+    },
+    {
+      "click": "role=button[name='Yes, start meet']",
+      "caption": "Check the question, then select Yes, start meet.",
+      "zoom": 1.6,
+      "hold": 600,
+      "checkpoint": "live"
+    },
+    {
+      "caption": "Live shows next to the meet name. Each session starts at its first score.",
+      "pause": 1800,
+      "zoom": 1
+    },
+    {
+      "click": "role=button[name='Live. Leave live mode']",
+      "caption": "To go back before the first score, select Live.",
+      "zoom": 1.6,
+      "hold": 1400,
+      "checkpoint": "leave-live"
+    },
+    {
+      "click": "role=button[name='Back to setup']",
+      "caption": "Select Back to setup. After the first score, you cannot go back.",
+      "zoom": 1,
+      "hold": 1500,
+      "checkpoint": "back-to-build"
+    }
+  ],
+  "mask": [
+    "role=status[name='Meet status']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "[A-Z][a-z]{2} \\d{1,2}, \\d{4}"
+  ],
+  "end_hold": 1200
+}
