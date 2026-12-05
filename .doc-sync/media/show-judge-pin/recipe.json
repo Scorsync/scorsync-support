@@ -1,0 +1,33 @@
+{
+  "slug": "show-judge-pin",
+  "kind": "clip",
+  "title": "Show a judge's PIN from the panel drawer",
+  "page": "src/content/docs/scoring-table/show-or-reset-a-pin.mdx",
+  "anchor": "## Show a PIN",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "[data-testid='pin-reveal-email'], [data-testid='pin-reveal-pin'] { filter: blur(7px) }",
+  "setup": [
+    { "goto": "/dev-login/admin" },
+    { "goto": "/admin/meet-picker" },
+    { "click": "role=button[name='Scorsync Demo Invitational' s]" },
+    { "goto": "/meet-control/run" },
+    { "click": "role=button[name='Close checklist']", "optional": true },
+    { "click": "role=button[name='Not now']", "optional": true }
+  ],
+  "steps": [
+    { "pause": 500, "checkpoint": "schedule" },
+    { "click": "role=button[name='Trampoline A']", "zoom": 1.5, "hold": 700, "checkpoint": "panel-drawer" },
+    { "scroll": "role=region[name='Panel seats']", "zoom": 1, "hold": 700, "checkpoint": "panel-seats" },
+    { "click": "role=region[name='Panel seats'] >> role=button[name='Show PIN'] >> nth=0", "zoom": 1.5, "hold": 2000, "checkpoint": "pin-shown" }
+  ],
+  "mask": ["[data-testid='meet-clock']"],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+"
+  ],
+  "end_hold": 800
+}

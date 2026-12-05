@@ -1,0 +1,60 @@
+{
+  "slug": "show-judge-pin",
+  "history": [],
+  "kind": "clip",
+  "title": "Show a judge's PIN from the panel drawer",
+  "page": "src/content/docs/scoring-table/show-or-reset-a-pin.mdx",
+  "anchor": "## Show a PIN",
+  "current": {
+    "version": "v202612051402",
+    "reason": "new",
+    "recorded_at": "2026-12-05T14:04:26Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612051402/show-judge-pin.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612051402/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 12.624,
+    "bytes": 761325,
+    "sha256": "9373bef68593c0eaedba9a2869737feb6e8c2429a45d72151051d4f3679b84f6",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "38148b2d587bda52880f52e4fb41075b4dffb677",
+      "version": "v1.1.22",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "video": "support-show-judge-pin",
+      "render": "2026-12-05T14-04-01-336Z-1280x800.mp4"
+    },
+    "docs_base_sha": "5eccb8c8b355c8b681ae599915ce34f91cd59fe9",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 367,
+      "checkpoints": [
+        "schedule",
+        "panel-drawer",
+        "panel-seats",
+        "pin-shown"
+      ],
+      "recorded_seconds": 13.12
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/show-judge-pin/v202612051402/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
