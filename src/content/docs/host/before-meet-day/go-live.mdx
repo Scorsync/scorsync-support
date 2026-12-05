@@ -47,40 +47,42 @@ Amber rows on **Ready to go live?**, such as entries not in a flight or empty ju
 
 | What happens | Can you undo it? |
 | -- | -- |
-| The meet is live: every score from now on is real | Only until the first score. See [Go back to Build](#go-back-to-build). |
+| The meet is live: every score from now on is real | Only until a division is official. After the first score, going back deletes the scores. See [Go back to Build](#go-back-to-build). |
 | The schedule locks | Yes. You can [unlock it](/host/before-meet-day/lock-the-schedule/#unlock-it), but you rarely need to: athletes stay editable and movable while it's locked. |
 | A publishing meet sends its schedule to scorsync.com | No. It stays there, even if you go back to Build. |
 
-:::caution[After the first score, there's no way back]
-You can return the meet to Build only until the first score is saved. After that, **Return to Build…** says "Can’t return to Build". Only **Reset meet…** returns the meet to Build, and it deletes every score.
+:::caution[Once a division is official, there's no easy way back]
+Once a division is official, **Live** no longer offers **Back to setup**, and **Return to Build…** says "Can’t return to Build". Only **Reset meet…** returns the meet to Build, and it deletes every score.
 :::
 
 ## Go back to Build
 
-Use this if you went live too early, or need to change the schedule before anyone has scored.
+Use this if you went live too early, or need to change the schedule before the competition has really started.
 
 <Steps>
 
-1. In Command Center, select **⋯** at the top right.
+1. In Command Center, select **Live** at the top.
 
-2. Select **Return to Build…**.
+2. Read **Leave live mode?**. "No scores yet. The schedule unlocks." means nothing is deleted. "Deletes N scores and their results." means every score so far is deleted.
 
-3. When it asks "Return to Build? The schedule unlocks.", select **Yes, return to Build**.
+   ![Command Center with Live selected and "Leave live mode? No scores yet. The schedule unlocks." with Cancel and Back to setup](./images/go-live-return-to-build.png)
 
-   ![Command Center with the dialog "Return to Build? The schedule unlocks." and Cancel and Yes, return to Build](./images/go-live-return-to-build.png)
+3. Select **Back to setup**.
 
-4. Check for "Back in Build" and "The schedule is unlocked. Edit it, then start the meet again." Make your changes, then go live again.
+4. Check that the top bar shows **Rehearse** and **Start meet** again. Make your changes, then start the meet again.
 
 </Steps>
+
+If the top bar has no **Live** button, a division is already official. Select **⋯** at the top right, then **Return to Build…**. See [If something goes wrong](#if-something-goes-wrong).
 
 ## If something goes wrong
 
 - **The button reads "Go live · N to fix".** A row on **Ready to go live?** has a red cross or needs confirming. Select the button, then **Fix** or **Confirm** next to the row.
-- **"Confirm the scoring method".** Select **Confirm**. Meet and scoring opens. Check how the meet is scored, then select **Confirm scoring method**. If you changed something, the button reads **Save and confirm**.
+- **"Confirm the scoring method".** Select **Confirm**. **Settings** › **Scoring** opens. Check how the meet is scored, then select **Confirm scoring method**. If you changed something, the button reads **Save and confirm**.
 - **"Judge … is assigned to overlapping sessions", but the times look back to back.** The later session's march-in starts before the earlier session ends. In Meet Builder, move the later session's start time later.
 - **"A rehearsal started".** Someone started a rehearsal after your screen loaded. Select **Go live** again: the question now says it ends the rehearsal.
-- **"The meet is live" with "Setup changes not sent to Online. Run Check against Online."** You went live from a rehearsal on a meet that publishes to scorsync.com. In Command Center, select the sync chip in the **Results & Sync** bar at the bottom, then **Check against Online**.
-- **"Can’t return to Build".** The meet has scores. Select **Close**. Only **Reset meet…** returns the meet to Build, and it deletes every score. If you're not sure, contact Scorsync support (support@scorsync.com).
+- **"The meet is live" with "Setup changes not sent to Online. Run Check against Online."** You went live from a rehearsal on a meet that publishes to scorsync.com. In Command Center, select **Online** at the top right (under **⋯** on a smaller screen), then **Check against scorsync.com**.
+- **"Can’t return to Build".** The meet has scores and a division is official. Select **Close**. Only **Reset meet…** returns the meet to Build, and it deletes every score. If you're not sure, contact Scorsync support (support@scorsync.com).
 
   ![The dialog "Can’t return to Build: This meet has scores. Only Reset meet returns it to Build, and it deletes every score." with Close and Reset meet…](./images/go-live-cant-return-to-build.png)
 - **The Scorsync license row has a red cross or a warning** (Scorsync Desktop only). Select **Fix** or **Open license** next to it, and link this computer while you have internet. See [First-run setup](/offline-host/first-run-setup/#about-the-license). If linking fails, email support@scorsync.com before the meet.
