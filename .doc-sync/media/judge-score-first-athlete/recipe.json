@@ -1,0 +1,96 @@
+{
+  "slug": "judge-score-first-athlete",
+  "kind": "walkthrough",
+  "title": "Score your first athlete as a judge",
+  "page": "src/content/docs/judges/index.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.E1}}"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Wait on your Dashboard. The chair calls up the athlete.",
+      "pause": 1800,
+      "checkpoint": "dashboard"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now to skip the wait.",
+      "zoom": 1.5,
+      "hold": 600
+    },
+    {
+      "caption": "Enter a mark for each element, including 0.0.",
+      "pause": 1200,
+      "zoom": 1,
+      "checkpoint": "scoring"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.5 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "hold": 350
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "hold": 350,
+      "checkpoint": "marks"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "caption": "Select Submit Score.",
+      "zoom": 1.5,
+      "hold": 600
+    },
+    {
+      "wait": "role=button[name='Revise score']",
+      "caption": "Check that the score went to the chair.",
+      "zoom": 1,
+      "hold": 2200,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b"
+  ],
+  "end_hold": 800
+}
