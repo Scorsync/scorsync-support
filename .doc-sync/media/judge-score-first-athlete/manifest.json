@@ -1,22 +1,75 @@
 {
   "slug": "judge-score-first-athlete",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612051002",
+      "reason": "new",
+      "recorded_at": "2026-12-05T10:04:34Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051002/judge-score-first-athlete.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051002/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051002/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 32.619,
+      "bytes": 721985,
+      "sha256": "113297a1bd4dcd0a834fbece53d71e8e6354d21aea5ea3ca649e27c054bb7642",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "38148b2d587bda52880f52e4fb41075b4dffb677",
+        "version": "v1.1.22",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judge-score-first-athlete",
+        "render": "2026-12-05T10-03-52-929Z-1194x834.mp4"
+      },
+      "docs_base_sha": "da3106d7d71eb8f680f4dba7e05d39b5587ece3b",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 703,
+        "checkpoints": [
+          "dashboard",
+          "scoring",
+          "marks",
+          "sent"
+        ],
+        "recorded_seconds": 32.28
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judge-score-first-athlete/v202612051002/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Score your first athlete as a judge",
   "page": "src/content/docs/judges/index.mdx",
   "anchor": "## Steps",
   "current": {
-    "version": "v202612051002",
-    "reason": "new",
-    "recorded_at": "2026-12-05T10:04:34Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051002/judge-score-first-athlete.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051002/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051002/captions.vtt",
+    "version": "v202612051205",
+    "reason": "drift: redirect countdown (6 vs 7) not masked; text_mask added, screens same",
+    "recorded_at": "2026-12-05T12:07:48Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051205/judge-score-first-athlete.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051205/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-score-first-athlete/v202612051205/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 32.619,
-    "bytes": 721985,
-    "sha256": "113297a1bd4dcd0a834fbece53d71e8e6354d21aea5ea3ca649e27c054bb7642",
+    "seconds": 33.212,
+    "bytes": 731476,
+    "sha256": "742d77eacb61a226a6d94b6a7da0ff23d2656b0e448055200630e23ace9d8c1a",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -30,9 +83,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-judge-score-first-athlete",
-      "render": "2026-12-05T10-03-52-929Z-1194x834.mp4"
+      "render": "2026-12-05T12-07-07-971Z-1194x834.mp4"
     },
-    "docs_base_sha": "da3106d7d71eb8f680f4dba7e05d39b5587ece3b",
+    "docs_base_sha": "eadee6c87c7ae7f17dc0d0a7119c099822e08d00",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,20 +94,20 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 703,
+      "frames": 698,
       "checkpoints": [
         "dashboard",
         "scoring",
         "marks",
         "sent"
       ],
-      "recorded_seconds": 32.28
+      "recorded_seconds": 32.23
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judge-score-first-athlete/v202612051002/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judge-score-first-athlete/v202612051205/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
