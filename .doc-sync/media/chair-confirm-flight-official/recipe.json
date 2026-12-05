@@ -1,0 +1,181 @@
+{
+  "slug": "chair-confirm-flight-official",
+  "kind": "walkthrough",
+  "title": "Confirm a flight official",
+  "page": "src/content/docs/judges/chair/confirm-flight-official.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "click": "role=link[name^='Flight tra L10 F']"
+    },
+    {
+      "click": "role=link[name='Back to flight']"
+    },
+    {
+      "click": "role=button[name^='Pass 1 for Ava Carter']"
+    },
+    {
+      "eval": "window.confirm = () => true"
+    },
+    {
+      "click": "role=button[name='Put the panel on Ava Carter']"
+    },
+    {
+      "wait": "role=button[name='Confirm & next athlete']"
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Start Routine 2']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "hold": 1000,
+      "optional": true
+    },
+    {
+      "wait": "role=button[name='Review and release']"
+    },
+    {
+      "pause": 310000
+    }
+  ],
+  "steps": [
+    {
+      "caption": "On the last athlete, the screen says Flight complete.",
+      "pause": 1800,
+      "checkpoint": "flight-complete"
+    },
+    {
+      "click": "role=button[name='Review and release']",
+      "caption": "Select Review and release.",
+      "zoom": 1.5,
+      "hold": 800
+    },
+    {
+      "wait": "text=Before this flight is official",
+      "caption": "Wait for your judges to check their paper.",
+      "zoom": 1,
+      "hold": 2200,
+      "checkpoint": "review"
+    },
+    {
+      "hover": "text=Inquiry window closed",
+      "caption": "Read the checklist. Wait until Inquiry window closed has a tick.",
+      "zoom": 1.6,
+      "hold": 2800
+    },
+    {
+      "click": "role=button[name='Confirm official']",
+      "caption": "Select Confirm official.",
+      "hold": 1000,
+      "checkpoint": "confirm-sheet"
+    },
+    {
+      "click": "role=button[name='Yes, confirm official']",
+      "caption": "Select Yes, confirm official.",
+      "zoom": 1.5,
+      "hold": 800
+    },
+    {
+      "wait": "text=Flight is official",
+      "caption": "Check that the box says Flight is official.",
+      "zoom": 1.4,
+      "hold": 2600,
+      "checkpoint": "official"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\d+ min left",
+    "[A-Z][a-z]{2} \\d{1,2}\\b"
+  ],
+  "end_hold": 800
+}
