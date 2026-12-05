@@ -1,13 +1,13 @@
 ---
 title: "Lock the schedule"
-description: "Lock sessions and flights once they're final, know what locking sends to scorsync.com, and unlock it if you must."
+description: "Publish the schedule to lock sessions and flights once they're final, know what locking sends to scorsync.com, and unlock it if you must."
 sidebar:
   order: 3
 ---
 
 **Who it's for:** Host (meet director) · Scorsync Cloud and Scorsync Desktop
 
-Lock the schedule once sessions and flights are final, and before you print start lists. The lock protects sessions and flights. You can still add, edit, move and scratch athletes.
+Lock the schedule once sessions and flights are final, and before you print start lists. In the app, locking is called **Publish schedule**. The lock protects sessions and flights. You can still add, edit, move and scratch athletes.
 
 ## Before you start
 
@@ -18,21 +18,35 @@ Lock the schedule once sessions and flights are final, and before you print star
 
 <Steps>
 
-1. Select **Manage** at the top to open Meet Builder.
+1. Select **Meet Builder** at the top.
 
-2. Select **Lock** in the top bar, just left of "N left to place". (If a yellow banner says "A judge has connected while the schedule is unlocked", its **Lock Schedule** button does the same.)
+2. Select the lock button just right of **Start meet**, then **Publish schedule**.
 
-   ![Meet Builder's top bar with the Lock button, just left of 0 left to place](./images/lock-the-schedule-lock-button.png)
+   ![Meet Builder's top bar with the lock button open, next to Start meet, and Publish schedule under it](./images/lock-the-schedule-lock-button.png)
 
-3. In **Lock schedule?**, select **Confirm lock**. Anything listed under "Before go-live" still needs fixing before you go live, but it doesn't stop the lock. If the meet publishes to scorsync.com, the window also says "Locking publishes the start list to Scorsync Online."
+3. In **Publish schedule?**, check what locks (**Sessions**, **Flights**) and what stays open. A row such as "9 empty seats on 2 panels" still needs fixing before you start the meet, but it doesn't stop the lock. To fix one now, select **Fix →** on it.
 
-   ![Lock schedule? with two go-live problems listed under Before go-live, "You can still lock now", and Cancel and Confirm lock](./images/lock-the-schedule-confirm.png)
+   ![Publish schedule? with Locked and Still open, two rows to fix with Fix →, and Cancel and Yes, publish](./images/lock-the-schedule-confirm.png)
 
-4. Check that the button now reads **Locked**, and the bar above the board says "Sessions and flights are locked. Athletes can still move."
+4. If your meet is connected to scorsync.com and publishing is off, the window has a ticked box: **Also turn on scorsync.com publishing (parents see sessions, flights and start times)**. Leave it ticked to send the schedule to scorsync.com now. Clear it to lock without publishing.
 
-   ![Meet Builder with the Locked button and "Sessions and flights are locked. Athletes can still move." above the schedule, with an Unlock button](./images/lock-the-schedule-locked.png)
+5. Select **Yes, publish**.
+
+6. Check that the bar above the board says "Sessions and flights are locked. Athletes can still move."
+
+   ![The bar above the board: Sessions and flights are locked. Athletes can still move., with Unlock to edit](./images/lock-the-schedule-locked.png)
 
 </Steps>
+
+The message at the top right tells you where the schedule went:
+
+| Message | Means |
+| -- | -- |
+| "Schedule locked." | The meet isn't connected to scorsync.com. |
+| "Schedule locked. Sent to scorsync.com." | Families can see the schedule. |
+| "Schedule locked. Turning on scorsync.com publishing." | You left the box ticked. The schedule goes out once publishing is on. |
+| "Schedule locked. Not on scorsync.com yet: publishing is off." | Turn publishing on to send it. See [Connect your meet to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/). |
+| "Schedule locked. Rehearsing: nothing goes to scorsync.com." | A rehearsal never shows on scorsync.com. |
 
 ## What locking changes
 
@@ -44,7 +58,7 @@ Lock the schedule once sessions and flights are final, and before you print star
 | Add an athlete | Yes | Yes, and you can place them in a flight |
 | scorsync.com | Gets no schedule | Gets the schedule and each athlete change, if the meet is [publishing](/host/before-meet-day/connect-to-scorsync-com/) |
 
-Going live locks the schedule too, so a meet that's live is always locked.
+Starting the meet (**Start meet**) locks the schedule too, so a meet that's live is always locked.
 
 Meet settings still save while the meet is live. If a change affects the running meet, such as athletes moving age groups or a different number of finalists, a box titled "The meet is live" lists what changes. Select **Save anyway**, or **Keep editing**.
 
@@ -60,22 +74,22 @@ Unlock only to change a session, a flight, awards, breaks, warm-up, training or 
 
 <Steps>
 
-1. In Meet Builder, select **Locked** (or **Unlock** in the bar above the board).
+1. In Meet Builder, select **Unlock to edit** in the bar above the board.
 
-2. In **Unlock schedule?**, select **Confirm unlock**.
+2. In **Unlock to edit?**, select **Yes, unlock**.
 
-   ![Unlock schedule? with Cancel and Confirm unlock](./images/lock-the-schedule-unlock-confirm.png)
+   ![Unlock to edit? with Cancel and Yes, unlock](./images/lock-the-schedule-unlock-confirm.png)
 
 3. Make your change.
 
-4. Select **Lock**, then **Confirm lock**.
+4. Select the lock button, then **Publish schedule** and **Yes, publish**.
 
 </Steps>
 
 ## If something goes wrong
 
 - **"Schedule is locked. Unlock it to make changes."** You tried to change a session or a flight, or to use a bulk action. Unlock, make the change, then lock again. To change one athlete, you don't need to unlock: see [Scratch an athlete](/host/meet-day-changes/scratch-an-athlete/) and [Change an athlete's level or flight](/host/meet-day-changes/change-level-or-flight/).
-- **A change you made doesn't show on scorsync.com.** You made it while the schedule was unlocked. Lock it again.
+- **A change you made doesn't show on scorsync.com.** You made it while the schedule was unlocked. Publish the schedule again.
 - **Undo is greyed out ("Schedule is locked").** That step was made before you locked. Undo works for steps made while locked. To undo older steps, unlock first.
 
 ## Related

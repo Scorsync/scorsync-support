@@ -20,11 +20,11 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 1 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
 | `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 11 | partly | 1 |
-| `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 4 | yes | 0 |
+| `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 5 | yes | 0 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
 | `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 3 | yes | 0 |
-| `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 3 | yes | 1 |
+| `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 4 | yes | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | partly | 0 |
 | `/host/before-meet-day/go-live/` | Go live | Host | 71, 72 | 4 | partly | 0 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
@@ -54,7 +54,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/scoring-table/pause-and-resume/` | Pause and resume a flight | Scoring table, host, chair | 75 | 5 | yes | 0 |
 | `/scoring-table/free-a-stuck-panel/` | Free a stuck panel or nudge a station | Scoring table, host | 76, 77 | 5 | yes | 1 |
 | `/scoring-table/replace-a-judge/` | Replace a judge mid-meet | Scoring table, host, meet referee | 64 | 4 | yes | 0 |
-| `/scoring-table/watch-publishing/` | Watch publishing on the Sync Rail | Host, scoring table | 123 | 4 | yes | 0 |
+| `/scoring-table/watch-publishing/` | Watch publishing on the Sync Rail | Host, scoring table | 123 | 3 | partly | 1 |
 | `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 3 | yes | 1 |
 | `/judges/` | Getting started as a judge | Judges | 57, 58, 91 | 4 | yes | 0 |
 | `/judges/fix-a-score/` | Fix a score you submitted | Judges | 93 | 3 | yes | 0 |

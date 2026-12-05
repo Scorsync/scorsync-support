@@ -7,18 +7,22 @@ sidebar:
 
 **Who it's for:** Host and scoring table operator · Scorsync Cloud and Scorsync Desktop
 
-Scores not showing on scorsync.com? Check the Sync Rail chip in the Command Center, during the meet or when families ask.
+Scores not showing on scorsync.com? Check the **Online** chip in the Command Center, during the meet or when families ask.
 
 ## Before you start
 
-- You're signed in to Meet Control as the host or another admin of your organization: only they see the Sync Rail chip and its buttons. If you're signed in another way, ask the host to check it.
+- You're signed in to Meet Control as the host or another admin of your organization: only they see the **Online** chip and its buttons. If you're signed in another way, ask the host to check it.
 - The meet is connected to scorsync.com and publishing is on. See [Connect your meet to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/).
 
 ## Check publishing
 
+:::review[Needs a reshoot: Online chip and sheet]
+Steps 1, 4 and 5 were changed from the code (app f488e46): the **Online** chip moved to the top bar (under **⋯** below 1440px), and the sheet lost its Schedule and Activity tabs (PR 3354). The two pictures below still show the old bottom strip and tabs. Reshoot them with a connected, publishing meet, then remove this callout.
+:::
+
 <Steps>
 
-1. Open the **Command Center**. Find the Sync Rail chip at the bottom, in the **Results & Sync** strip.
+1. Open the **Command Center**. Find the **Online** chip at the top right. On a smaller screen, select **⋯** at the top right: **Online** is a row in that menu.
 
    ![The Results & Sync strip at the bottom of Run, with the chip "Online · live" next to Last backup and Back up now](./images/watch-publishing-chip.png)
 
@@ -26,13 +30,11 @@ Scores not showing on scorsync.com? Check the Sync Rail chip in the Command Cent
 
 3. To see more, select the chip.
 
-4. Check **Scores waiting on this device** (**Scores waiting to send** on Scorsync Cloud) and **Online is**. scorsync.com has everything when the waiting number is 0 and **Online is** says **Up to date**.
+4. Check **Scores waiting on this device** (**Scores waiting to send** on Scorsync Cloud) and **scorsync.com is**. scorsync.com has everything when the waiting number is 0 and **scorsync.com is** says it's up to date.
 
    ![The sync sheet: "Online is live", This device, Venue internet Connected and Scorsync Online Accepting results, with 0 waiting and Online is Up to date, then Schedule, Activity and Needs you tabs](./images/watch-publishing-sheet.png)
 
-5. Select **Activity** to see what was sent recently, or **Needs you** for anything to sort out.
-
-   ![The Activity tab: "Online publishing turned on. Sent 6 clubs and 96 athletes, then the results scored so far."](./images/watch-publishing-activity.png)
+5. Read the list under the numbers, if there is one. It shows only what needs you, for example an athlete scorsync.com refused.
 
 </Steps>
 
@@ -61,7 +63,7 @@ Scorsync keeps every score either way: the chip is only about scorsync.com.
 
 | Button | What it does |
 | -- | -- |
-| **Check against Online** | Compares scorsync.com with your meet and sends anything missing. |
+| **Check against scorsync.com** | Compares scorsync.com with your meet and sends anything missing. |
 | **Pause publishing** | Stops sending. Scores are kept, and **Turn on Online publishing** sends what was missed. |
 | **Disconnect…** | Cuts the link to scorsync.com. You'd have to connect again to publish. Don't use it during the meet. |
 

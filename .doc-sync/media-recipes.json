@@ -615,7 +615,7 @@
     "src/content/docs/host/before-meet-day/images/go-live-return-to-build.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
-      "description": "Command Center ⋯ › Return to Build… on a live meet with no scores: Return to Build? The schedule unlocks. Cancel / Yes, return to Build",
+      "description": "Command Center on a live meet with no scores: Live selected, Leave live mode? No scores yet. The schedule unlocks. Cancel / Back to setup",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -636,18 +636,17 @@
         "wait networkidle",
         "goto /meet-control/run",
         "clickif role=button[name='Not now']",
-        "click role=button[name=/^More/]",
-        "click [data-testid=cmdbar-more-return-to-build] >> visible=true",
-        "wait [data-test=return-to-build-confirm]",
+        "click role=button[name='Live. Leave live mode']",
+        "wait role=button[name='Back to setup']",
         "screenshot fullPage=false"
       ],
       "crop": {
         "x": 0,
         "y": 0,
         "width": 1280,
-        "height": 540
+        "height": 200
       },
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
     },
     "src/content/docs/scoring-table/images/getting-started-run-labelled.png": {
       "type": "screenshot",
@@ -987,6 +986,328 @@
         "height": 260
       },
       "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+    },
+    "src/content/docs/host/before-meet-day/images/lock-the-schedule-lock-button.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
+      "description": "Meet Builder top bar: the lock button next to Start meet, open on Publish schedule",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name^='Publish options']",
+        "wait role=button[name='Publish schedule']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 260
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/lock-the-schedule-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
+      "description": "Publish schedule? with Locked and Still open, two rows to fix, and Cancel and Yes, publish",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name^='Publish options']",
+        "click role=button[name='Publish schedule']",
+        "wait role=button[name='Yes, publish']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 480
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/lock-the-schedule-locked.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
+      "description": "Bar above the board: Sessions and flights are locked. Athletes can still move. with Unlock to edit",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name^='Publish options']",
+        "clickif role=button[name='Publish schedule']",
+        "clickif role=button[name='Yes, publish']",
+        "press Escape",
+        "wait role=button[name='Unlock to edit']",
+        "goto /admin/meet-builder",
+        "wait role=button[name='Unlock to edit']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 300
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/lock-the-schedule-unlock-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
+      "description": "Unlock to edit? with Cancel and Yes, unlock",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name^='Publish options']",
+        "clickif role=button[name='Publish schedule']",
+        "clickif role=button[name='Yes, publish']",
+        "press Escape",
+        "wait role=button[name='Unlock to edit']",
+        "click role=button[name='Unlock to edit']",
+        "wait role=button[name='Yes, unlock']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 420
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/connect-to-scorsync-com-chip.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/connect-to-scorsync-com.mdx",
+      "description": "Command Center ⋯ menu open: Search, All results, Online Not connected, Ask Scorsync",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name^='More, Online']",
+        "wait text=Not connected >> visible=true",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 880,
+        "y": 0,
+        "width": 400,
+        "height": 200
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/connect-to-scorsync-com-sheet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/connect-to-scorsync-com.mdx",
+      "description": "Connect this meet to scorsync.com sheet with Connect to scorsync.com and 'Connects on its own when the schedule is locked.'",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name^='More, Online']",
+        "wait text=Not connected >> visible=true",
+        "click text=Not connected >> visible=true",
+        "wait role=button[name='Connect to scorsync.com']",
+        "screenshot element=[role=dialog]:has-text('Connects on its own') >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/rehearse-start-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
+      "description": "Ready to start? with two rows to fix, and 'Open judge panels for practice scores?' with Cancel and Start rehearsal",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Start rehearsal']",
+        "wait text=Open judge panels for practice scores?",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 610
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/rehearse-simulate-switch.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
+      "description": "Ready to start? during a rehearsal: the Rehearsal bar at the top, and the Rehearsing card with Simulate judges, End rehearsal and Open Command Center",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Start rehearsal']",
+        "wait text=Open judge panels for practice scores?",
+        "click role=button[name='Start rehearsal'] >> visible=true",
+        "wait text=Open Command Center",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 590
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/rehearse-simulate-scores.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
+      "description": "Command Center Rehearsal running bar after Simulate scores: Realistic, Whole meet, Fill now, Cancel and Simulate",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Start rehearsal']",
+        "wait text=Open judge panels for practice scores?",
+        "click role=button[name='Start rehearsal'] >> visible=true",
+        "wait text=Open Command Center",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Not now']",
+        "wait role=button[name='Simulate scores']",
+        "click role=button[name='Simulate scores']",
+        "wait role=button[name='Simulate']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 250
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/before-meet-day/images/rehearse-end-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
+      "description": "Command Center Rehearsal running bar asking 'Delete 0 practice scores and end rehearsal?' with Cancel and End rehearsal",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Start rehearsal']",
+        "wait text=Open judge panels for practice scores?",
+        "click role=button[name='Start rehearsal'] >> visible=true",
+        "wait text=Open Command Center",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Not now']",
+        "wait role=button[name='Simulate scores']",
+        "click role=button[name='End rehearsal']",
+        "wait text=and end rehearsal?",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 250
+      },
+      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
     }
   }
 }

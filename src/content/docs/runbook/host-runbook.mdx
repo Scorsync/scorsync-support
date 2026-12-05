@@ -17,15 +17,17 @@ Use this page with the [meet-day runbook](/runbook/scorsync-cloud/). Each sectio
 | **Lock schedule** | **Publish schedule** |
 | **Go live** | **Start meet** |
 
-The other help pages still use the old names. The buttons do the same thing as before.
+Some other help pages still use the old names. The buttons do the same thing as before.
 
 ## Sync athletes and judges from USAG
 
 **Sync from USAG** reads your sanction. You see every change before you apply it.
 
+When USAG has changes for your meet, **+ Add** and **Sync from USAG** show how many.
+
 <Steps>
 
-1. In Meet Builder, select **Sync from USAG**.
+1. In Meet Builder, select **+ Add** at the right end of the **Find athlete** box, then **Sync from USAG**.
 
 2. Read the preview. It counts the changes, for example "1 new athlete · 3 new judges".
 
@@ -41,6 +43,16 @@ The other help pages still use the old names. The buttons do the same thing as b
 | New judges on the sanction | No judges | Judge seats and PINs |
 
 Sync sends no email.
+
+An athlete whose level changed while they're already in a flight gets three choices on their row:
+
+| Choice | What happens |
+| -- | -- |
+| **Keep** | The athlete stays in their flight, at the new level. |
+| **Unplaced** | The entry goes back to the list of athletes still to place. |
+| **Move to …** (for example **Move to S5 · C**) | The athlete moves to the flight Scorsync suggests for the new division. |
+
+The line under the row says where the new division competes, for example "✓ With L8 Girls 11–12 in Session 4 · Flight B." To pick another flight, select **View schedule →**.
 
 - A judge who needs a review (scratched by USAG, or no member ID) is not added. Select the link "… needs a review in Judge Assignments".
 - "Judges could not be read from USAG." The athletes still sync. Sync again later, or select **Sync judges from USAG** in Judge Assignments.
@@ -123,7 +135,7 @@ With 2 E judges, Scorsync adds the 2 marks. It doesn't double them. You can chan
 
 ## Spread flights when you add a panel
 
-If you raise the number of panels for an event in Meet settings (for example, **Trampoline panels running at the same time** from 1 to 2), Meet Builder asks: "Trampoline has 2 panels · N flights use fewer".
+If you raise the number of panels for an event in **Settings** › **Equipment** (for example, **Trampoline** from 1 to 2 under **Panels running at the same time**), Meet Builder asks: "Trampoline has 2 panels · N flights use fewer".
 
 - Select **Spread flights over 2 panels**. Each flight's athletes go to panel A and panel B in turn (1st to A, 2nd to B, 3rd to A). The flights get shorter, and later flights move up.
 - Select **Not now** to keep the flights as they are.
@@ -132,7 +144,7 @@ A started or scored flight is not spread. The message names it. To go back, sele
 
 ## Award a division that runs in two sessions
 
-Meet Builder warns "N divisions span sessions" when one division has athletes in two sessions. Each row in the warning has two buttons.
+Meet Builder's top bar says "N split divisions" when a division has athletes in two sessions. Each row in the warning has two buttons.
 
 | Button | Who gets medals | When |
 | -- | -- | -- |
@@ -141,7 +153,7 @@ Meet Builder warns "N divisions span sessions" when one division has athletes in
 
 <Steps>
 
-1. In Meet Builder, select the status chip that reads "N divisions span sessions".
+1. In Meet Builder, select the status chip that reads "N split divisions".
 
 2. On the division's row, select **Award per session** or **Award as one**.
 
@@ -157,18 +169,22 @@ Meet Builder warns "N divisions span sessions" when one division has athletes in
 
 <Steps>
 
-1. In Meet Builder, open the **Age groups** dialog.
+1. In Meet Builder, select **Settings** in the list on the left, then **Divisions**.
 
-2. Select the age chip, for example Level 1 Boys 7-8.
+2. Select the event at the top, for example **Trampoline**.
 
-3. Select **Merge genders**. Scorsync makes the group "TRA L1 Boys & Girls 7-8" and awards it in place of the two divisions.
+3. Select the Girls chip and the Boys chip of one age group, for example **7-8** on the Level 1 Girls row and on the Level 1 Boys row.
 
-4. Check that both divisions show **Awarded as TRA L1 Boys & Girls 7-8**.
+4. In the bar under the rows, select **Merge genders**. If it's greyed out, point at it to see why.
+
+5. Check the preview, then select **Merge and award**. Scorsync says "Awarded as" with the group's name, for example "TRA L1 Boys & Girls 7-8".
+
+6. Check that the group is under **Ranked together**.
 
 </Steps>
 
-- **Merge genders** shows only when the other gender has a division with the same event, level and ages. It stays off until athletes are in flights: "Place athletes in flights first".
-- To go back, open the age chip's menu and select **Undo merge**.
+- **Merge genders** works only for the Boys and Girls of one age group, in a meet that gives awards, and once both divisions' athletes are in flights ("Place athletes in flights first.").
+- To go back, select **Remove** on the group's row under **Ranked together**, then **Remove group**.
 - On scorsync.com, the boys and girls stay in their own divisions. Each division shows "Awarded as" with the group name.
 
 ## Rehearse
