@@ -56,7 +56,8 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/scoring-table/replace-a-judge/` | Replace a judge mid-meet | Scoring table, host, meet referee | 64 | 4 | yes | 0 |
 | `/scoring-table/watch-publishing/` | Watch publishing on the Sync Rail | Host, scoring table | 123 | 3 | partly | 1 |
 | `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 3 | yes | 1 |
-| `/judges/` | Getting started as a judge | Judges | 57, 58, 91 | 4 | yes | 0 |
+| `/judges/` | Getting started as a judge | Judges | 57, 58, 91 | 6 | yes | 0 |
+| `/judges/enter-your-marks/` | Enter your marks at each seat | Judges | 57, 58, 91 | 24 | yes | 3 |
 | `/judges/fix-a-score/` | Fix a score you submitted | Judges | 93 | 3 | yes | 0 |
 | `/judges/score-when-wifi-drops/` | Score when the Wi-Fi drops | Judges | 92 | 2 | yes | 0 |
 | `/judges/check-your-paper/` | Check your paper after the flight | Judges | 101 | 2 | yes | 0 |
