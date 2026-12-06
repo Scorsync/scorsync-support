@@ -1,0 +1,113 @@
+{
+  "slug": "judging-find-your-way",
+  "kind": "walkthrough",
+  "title": "Find your way on the judge tablet",
+  "page": "src/content/docs/judges/index.mdx",
+  "anchor": "## Find your way on the tablet",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.E1}}"
+    }
+  ],
+  "steps": [
+    {
+      "wait": "text=You're being pulled into scoring",
+      "caption": "When the chair calls up an athlete, your tablet opens the scoring screen by itself.",
+      "hold": 400,
+      "checkpoint": "pull-in"
+    },
+    {
+      "wait": "[data-panel-lock]",
+      "hold": 1200,
+      "checkpoint": "scoring"
+    },
+    {
+      "wait": "[data-testid='judge-bar']",
+      "caption": "The top bar shows your seat, the meet and the connection. The signal icon means the tablet is connected.",
+      "hold": 3200
+    },
+    {
+      "caption": "The scoring screen shows the athlete. You do not choose the athlete. The chair moves the panel.",
+      "pause": 3000
+    },
+    {
+      "click": "role=button[name='Take the tour']",
+      "caption": "To learn this screen, select Tour.",
+      "zoom": 1.5,
+      "hold": 1200,
+      "checkpoint": "tour"
+    },
+    {
+      "click": "role=dialog[name='Screen tour'] >> role=button[name='Next']",
+      "caption": "Select Next to go to the next part.",
+      "zoom": 1,
+      "hold": 1800
+    },
+    {
+      "click": "role=dialog[name='Screen tour'] >> role=button[name='Next']",
+      "caption": "Each seat has its own tour.",
+      "hold": 1800
+    },
+    {
+      "click": "role=dialog[name='Screen tour'] >> role=button[name='Skip']",
+      "caption": "Select Skip to close the tour.",
+      "hold": 900,
+      "checkpoint": "tour-closed"
+    },
+    {
+      "wait": "[data-panel-lock]",
+      "caption": "The lock means the chair controls the panel. All judges stay on the same athlete.",
+      "zoom": 1.8,
+      "hold": 3000
+    },
+    {
+      "click": "role=button[name='Account menu']",
+      "caption": "Select Account menu.",
+      "zoom": 1.5,
+      "hold": 900,
+      "checkpoint": "menu"
+    },
+    {
+      "click": "role=menuitem[name='My schedule']",
+      "caption": "Select My schedule to see your panels for the day.",
+      "hold": 1200
+    },
+    {
+      "wait": "role=heading[name='My schedule']",
+      "caption": "The schedule is for reading only. Press Escape to close it.",
+      "zoom": 1,
+      "hold": 2500,
+      "checkpoint": "schedule"
+    },
+    {
+      "press": "Escape",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Account menu']",
+      "caption": "Open the Account menu again.",
+      "zoom": 1.5,
+      "hold": 900
+    },
+    {
+      "wait": "role=menuitem[name='Sign out']",
+      "caption": "Sign out is always available.",
+      "hold": 2500,
+      "checkpoint": "sign-out"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}

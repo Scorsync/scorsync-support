@@ -1,0 +1,63 @@
+{
+  "slug": "judging-find-your-way",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Find your way on the judge tablet",
+  "page": "src/content/docs/judges/index.mdx",
+  "anchor": "## Find your way on the tablet",
+  "current": {
+    "version": "v202612061003",
+    "reason": "new",
+    "recorded_at": "2026-12-06T10:05:23Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612061003/judging-find-your-way.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612061003/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612061003/captions.vtt",
+    "width": 1194,
+    "height": 834,
+    "seconds": 43.051,
+    "bytes": 1006872,
+    "sha256": "672d3c49ebaf8c2a1422c9c4418169850c8a221dd44b183b4dc1a2fb3354c19f",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
+      "version": "v1.1.24",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "video": "support-judging-find-your-way",
+      "render": "2026-12-06T10-04-35-398Z-1194x834.mp4"
+    },
+    "docs_base_sha": "e5620b1e8412c241fa04a7cef6c9dd5fc124d242",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 701,
+      "checkpoints": [
+        "pull-in",
+        "scoring",
+        "tour",
+        "tour-closed",
+        "menu",
+        "schedule",
+        "sign-out"
+      ],
+      "recorded_seconds": 48.99
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/judging-find-your-way/v202612061003/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
