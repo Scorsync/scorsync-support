@@ -1,0 +1,59 @@
+{
+  "slug": "judging-sign-in",
+  "kind": "walkthrough",
+  "title": "Sign in on your judge tablet",
+  "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+  "anchor": "## Email and PIN",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "/login"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Open the address the scoring table gives you. The tablet shows Log in to Scorsync.",
+      "pause": 2000,
+      "checkpoint": "login"
+    },
+    {
+      "type": "role=textbox[name='Email address']",
+      "text": "sarah.chen@scorsync.com",
+      "caption": "Type the email from your sign-in sheet.",
+      "zoom": 1.5,
+      "hold": 900
+    },
+    {
+      "type": "internal:label=\"Password or PIN\"s",
+      "text": "{{state:judge_password}}",
+      "caption": "Type your PIN or password.",
+      "hold": 900,
+      "checkpoint": "typed"
+    },
+    {
+      "click": "role=button[name='Log in' s]",
+      "caption": "Select Log in.",
+      "hold": 600
+    },
+    {
+      "wait": "role=heading[name='Dashboard']",
+      "caption": "Your Dashboard opens. The top bar shows your seat, the meet and the signal icon: the tablet is connected.",
+      "zoom": 1,
+      "hold": 3000,
+      "checkpoint": "dashboard"
+    }
+  ],
+  "style": "#email, #password, input[name=email], input[name=password] { filter: blur(7px); } section[aria-labelledby=dev-quick-login] { display: none !important; }",
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ seconds?",
+    "Redirecting in \\d+ seconds",
+    "Redirecting in\\n\\s*- strong: \"\\d+\""
+  ],
+  "end_hold": 800
+}
