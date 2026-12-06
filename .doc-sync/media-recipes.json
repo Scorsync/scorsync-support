@@ -729,7 +729,7 @@
         "width": 1216,
         "height": 312
       },
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
     },
     "src/content/docs/scoring-table/images/sign-in-a-judge-search.png": {
       "type": "screenshot",
@@ -1308,6 +1308,215 @@
         "height": 250
       },
       "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-inbox.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Inbox panel lists three requests: a chair's birth date fix, a coach's new athlete and a coach's level change",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "wait networkidle",
+        "screenshot element=[data-testid=inbox-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-drawer.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "A chair's birth date fix opened in the Inbox, with Later, Reject and Approve",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-request-label]:has-text('Sophia')",
+        "wait [data-testid=request-actions]",
+        "wait networkidle",
+        "screenshot element=[data-testid=inbox-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-impact.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Change level sheet after Approve on a level change, with Reason for the log and Approve",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-request-label]:has-text('Ava')",
+        "click [data-testid=request-review-approve]",
+        "wait [role=dialog]:visible",
+        "wait networkidle",
+        "wait text=Reason for the log",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 300,
+        "y": 124,
+        "width": 680,
+        "height": 552
+      },
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-new-athlete.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "A coach's new athlete opened in the Inbox, with the level and flight to choose",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-request-label]:has-text('Rowan')",
+        "wait [data-testid=request-actions]",
+        "wait networkidle",
+        "screenshot element=[data-testid=inbox-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-reject.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Reject opened: Reason to reject typed, with Cancel and Reject request",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-request-label]:has-text('Sophia')",
+        "click [data-testid=request-reject-start]",
+        "fill [data-testid=request-reject-field] input value=Birth date matches the USAG card",
+        "wait networkidle",
+        "screenshot element=[data-testid=inbox-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-closed.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Inbox after one Later and one reject: 1 waiting for a decision with Show, and Rejected open with Reopen",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-request-label]:has-text('Sophia')",
+        "click [data-testid=request-reject-start]",
+        "fill [data-testid=request-reject-field] input value=Birth date matches the USAG card",
+        "click [data-testid=request-reject-guard] button",
+        "click [role=dialog]:visible >> role=button[name='Reject request']",
+        "wait networkidle",
+        "click [data-request-label]:has-text('Rowan')",
+        "click [data-testid=request-dismiss]",
+        "click [role=dialog]:visible >> role=button[name='Later']",
+        "wait networkidle",
+        "click [data-requests-closed] button",
+        "wait text=Reopen",
+        "wait networkidle",
+        "screenshot element=[data-testid=inbox-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/scoring-table/images/open-a-station-qr.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/open-a-station.mdx",
+      "description": "Show QR on the Announcer card opens the code panel at the top of Stations: address, 6-digit code, Copy, QR code and Done",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "wait text=Station codes",
+        "click [data-testid=show-qr-announcer]",
+        "wait [data-testid=access-modal]",
+        "wait networkidle",
+        "screenshot element=[data-testid=access-modal]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
     }
   }
 }

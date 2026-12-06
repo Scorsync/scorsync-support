@@ -31,7 +31,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | yes | 0 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 5 | yes | 0 |
 | `/host/meet-day-changes/change-level-or-flight/` | Change an athlete's level or flight | Host | 83 | 3 | yes | 1 |
-| `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 6 | yes | 0 |
+| `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 7 | yes | 0 |
 | `/offline-host/` | Getting started with Scorsync Desktop | Offline host | Hub, 6, 11 | 1 | yes | 1 |
 | `/offline-host/set-up-the-venue-network/` | Set up Scorsync Desktop and the venue network | Offline host | 14, 4, 5, 11 | 3 | partly | 0 |
 | `/offline-host/install-on-mac/` | Install Scorsync Desktop on a Mac | Offline host | 1, 2 | 2 | partly | 1 |
@@ -46,7 +46,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/offline-host/score-without-internet/` | Score with no internet | Offline host | 28, 122, 123 | 2 | yes | 0 |
 | `/scoring-table/` | Getting started at the scoring table | Scoring table | 78, 79 | 4 | yes | 0 |
 | `/scoring-table/get-judges-signed-in/` | Get judges signed in and scoring | Scoring table, host | 59–62 | 14 | yes | 1 |
-| `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 5 | partly | 0 |
+| `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 4 | yes | 0 |
 | `/scoring-table/show-or-reset-a-pin/` | Show or reset a judge's PIN | Scoring table, host | 59, 65 | 3 | yes | 0 |
 | `/scoring-table/start-a-session/` | Start a session | Scoring table, chair | 74 | 4 | yes | 0 |
 | `/scoring-table/key-scores/` | Key scores as a data-entry judge | Data-entry judge | 63, 107 | 6 | yes | 1 |
