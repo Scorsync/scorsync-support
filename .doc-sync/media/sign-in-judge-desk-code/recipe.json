@@ -48,7 +48,7 @@
       "checkpoint": "next"
     }
   ],
-  "style": "[data-testid=sign-in-code-qr] svg, [data-testid=sign-in-code-fallback] .sc-text--mono, [data-testid=sign-in-code-url] { filter: blur(7px); }",
+  "style": "[data-testid=sign-in-code] { filter: blur(18px); } [data-testid=sign-in-code-qr] svg, [data-testid=sign-in-code-fallback] .sc-text--mono, [data-testid=sign-in-code-url] { filter: blur(7px); }",
   "mask": [
     "[data-testid=sign-in-code]",
     "text=/\\d+ devices? connected/",
