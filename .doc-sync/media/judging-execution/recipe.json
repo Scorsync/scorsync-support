@@ -1,0 +1,135 @@
+{
+  "slug": "judging-execution",
+  "kind": "walkthrough",
+  "title": "Execution: mark every element and the landing",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Execution",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.E1}}"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "go-now"
+    },
+    {
+      "wait": "text=Entering Element 1",
+      "caption": "Mark every element the athlete did, including 0.0. The highlighted row gets the next mark.",
+      "hold": 3800,
+      "checkpoint": "scoring"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Tap the deduction for element 1. The next element is selected by itself.",
+      "hold": 3200
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "caption": "Tap the deduction for element 2.",
+      "hold": 1800
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "No deduction? Tap 0. A blank element stops you from submitting.",
+      "hold": 3400
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Tap the deduction for element 4.",
+      "hold": 1800,
+      "checkpoint": "four-marks"
+    },
+    {
+      "click": "role=listitem[name=/^Element 2,/]",
+      "caption": "To change a mark, tap the element.",
+      "zoom": 1.4,
+      "hold": 2200,
+      "checkpoint": "fix-element-2"
+    },
+    {
+      "click": "role=button[name='Deduct 0.3 on the active element']",
+      "caption": "Tap the correct deduction. It replaces the old mark.",
+      "zoom": 1,
+      "hold": 2800
+    },
+    {
+      "click": "role=listitem[name=/^Element 5,/]",
+      "caption": "Tap the next empty element to continue.",
+      "hold": 2200
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 5.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "caption": "Element 6.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 7.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 8.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "caption": "Element 9.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 10.",
+      "hold": 1000,
+      "checkpoint": "ten-marks"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Instability is for the landing. It goes up to .3. Leave it blank if the landing was clean.",
+      "hold": 4000,
+      "checkpoint": "instability"
+    },
+    {
+      "wait": "role=button[name='Submit Score']",
+      "caption": "Check your score. On a keyboard, the keys 0 to 5 also work.",
+      "zoom": 1.4,
+      "hold": 3400,
+      "checkpoint": "check-score"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "caption": "Select Submit Score.",
+      "zoom": 1,
+      "hold": 900
+    },
+    {
+      "wait": "role=button[name='Revise score']",
+      "caption": "Your score goes to the chair. To change it, select Revise score.",
+      "hold": 3600,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}
