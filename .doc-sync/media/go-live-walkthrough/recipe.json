@@ -7,6 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
+  "style": "[data-testid='host-tour-offer'], .fi-no-notification { display: none !important; }",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -32,8 +33,8 @@
       "checkpoint": "command-center"
     },
     {
-      "click": "role=link[name^='Start meet \u00b7']",
-      "caption": "If it reads Start meet \u00b7 1 to fix, select it.",
+      "click": "role=link[name^='Start meet ·']",
+      "caption": "If it reads Start meet · 1 to fix, select it.",
       "zoom": 1.6,
       "hold": 400
     },
@@ -85,7 +86,7 @@
       "checkpoint": "live"
     },
     {
-      "caption": "Live shows next to the meet name. Each session starts at its first score.",
+      "caption": "Live shows at the top right. Each session starts at its first score.",
       "pause": 1800,
       "zoom": 1
     },
