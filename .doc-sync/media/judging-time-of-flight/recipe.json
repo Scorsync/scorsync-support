@@ -1,0 +1,55 @@
+{
+  "slug": "judging-time-of-flight",
+  "kind": "clip",
+  "title": "Time of flight: type the routine total",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Time of flight",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.TF}}"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='Go Now']",
+      "hold": 1000,
+      "checkpoint": "go-now"
+    },
+    {
+      "click": "role=spinbutton[name='Routine time of flight in seconds']",
+      "zoom": 1.5,
+      "hold": 600,
+      "checkpoint": "tof-box"
+    },
+    {
+      "type": "role=spinbutton[name='Routine time of flight in seconds']",
+      "text": "15.73",
+      "hold": 1000,
+      "checkpoint": "typed-tof"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "zoom": 1,
+      "hold": 600
+    },
+    {
+      "wait": "text=/sent to the chair/",
+      "hold": 1800,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}
