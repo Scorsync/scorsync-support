@@ -28,7 +28,8 @@
     "\\b\\d{4,8}\\b",
     "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
     "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
-    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b"
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(on time|(\\d+[dhm] )+(ahead|behind))"
   ],
   "end_hold": 800
 }
