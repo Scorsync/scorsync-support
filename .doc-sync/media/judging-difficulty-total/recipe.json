@@ -1,0 +1,65 @@
+{
+  "slug": "judging-difficulty-total",
+  "kind": "clip",
+  "title": "Difficulty: enter only the total",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Difficulty: enter only the total",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[3].seat_urls.DD}}"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='Go Now']",
+      "hold": 1000,
+      "checkpoint": "go-now"
+    },
+    {
+      "click": "role=button[name='Enter total instead']",
+      "hold": 900,
+      "checkpoint": "total-dialog"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> [data-numpad-key='1']",
+      "hold": 500
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> [data-numpad-key='0']",
+      "hold": 500
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> [data-numpad-key='5']",
+      "hold": 1000,
+      "checkpoint": "typed-total"
+    },
+    {
+      "click": "role=button[name='Use this total']",
+      "hold": 1200,
+      "checkpoint": "total-used"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "hold": 600
+    },
+    {
+      "wait": "text=/sent to the chair/",
+      "hold": 1800,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}
