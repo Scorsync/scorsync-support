@@ -61,7 +61,8 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/judges/fix-a-score/` | Fix a score you submitted | Judges | 93 | 3 | yes | 0 |
 | `/judges/score-when-wifi-drops/` | Score when the Wi-Fi drops | Judges | 92 | 2 | yes | 0 |
 | `/judges/check-your-paper/` | Check your paper after the flight | Judges | 101 | 2 | yes | 0 |
-| `/judges/print-meet-documents/` | Print meet documents | Judges | 51 | 3 | partly | 0 |
+| `/judges/print-meet-documents/` | Print meet documents | Judges | 51 | 3 | yes | 0 |
+| `/judges/ask-about-rules-and-schedule/` | Ask about the rules or your schedule | Judges, chair | — (new: SCO-3348) | 2 | yes | 1 |
 | `/judges/chair/` | Getting started as the chair | Chair | 62, 90, 94 | 3 | yes | 0 |
 | `/judges/chair/sign-in-your-panel/` | Sign in your panel | Chair | 62 | 5 | yes | 0 |
 | `/judges/chair/reorder-dns-reinstate/` | Reorder, mark DNS or reinstate an athlete | Chair | 96 | 6 | yes | 0 |
@@ -75,7 +76,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/help/faq/` | Frequently asked questions | Everyone | 7, 8, 14, 24, 27–29, 56, 70, 72, 99, 122, 124, 126 | 0 | partly | 0 |
 | `/help/tips/` | Things you might not know | Hosts, scoring table, chairs | 6, 52, 70, 78, 79, 102 | 5 | yes | 0 |
 
-**Totals:** 62 public pages, 222 screenshots, 15 open `:::review` callouts: hardware checks still pending (macOS prompts, Windows install, sleep, installing over an existing install), Desktop error reports wording, connecting from Scorsync Desktop, Scorsync Cloud sign-up on production, and scoring-policy questions from the Nov 21 refresh (host sign-off, keying a mark as host, the E-range override, the data-entry account confirming official, Foreign changes). Not checked in the app at all: 0 pages. Partly checked: 17 pages.
+**Totals:** 63 public pages, 224 screenshots, 16 open `:::review` callouts: hardware checks still pending (macOS prompts, Windows install, sleep, installing over an existing install), Desktop error reports wording, connecting from Scorsync Desktop, Scorsync Cloud sign-up on production, and scoring-policy questions from the Nov 21 refresh (host sign-off, keying a mark as host, the E-range override, the data-entry account confirming official, Foreign changes). Not checked in the app at all: 0 pages. Partly checked: 17 pages.
 
 ## Not documented, and why
 
