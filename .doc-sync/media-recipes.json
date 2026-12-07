@@ -671,7 +671,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
     },
     "src/content/docs/help/images/tips-run-triage-view.png": {
       "type": "screenshot",
@@ -701,7 +701,7 @@
         "width": 1280,
         "height": 700
       },
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
     },
     "src/content/docs/scoring-table/images/open-a-station-stations.png": {
       "type": "screenshot",
@@ -1517,6 +1517,165 @@
       ],
       "crop": null,
       "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+    },
+    "src/content/docs/judges/images/ask-the-button.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/ask-about-rules-and-schedule.mdx",
+      "description": "Top right of the judge scoring screen: the meet name, the Ask button (speech bubbles), the judge's name and avatar",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute 'foreach(App\\Models\\Organization::all() as $o){ Laravel\\Pennant\\Feature::for($o)->activate(App\\Features\\JudgeAgent::class); }'",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "wait networkidle",
+        "wait [data-judge-agent-trigger=ready] >> visible=true",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 680,
+        "y": 0,
+        "width": 500,
+        "height": 46
+      },
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+    },
+    "src/content/docs/judges/images/ask-the-answer.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/ask-about-rules-and-schedule.mdx",
+      "description": "Ask panel open over the scoring screen: the judge asked 'Who is up next in my flight?' and Scorsync answers with the next athletes in Flight F",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute 'foreach(App\\Models\\Organization::all() as $o){ Laravel\\Pennant\\Feature::for($o)->activate(App\\Features\\JudgeAgent::class); }' && php artisan tinker --execute 'DB::table(\"agent_threads\")->where(\"kind\",\"judge\")->delete();'",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light",
+        "notes": "needs an `ai` queue worker (php artisan queue:work --queue=ai) and an ANTHROPIC_API_KEY in the worktree .env"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "wait networkidle",
+        "click [data-judge-agent-trigger=ready] >> visible=true",
+        "wait text=What can I help with?",
+        "fill #judge-agent-message value=Who is up next in my flight?",
+        "click role=button[name='Send']",
+        "wait [data-chat-message] >> nth=1",
+        "waithidden [data-judge-agent-running]",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+    },
+    "src/content/docs/host/images/sign-up-for-scorsync-cloud-form.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/sign-up-for-scorsync-cloud.mdx",
+      "description": "Create your host account, with Here for scores? Go to scorsync.com, filled in for Robin Ashgrove of Lakeshore Trampoline & Tumbling, and the Create account button. The robot check is hidden: a local copy only has Cloudflare's test widget.",
+      "generator": "playwright",
+      "environment": {
+        "seed": "none. Worktree .env: SCORSYNC_DEPLOYMENT=cloud, TURNSTILE_SITE_KEY=1x00000000000000000000AA, TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA (Cloudflare test keys); php artisan tinker --execute 'App\\Support\\Auth\\PublicSignup::switchOn(true);'",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /register",
+        "wait role=button[name='Create account']",
+        "fill input[name=name] value=Robin Ashgrove",
+        "fill input[name=email] value=robin@lakeshore-tt.test",
+        "fill input[name=organization] value=Lakeshore Trampoline & Tumbling",
+        "eval document.querySelectorAll('.cf-turnstile,[data-sitekey]').forEach(e=>e.style.display='none'); document.activeElement.blur()",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+    },
+    "src/content/docs/judges/images/print-meet-documents-menu.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/print-meet-documents.mdx",
+      "description": "The menu under the chair's initials at the top right: their name, My day, the theme buttons and Sign out",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/CH",
+        "goto /judge",
+        "wait networkidle",
+        "click role=button[name='User menu'] >> visible=true",
+        "wait text=My day >> visible=true",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 948,
+        "y": 42,
+        "width": 236,
+        "height": 182
+      },
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+    },
+    "src/content/docs/judges/images/print-meet-documents-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/print-meet-documents.mdx",
+      "description": "My day with the Meet documents card: Judge schedule and Results, whole meet, then Start lists and Results for Demo Session and Data Entry Session",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/CH",
+        "goto /judge",
+        "wait networkidle",
+        "click role=button[name='User menu'] >> visible=true",
+        "click text=My day >> visible=true",
+        "click text=Meet documents",
+        "wait role=link[name='Judge schedule']",
+        "wait networkidle",
+        "screenshot element=xpath=//a[normalize-space()='Judge schedule']/ancestor::*[self::details or self::section or contains(@class,'card')][1]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+    },
+    "src/content/docs/judges/images/print-meet-documents-flight-awards.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/print-meet-documents.mdx",
+      "description": "Flight C results (full page): Print flight awards at the top, and the division card with its In this flight ranking and Flight Awards, Full Division and Print full division",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x760",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/CH",
+        "goto /judge",
+        "wait networkidle",
+        "click role=link[name=/^Flight C · Level 8/]",
+        "wait role=link[name='Awards']",
+        "click role=link[name='Awards']",
+        "wait role=link[name='Print flight awards']",
+        "wait networkidle",
+        "screenshot fullPage=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
     }
   }
 }
