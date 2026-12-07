@@ -1,0 +1,122 @@
+{
+  "slug": "judging-difficulty",
+  "kind": "walkthrough",
+  "title": "Difficulty: enter each element",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Difficulty",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:competition_card.dd_seat_url}}"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "go-now"
+    },
+    {
+      "wait": "text=First voluntary · DD not counted",
+      "caption": "At Level 8 and above, difficulty does not count on routine 1. Still enter it: Scorsync checks repeats and requirements.",
+      "zoom": 2.2,
+      "hold": 5200,
+      "checkpoint": "first-voluntary"
+    },
+    {
+      "wait": "text=Total difficulty",
+      "caption": "The list shows each element you enter and the total difficulty.",
+      "zoom": 1,
+      "hold": 3400,
+      "checkpoint": "empty-list"
+    },
+    {
+      "click": "role=button[name=/^Commit as carded/]",
+      "caption": "If the athlete did the element on the competition card, tap As carded. One tap enters it.",
+      "hold": 4200,
+      "checkpoint": "as-carded"
+    },
+    {
+      "click": "role=button[name='8' s]",
+      "caption": "To type an element, tap the quarter somersaults first. 8 is a double.",
+      "hold": 3600,
+      "checkpoint": "typing"
+    },
+    {
+      "click": "role=button[name='1' s]",
+      "caption": "Then tap the half twists in the first somersault.",
+      "hold": 2600
+    },
+    {
+      "click": "role=button[name='1' s]",
+      "caption": "Then the half twists in the second somersault.",
+      "hold": 2400
+    },
+    {
+      "click": "role=button[name=/Pike/]",
+      "caption": "Then tap the shape: Tuck, Pike or Straight. The element goes into the list.",
+      "hold": 3800,
+      "checkpoint": "typed-element"
+    },
+    {
+      "click": "role=button[name='8' s]",
+      "caption": "Now type the same element again.",
+      "hold": 1600
+    },
+    {
+      "click": "role=button[name='1' s]",
+      "caption": "Half twist in the first somersault.",
+      "hold": 1500
+    },
+    {
+      "click": "role=button[name='1' s]",
+      "caption": "Half twist in the second somersault.",
+      "hold": 1500
+    },
+    {
+      "click": "role=button[name=/Pike/]",
+      "caption": "Pike.",
+      "hold": 1200
+    },
+    {
+      "wait": "text=/repeats element/",
+      "caption": "When an element repeats an earlier one, the list tells you and shows the result.",
+      "zoom": 1.5,
+      "hold": 4400,
+      "checkpoint": "repeat"
+    },
+    {
+      "wait": "text=Total difficulty",
+      "caption": "On a first voluntary the total stays 0.0. On routine 2 it adds up.",
+      "hold": 3800,
+      "checkpoint": "total",
+      "zoom": 1
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "caption": "Select Submit Score.",
+      "zoom": 1,
+      "hold": 1000
+    },
+    {
+      "wait": "role=button[name='Revise score']",
+      "caption": "Your entry goes to the chair.",
+      "hold": 3400,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}
