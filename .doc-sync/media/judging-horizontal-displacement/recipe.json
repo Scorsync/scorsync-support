@@ -1,0 +1,104 @@
+{
+  "slug": "judging-horizontal-displacement",
+  "kind": "walkthrough",
+  "title": "Horizontal displacement: mark the landing zone",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Horizontal displacement",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.HD}}"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "go-now"
+    },
+    {
+      "wait": "text=Your HD score",
+      "caption": "For each element, tap the zone where the athlete landed: 0 in the centre, .1 inner, .3 long sides and outer ends, .5 corners.",
+      "hold": 6500,
+      "checkpoint": "hd-pad"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 1 landed in the centre: tap 0.",
+      "hold": 3000,
+      "checkpoint": "first-mark"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 2.",
+      "hold": 1100
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 3.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 4.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 5.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.3 on the active element']",
+      "caption": "Element 6 landed on a long side: tap .3.",
+      "hold": 3000,
+      "checkpoint": "long-side"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 7.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 8.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 9.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 10.",
+      "hold": 1100,
+      "checkpoint": "ten-marks"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "caption": "Select Submit Score.",
+      "hold": 900
+    },
+    {
+      "wait": "text=/sent to the chair/",
+      "caption": "Your displacement score goes to the chair.",
+      "hold": 3400,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}
