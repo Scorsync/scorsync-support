@@ -45,7 +45,7 @@
       "checkpoint": "dashboard"
     }
   ],
-  "style": "#email, #password, input[name=email], input[name=password] { filter: blur(7px); } section[aria-labelledby=dev-quick-login] { display: none !important; }",
+  "style": "#email, #password, input[name=email], input[name=password] { filter: blur(7px); } section[aria-labelledby=dev-quick-login] { display: none !important; } #herd-ai-host { display: none !important; }",
   "mask": [],
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
