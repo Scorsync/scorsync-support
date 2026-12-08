@@ -1,22 +1,82 @@
 {
   "slug": "judging-tumbling-and-double-mini",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612081002",
+      "reason": "new",
+      "recorded_at": "2026-12-08T10:05:22Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081002/judging-tumbling-and-double-mini.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081002/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081002/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 61.346,
+      "bytes": 1097531,
+      "sha256": "22ef8c10ecc1000ea0b343ebcfb24a42acadad9a8095cd5259e314b8c6050168",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-tumbling-and-double-mini",
+        "render": "2026-12-08T10-04-02-771Z-1194x834.mp4"
+      },
+      "docs_base_sha": "c5571a0a60316de9ead964721c572e8c6c45ce98",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 1278,
+        "checkpoints": [
+          "tumbling-e1",
+          "tumbling-e1-pad",
+          "double-mini-e1",
+          "double-mini-e1-pad",
+          "double-mini-marks",
+          "double-mini-sent",
+          "tumbling-dd",
+          "tumbling-dd-pad",
+          "double-mini-dd",
+          "double-mini-dd-pad",
+          "mounter-chip"
+        ],
+        "recorded_seconds": 59.36
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-tumbling-and-double-mini/v202612081002/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Tumbling and Double Mini: what changes",
   "page": "src/content/docs/judges/enter-your-marks.mdx",
   "anchor": "## Tumbling and Double Mini",
   "current": {
-    "version": "v202612081002",
-    "reason": "new",
-    "recorded_at": "2026-12-08T10:05:22Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081002/judging-tumbling-and-double-mini.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081002/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081002/captions.vtt",
+    "version": "v202612081257",
+    "reason": "drift: header showed Reconnecting (Live updates were down at record time); Live updates now on",
+    "recorded_at": "2026-12-08T13:00:40Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081257/judging-tumbling-and-double-mini.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081257/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-tumbling-and-double-mini/v202612081257/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 61.346,
-    "bytes": 1097531,
-    "sha256": "22ef8c10ecc1000ea0b343ebcfb24a42acadad9a8095cd5259e314b8c6050168",
+    "seconds": 61.2,
+    "bytes": 1094757,
+    "sha256": "8a227b2d5afe64a8af804c7a9d802ef0bd9acb0458a871e8aabf45cf9008b152",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -30,9 +90,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-judging-tumbling-and-double-mini",
-      "render": "2026-12-08T10-04-02-771Z-1194x834.mp4"
+      "render": "2026-12-08T12-59-17-544Z-1194x834.mp4"
     },
-    "docs_base_sha": "c5571a0a60316de9ead964721c572e8c6c45ce98",
+    "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +101,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 1278,
+      "frames": 1279,
       "checkpoints": [
         "tumbling-e1",
         "tumbling-e1-pad",
@@ -55,13 +115,13 @@
         "double-mini-dd-pad",
         "mounter-chip"
       ],
-      "recorded_seconds": 59.36
+      "recorded_seconds": 59.03
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-tumbling-and-double-mini/v202612081002/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-tumbling-and-double-mini/v202612081257/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
