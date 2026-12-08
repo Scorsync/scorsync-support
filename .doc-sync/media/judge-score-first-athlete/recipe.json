@@ -93,5 +93,6 @@
     "[A-Z][a-z]{2} \\d{1,2}\\b",
     "Redirecting in\\n\\s*- strong: \"\\d+\""
   ],
-  "end_hold": 800
+  "end_hold": 800,
+  "style": "#herd-ai-host { display: none !important; }"
 }
