@@ -1,0 +1,105 @@
+{
+  "slug": "judging-synchronisation",
+  "kind": "walkthrough",
+  "title": "Synchro: mark how in sync the pair was",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Synchronisation",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "{{state:panels[3].seat_urls.SY1}}"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "go-now"
+    },
+    {
+      "wait": "text=Your synchro score",
+      "caption": "For each element, tap how far out of sync the pair was, from 0 to .5.",
+      "hold": 3800,
+      "checkpoint": "scoring"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 1.",
+      "hold": 1300
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 2.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "caption": "Element 3.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 4.",
+      "hold": 1100,
+      "checkpoint": "four-marks"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 5.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 6.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.3 on the active element']",
+      "caption": "Element 7.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 8.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']",
+      "caption": "Element 9.",
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Element 10.",
+      "hold": 1100,
+      "checkpoint": "ten-marks"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "caption": "Select Submit Score. The synchro seat has no Instability row.",
+      "hold": 1200,
+      "checkpoint": "submit"
+    },
+    {
+      "wait": "text=sent to the chair",
+      "caption": "Your synchronisation score goes to the chair.",
+      "hold": 3200,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 800
+}
