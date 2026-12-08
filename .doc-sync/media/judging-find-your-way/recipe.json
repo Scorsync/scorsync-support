@@ -109,5 +109,6 @@
     "\\d+ (seconds?|minutes?|hours?) ago",
     "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
   ],
-  "end_hold": 800
+  "end_hold": 800,
+  "style": "#herd-ai-host { display: none !important; }"
 }
