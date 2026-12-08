@@ -13,11 +13,11 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | -- | -- | -- | -- | --: | -- | --: |
 | `/` | Scorsync Support | Everyone | Hub | 0 | yes | 0 |
 | `/start-here/which-setup/` | Find out which setup you have | Everyone | Pointer page | 1 | yes | 0 |
-| `/start-here/what-families-see/` | Know what families see on scorsync.com | Host, scoring table | 122–126 | 3 | yes | 0 |
+| `/start-here/what-families-see/` | Know what families see on scorsync.com | Host, scoring table | 122–126 | 3 | partly | 1 |
 | `/runbook/scorsync-cloud/` | Meet-day runbook: Scorsync Cloud | Host, scoring table | Runbook skeleton | 5 | partly | 0 |
 | `/runbook/scorsync-desktop/` | Meet-day runbook: Scorsync Desktop | Offline host, scoring table | Runbook skeleton | 8 | partly | 0 |
-| `/host/` | Getting started as a host | Host | 56, 71 | 8 | yes | 0 |
-| `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 1 | partly | 1 |
+| `/host/` | Getting started as a host | Host | 56, 71 | 9 | yes | 0 |
+| `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 2 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
 | `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 11 | partly | 1 |
 | `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 5 | yes | 0 |
@@ -26,7 +26,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 3 | yes | 0 |
 | `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 4 | yes | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | partly | 0 |
-| `/host/before-meet-day/go-live/` | Go live | Host | 71, 72 | 4 | partly | 0 |
+| `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 5 | yes | 0 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
 | `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | yes | 0 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 5 | yes | 0 |

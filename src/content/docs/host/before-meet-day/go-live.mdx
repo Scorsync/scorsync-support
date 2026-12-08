@@ -1,6 +1,6 @@
 ---
-title: "Go live"
-description: "Go live on the morning of the meet, know what you can't undo afterwards, and go back to Build if no one has scored yet."
+title: "Start the meet"
+description: "Start the meet on meet morning, know what you can't undo afterwards, and go back to Build if no one has scored yet."
 sidebar:
   order: 6
 ---
@@ -9,46 +9,50 @@ import SupportVideo from '@/components/SupportVideo.astro';
 
 **Who it's for:** Host (meet director) · Scorsync Cloud and Scorsync Desktop
 
-Go live on the morning of the meet, once judges are signed in. Scores from then on are real.
+Start the meet on the morning of the meet, once judges are signed in. Scores from then on are real.
 
 ## Before you start
 
 - If the meet publishes, it's connected to scorsync.com. See [Connect your meet to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/).
-- If you're still rehearsing, you can go live straight away: Go live ends the rehearsal and deletes its practice scores. See [Rehearse your meet](/host/before-meet-day/rehearse/).
+- If you're still rehearsing, you can start the meet straight away: **Start meet** ends the rehearsal and deletes its practice scores. See [Rehearse your meet](/host/before-meet-day/rehearse/).
 
-## Go live
+## Start the meet
 
 <SupportVideo slug="go-live-walkthrough" version="v202612061225" kind="walkthrough" title="Go live on meet morning" width={1280} height={800} />
 
 <Steps>
 
-1. Select **Command Center** at the top. (Meet Builder has the same **Go live** button in its top bar.)
+1. Select **Command Center** at the top. (Meet Builder has the same **Start meet** button in its top bar.)
 
-2. Look at the button at the top right. If it reads **Go live · N to fix**, select it. **Ready to go live?** opens. Select **Fix** (or **Confirm**) next to each row that needs it, then come back.
+2. Look at the button at the top right. If it reads **Start meet · N to fix**, select it. **Ready to start?** opens. Select **Open** or **Confirm** next to each row that needs it, then come back.
 
-3. Select **Go live**.
+   ![Ready to start? with Confirm the scoring method still to confirm, "1 problem to fix before going live", and Start meet greyed out](./images/go-live-ready-to-start.png)
 
-4. Check the question, then select **Yes, go live**. It says one of these:
-   - "Go live? The schedule locks."
-   - "N entries aren't in a flight yet. Go live anyway? You can still place them while the meet runs."
-   - "End rehearsal and go live?", with the number of practice scores it deletes.
+3. Select **Start meet**.
 
-   ![Command Center with "Go live? The schedule locks." under the Go live button, with Cancel and Yes, go live](./images/go-live-confirm.png)
+4. Check the question, then select **Yes, start meet**. It says one of these:
+   - "Start meet? The schedule is published and locked."
+   - "N entries aren't in a flight yet. Start anyway? You can still place them while the meet runs."
+   - "End rehearsal and start meet?", with the number of practice scores it deletes.
 
-5. Check that Command Center opens, with **Live** next to the meet name and "No session in progress". That's expected: there's no start button. Each session starts when its chair opens the first athlete.
+   If judge seats are still empty, it also says how many.
 
-   ![Command Center after going live: Live at the top left, and "No session in progress — it starts at the first score."](./images/go-live-run-floor-idle.png)
+   ![Command Center with "Start meet? The schedule is published and locked." and "9 empty judge seats" under the Start meet button, with Cancel and Yes, start meet](./images/go-live-confirm.png)
+
+5. Check that Command Center opens, with **Live** at the top and "No session in progress". That's expected: there's no start button. Each session starts when its chair opens the first athlete.
+
+   ![Command Center after Start meet: Live and To award at the top right, and "No session in progress — it starts at the first score."](./images/go-live-run-floor-idle.png)
 
 </Steps>
 
-Amber rows on **Ready to go live?**, such as entries not in a flight or empty judge seats, are warnings. They don't stop you going live. Meet Builder's top bar then reads "Ready, with N warnings".
+Amber rows on **Ready to start?**, such as entries not in a flight or empty judge seats, are warnings. They don't stop you starting the meet. Meet Builder's top bar then reads "Ready, with N warnings".
 
-## What going live changes
+## What starting the meet changes
 
 | What happens | Can you undo it? |
 | -- | -- |
 | The meet is live: every score from now on is real | Only until a division is official. After the first score, going back deletes the scores. See [Go back to Build](#go-back-to-build). |
-| The schedule locks | Yes. You can [unlock it](/host/before-meet-day/lock-the-schedule/#unlock-it), but you rarely need to: athletes stay editable and movable while it's locked. |
+| The schedule is published and locked | Yes. You can [unlock it](/host/before-meet-day/lock-the-schedule/#unlock-it), but you rarely need to: athletes stay editable and movable while it's locked. |
 | A publishing meet sends its schedule to scorsync.com | No. It stays there, even if you go back to Build. |
 
 :::caution[Once a division is official, there's no easy way back]
@@ -57,7 +61,7 @@ Once a division is official, **Live** no longer offers **Back to setup**, and **
 
 ## Go back to Build
 
-Use this if you went live too early, or need to change the schedule before the competition has really started.
+Use this if you started the meet too early, or need to change the schedule before the competition has really started.
 
 <Steps>
 
@@ -77,11 +81,11 @@ If the top bar has no **Live** button, a division is already official. Select **
 
 ## If something goes wrong
 
-- **The button reads "Go live · N to fix".** A row on **Ready to go live?** has a red cross or needs confirming. Select the button, then **Fix** or **Confirm** next to the row.
+- **The button reads "Start meet · N to fix".** A row on **Ready to start?** needs fixing or confirming. Select the button, then **Open** or **Confirm** next to the row.
 - **"Confirm the scoring method".** Select **Confirm**. **Settings** › **Scoring** opens. Check how the meet is scored, then select **Confirm scoring method**. If you changed something, the button reads **Save and confirm**.
 - **"Judge … is assigned to overlapping sessions", but the times look back to back.** The later session's march-in starts before the earlier session ends. In Meet Builder, move the later session's start time later.
-- **"A rehearsal started".** Someone started a rehearsal after your screen loaded. Select **Go live** again: the question now says it ends the rehearsal.
-- **"The meet is live" with "Setup changes not sent to Online. Run Check against Online."** You went live from a rehearsal on a meet that publishes to scorsync.com. In Command Center, select **Online** at the top right (under **⋯** on a smaller screen), then **Check against scorsync.com**.
+- **"A rehearsal started".** Someone started a rehearsal after your screen loaded. Select **Start meet** again: the question now says it ends the rehearsal.
+- **"The meet is live" with "Setup changes not sent to Online. Run Check against Online."** You started the meet from a rehearsal on a meet that publishes to scorsync.com. In Command Center, select **Online** at the top right (under **⋯** on a smaller screen), then **Check against scorsync.com**.
 - **"Can’t return to Build".** The meet has scores and a division is official. Select **Close**. Only **Reset meet…** returns the meet to Build, and it deletes every score. If you're not sure, contact Scorsync support (support@scorsync.com).
 
   ![The dialog "Can’t return to Build: This meet has scores. Only Reset meet returns it to Build, and it deletes every score." with Close and Reset meet…](./images/go-live-cant-return-to-build.png)

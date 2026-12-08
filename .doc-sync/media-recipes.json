@@ -1676,6 +1676,157 @@
       ],
       "crop": null,
       "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+    },
+    "src/content/docs/host/images/sign-up-for-scorsync-cloud-welcome.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/sign-up-for-scorsync-cloud.mdx",
+      "description": "First sign-in with no meets: Welcome, Robin · Your account is ready, New meet, I've done this before, and Your first meet, step by step with a Guide link on each step",
+      "generator": "playwright",
+      "environment": {
+        "seed": "none (own-db.sh seed). Worktree .env: SCORSYNC_DEPLOYMENT=cloud. php artisan tinker --execute '$u = app(App\\Actions\\Auth\\RegisterHostAction::class)->execute(\"Robin Ashgrove\",\"robin@lakeshore-tt.test\",\"Lakeshore Trampoline & Tumbling\"); $u->forceFill([\"password\"=>bcrypt(\"docs-sync-pass\")])->save();'",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[name=email] value=robin@lakeshore-tt.test",
+        "fill input[name=password] value=docs-sync-pass",
+        "click button[type=submit]",
+        "wait [data-testid=meet-picker-welcome-steps]",
+        "click [data-testid=meet-picker-welcome-pause]",
+        "eval document.activeElement.blur()",
+        "screenshot fullPage=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+    },
+    "src/content/docs/host/images/getting-started-user-menu-tour.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Meet Builder top right: the user menu open on Account settings, Organization tools, the theme switch, Take the tour, Host guides and Sign out",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='User menu']",
+        "wait text=Take the tour",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 640,
+        "y": 0,
+        "width": 640,
+        "height": 310
+      },
+      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+    },
+    "src/content/docs/host/before-meet-day/images/go-live-ready-to-start.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
+      "description": "Ready to start? with one red row, Confirm the scoring method, and its Confirm button",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=go-live][data-state=blocked] >> visible=true",
+        "wait text=Ready to start?",
+        "wait networkidle",
+        "dump",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+    },
+    "src/content/docs/host/before-meet-day/images/go-live-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
+      "description": "Command Center with \"Start meet? The schedule is published and locked.\" under the Start meet button, with Cancel and Yes, start meet",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "clickif role=link[name='Confirm: Confirm the scoring method']",
+        "clickif role=button[name=/Confirm scoring method|Save and confirm/]",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "clickif role=button[name='Not now']",
+        "click [data-testid=go-live] >> visible=true",
+        "wait text=Yes, start meet",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 590
+      },
+      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+    },
+    "src/content/docs/host/before-meet-day/images/go-live-run-floor-idle.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
+      "description": "Command Center after Start meet: LIVE at the top left and \"No session in progress — it starts at the first score.\"",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build (then shoot go-live-confirm.png first, or confirm the scoring method as in its steps)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "clickif role=link[name='Confirm: Confirm the scoring method']",
+        "clickif role=button[name=/Confirm scoring method|Save and confirm/]",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "clickif role=button[name='Not now']",
+        "click [data-testid=go-live] >> visible=true",
+        "click role=button[name='Yes, start meet'] >> visible=true",
+        "wait networkidle",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "clickif role=button[name='Not now']",
+        "wait text=No session in progress",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 420
+      },
+      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
     }
   }
 }
