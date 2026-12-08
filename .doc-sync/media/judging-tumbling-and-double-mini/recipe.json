@@ -1,0 +1,122 @@
+{
+  "slug": "judging-tumbling-and-double-mini",
+  "kind": "walkthrough",
+  "title": "Tumbling and Double Mini: what changes",
+  "page": "src/content/docs/judges/enter-your-marks.mdx",
+  "anchor": "## Tumbling and Double Mini",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "{{state:panels[1].seat_urls.E1}}"
+    }
+  ],
+  "steps": [
+    {
+      "wait": "role=button[name='Go Now']",
+      "caption": "This is a tumbling execution seat.",
+      "hold": 2200,
+      "checkpoint": "tumbling-e1"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "tumbling-e1-pad"
+    },
+    {
+      "wait": "role=listitem[name='Element 8, not scored']",
+      "caption": "A tumbling pass has up to 8 elements, then Instability.",
+      "hold": 3600
+    },
+    {
+      "goto": "{{state:panels[2].seat_urls.E1}}",
+      "caption": "This is a Double Mini execution seat.",
+      "hold": 2200,
+      "checkpoint": "double-mini-e1"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "double-mini-e1-pad"
+    },
+    {
+      "wait": "role=button[name='Instability']",
+      "caption": "A Double Mini pass has 2 elements, then Instability.",
+      "hold": 3400
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Mark element 1.",
+      "hold": 1200
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']",
+      "caption": "Mark element 2.",
+      "hold": 1200
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']",
+      "caption": "Mark the landing.",
+      "hold": 1400,
+      "checkpoint": "double-mini-marks"
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "caption": "Select Submit Score.",
+      "hold": 2200,
+      "checkpoint": "double-mini-sent"
+    },
+    {
+      "goto": "{{state:panels[1].seat_urls.DD}}",
+      "caption": "This is a tumbling difficulty seat.",
+      "hold": 2200,
+      "checkpoint": "tumbling-dd"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "tumbling-dd-pad"
+    },
+    {
+      "wait": "role=button[name='8 quad']",
+      "caption": "The tumbling pad has a key for each amount of twist, from no twist to quad, then the shape.",
+      "hold": 5200
+    },
+    {
+      "goto": "{{state:panels[2].seat_urls.DD}}",
+      "caption": "This is a Double Mini difficulty seat.",
+      "hold": 2200,
+      "checkpoint": "double-mini-dd"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "caption": "Select Go Now.",
+      "hold": 1200,
+      "checkpoint": "double-mini-dd-pad"
+    },
+    {
+      "hover": "role=button[name=/^Element 1 is the Mounter/]",
+      "caption": "Element 1 shows a Mounter chip. Tap it to change it. Tumbling and Double Mini have no HD or time of flight seats.",
+      "zoom": 1.6,
+      "hold": 6500,
+      "checkpoint": "mounter-chip"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Redirecting in \\d+ seconds?",
+    "Redirecting in\\n\\s*- strong: \"\\d+\"",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),",
+    "Connecting…"
+  ],
+  "end_hold": 800
+}
