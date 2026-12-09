@@ -7,6 +7,7 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
   "setup": [
     {
       "goto": "{{state:panels[0].seat_urls.TF}}"

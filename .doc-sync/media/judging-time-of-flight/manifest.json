@@ -1,27 +1,80 @@
 {
   "slug": "judging-time-of-flight",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612071400",
+      "reason": "new",
+      "recorded_at": "2026-12-07T14:02:02Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-time-of-flight/v202612071400/judging-time-of-flight.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-time-of-flight/v202612071400/poster.jpg",
+      "captions": null,
+      "width": 1194,
+      "height": 834,
+      "seconds": 13.66,
+      "bytes": 253575,
+      "sha256": "ac2af76f88b3de3b37d9c624ed69571e54ade6713b821e72688f72b5bded66f9",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
+        "version": "v1.1.24",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-time-of-flight",
+        "render": "2026-12-07T14-01-46-182Z-1194x834.mp4"
+      },
+      "docs_base_sha": "cd32bee7bd2881dd7fa890ec3dcd55f478dd0c71",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 402,
+        "checkpoints": [
+          "go-now",
+          "tof-box",
+          "typed-tof",
+          "sent"
+        ],
+        "recorded_seconds": 14.65
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-time-of-flight/v202612071400/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "clip",
   "title": "Time of flight: type the routine total",
   "page": "src/content/docs/judges/enter-your-marks.mdx",
   "anchor": "## Time of flight",
   "current": {
-    "version": "v202612071400",
-    "reason": "new",
-    "recorded_at": "2026-12-07T14:02:02Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-time-of-flight/v202612071400/judging-time-of-flight.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-time-of-flight/v202612071400/poster.jpg",
+    "version": "v202612091236",
+    "reason": "drift: dark-mode button left the judge top bar; hide Herd dev badge",
+    "recorded_at": "2026-12-09T12:37:26Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-time-of-flight/v202612091236/judging-time-of-flight.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-time-of-flight/v202612091236/poster.jpg",
     "captions": null,
     "width": 1194,
     "height": 834,
-    "seconds": 13.66,
-    "bytes": 253575,
-    "sha256": "ac2af76f88b3de3b37d9c624ed69571e54ade6713b821e72688f72b5bded66f9",
+    "seconds": 13.122,
+    "bytes": 247602,
+    "sha256": "ab69b9c879161944fb72fd612206659786ece896c767af2e4ec62239a12b612f",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
-      "version": "v1.1.24",
+      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+      "version": "v1.1.26",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -30,9 +83,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-judging-time-of-flight",
-      "render": "2026-12-07T14-01-46-182Z-1194x834.mp4"
+      "render": "2026-12-09T12-37-10-480Z-1194x834.mp4"
     },
-    "docs_base_sha": "cd32bee7bd2881dd7fa890ec3dcd55f478dd0c71",
+    "docs_base_sha": "b0124f688fd9dc216acb879ed3dcf9308e36be15",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,20 +94,20 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 402,
+      "frames": 366,
       "checkpoints": [
         "go-now",
         "tof-box",
         "typed-tof",
         "sent"
       ],
-      "recorded_seconds": 14.65
+      "recorded_seconds": 13.03
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-time-of-flight/v202612071400/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-time-of-flight/v202612091236/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
