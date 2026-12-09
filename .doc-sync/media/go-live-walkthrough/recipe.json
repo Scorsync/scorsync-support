@@ -1,13 +1,13 @@
 {
   "slug": "go-live-walkthrough",
   "kind": "walkthrough",
-  "title": "Go live on meet morning",
+  "title": "Start the meet on meet morning",
   "page": "src/content/docs/host/before-meet-day/go-live.mdx",
-  "anchor": "## Go live",
+  "anchor": "## Start the meet",
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "[data-testid='host-tour-offer'], .fi-no-notification { display: none !important; }",
+  "style": "[data-testid='host-tour-offer'], .fi-no-notification { display: none !important; } #herd-ai-host { display: none !important; }",
   "setup": [
     {
       "goto": "/dev-login/admin"
