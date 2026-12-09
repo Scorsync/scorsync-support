@@ -1,0 +1,117 @@
+{
+  "slug": "judging-chair-run-a-routine",
+  "history": [
+    {
+      "version": "v202612091404",
+      "reason": "new",
+      "recorded_at": "2026-12-09T14:06:37Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612091404/judging-chair-run-a-routine.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612091404/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612091404/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 40.719,
+      "bytes": 2304608,
+      "sha256": "6d1c7e2e502e8cf156efda6f2000826527ea83a73a4e4b1b14ff82fe7ea50074",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-chair-run-a-routine",
+        "render": "2026-12-09T14-05-38-320Z-1194x834.mp4"
+      },
+      "docs_base_sha": "5fcd2a7f3c36dbbf7a65689fbf75125760bf2ffa",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 385,
+        "checkpoints": [
+          "dashboard",
+          "command-center",
+          "running-score",
+          "more-menu",
+          "incomplete",
+          "back"
+        ],
+        "recorded_seconds": 38.22
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-chair-run-a-routine/v202612091404/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
+  "kind": "walkthrough",
+  "title": "Chair: run a routine and move the panel on",
+  "page": "src/content/docs/judges/chair/index.mdx",
+  "anchor": "## Steps",
+  "current": {
+    "version": "v202612091407",
+    "reason": "new",
+    "recorded_at": "2026-12-09T14:10:05Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612091407/judging-chair-run-a-routine.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612091407/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612091407/captions.vtt",
+    "width": 1194,
+    "height": 834,
+    "seconds": 42.352,
+    "bytes": 2282277,
+    "sha256": "c1b835e91b97fb23184c83d398a1bc43d967d3e795c51d744019b40be99cc7ba",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+      "version": "v1.1.26",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "video": "support-judging-chair-run-a-routine",
+      "render": "2026-12-09T14-09-03-778Z-1194x834.mp4"
+    },
+    "docs_base_sha": "5fcd2a7f3c36dbbf7a65689fbf75125760bf2ffa",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 398,
+      "checkpoints": [
+        "dashboard",
+        "command-center",
+        "running-score",
+        "more-menu",
+        "incomplete",
+        "back"
+      ],
+      "recorded_seconds": 39.88
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/judging-chair-run-a-routine/v202612091407/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
