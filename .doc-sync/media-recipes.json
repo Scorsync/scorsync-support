@@ -1827,6 +1827,361 @@
         "height": 420
       },
       "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-csv-preview-needs-fixing.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "CSV preview: 3 rows ready, 1 row needs fixing, the birthdate error and the Ready to import list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='+ Add']",
+        "click text=Add from CSV",
+        "wait role=heading[name='Add athletes from CSV']",
+        "upload input[type=file] file=.doc-sync/fixtures/csv-one-row-needs-fixing.csv",
+        "wait .filepond--file-status-main:has-text('Upload complete')",
+        "click role=button[name='Next']",
+        "wait text=/rows? ready/",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/go-live-split-across-flights.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
+      "description": "Meet Builder status menu: Split across flights row with Move to A",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build && php artisan tinker --execute \"require '<docs-repo>/.doc-sync/fixtures/make-split-division.php';\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click [data-test=status-chip]",
+        "wait [data-test=flight-split]",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-search.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Command Center search with Eli Irwin typed: one athlete found, and the Scratch and Move actions",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "clickif role=button[name='Close checklist']",
+        "click role=combobox[name='Search athletes, gyms, judges'] >> visible=true",
+        "fill role=combobox[name='Search athletes, gyms, judges'] >> visible=true value=Eli Irwin",
+        "wait text=Riverside Bouncers · TUM L8",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 342,
+        "y": 64,
+        "width": 560,
+        "height": 300
+      },
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-drawer.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Athlete actions drawer for Eli Irwin: Tumbling card with Scratch Tumbling, Whole athlete section",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "clickif role=button[name='Close checklist']",
+        "click role=combobox[name='Search athletes, gyms, judges'] >> visible=true",
+        "fill role=combobox[name='Search athletes, gyms, judges'] >> visible=true value=Eli Irwin",
+        "wait text=Riverside Bouncers · TUM L8",
+        "wait networkidle",
+        "click text=Riverside Bouncers · TUM L8",
+        "click role=button[name='Meet-day changes']",
+        "wait text=Whole athlete",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 800,
+        "y": 0,
+        "width": 480,
+        "height": 560
+      },
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Scratch Eli Irwin from Tumbling sheet with No-show chosen",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "clickif role=button[name='Close checklist']",
+        "click role=combobox[name='Search athletes, gyms, judges'] >> visible=true",
+        "fill role=combobox[name='Search athletes, gyms, judges'] >> visible=true value=Eli Irwin",
+        "wait text=Riverside Bouncers · TUM L8",
+        "wait networkidle",
+        "click text=Riverside Bouncers · TUM L8",
+        "click role=button[name='Meet-day changes']",
+        "wait text=Whole athlete",
+        "wait networkidle",
+        "click role=button[name='Scratch Tumbling']",
+        "wait role=button[name='Scratch event']",
+        "click role=button[name='No-show']",
+        "wait networkidle",
+        "screenshot element=[data-test=confirm-sheet] >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-from-meet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Scratch Fay Pike from the meet sheet with Injury chosen",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "clickif role=button[name='Close checklist']",
+        "click role=combobox[name='Search athletes, gyms, judges'] >> visible=true",
+        "fill role=combobox[name='Search athletes, gyms, judges'] >> visible=true value=Fay Pike",
+        "wait text=Skyline Athletics · TUM L8",
+        "wait networkidle",
+        "click text=Skyline Athletics · TUM L8",
+        "click role=button[name='Meet-day changes']",
+        "wait text=Whole athlete",
+        "wait networkidle",
+        "click text=Scratch from the meet",
+        "wait text=Coach request",
+        "click role=button[name='Injury']",
+        "wait networkidle",
+        "screenshot element=[data-test=confirm-sheet] >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-undo.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "After Scratch event: Tumbling card reads Scratched with Undo scratch, and the Undo toast (changes data: shoot last)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "clickif role=button[name='Close checklist']",
+        "click role=combobox[name='Search athletes, gyms, judges'] >> visible=true",
+        "fill role=combobox[name='Search athletes, gyms, judges'] >> visible=true value=Eli Irwin",
+        "wait text=Riverside Bouncers · TUM L8",
+        "click text=Riverside Bouncers · TUM L8",
+        "click role=button[name='Meet-day changes']",
+        "wait text=Whole athlete",
+        "click role=button[name='Scratch Tumbling']",
+        "wait role=button[name='Scratch event']",
+        "click role=button[name='No-show']",
+        "click role=button[name='Scratch event']",
+        "wait text=Scratched from Tumbling · undo",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 450,
+        "y": 0,
+        "width": 830,
+        "height": 800
+      },
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-create-a-meet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Choose a meet with New meet at the top right and the meet list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "wait text=Choose a meet",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-create-sanction.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "New meet: the USAG sanction ID box and Continue",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/create-meet",
+        "wait role=button[name='Continue']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-create-details.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "New meet filled in without a sanction: title, timezone, dates, location and venue, with Create meet",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/create-meet",
+        "click role=button[name='Continue']",
+        "wait text=Meet title",
+        "fill role=textbox[name=/^Meet title/] value=Riverbend Winter Invitational 2027",
+        "fill input[type=date] >> nth=0 value=2027-01-16",
+        "fill input[type=date] >> nth=1 value=2027-01-17",
+        "fill role=textbox[name=/^Location/] value=Riverbend, OR",
+        "fill role=textbox[name=/^Venue/] value=Riverbend Community Gym",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-seat-add-judge.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "The Add judge window on Judges: search box, Add several, Sync from USAG, Paste a list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/judge-assignments-page",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Sign in…']",
+        "click role=button[name='Add judge']",
+        "wait text=Paste a list",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-create-meet-builder.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Meet Builder for the new meet right after Create meet, with Meet created successfully (creates a meet: shoot last)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1120x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/create-meet",
+        "click role=button[name='Continue']",
+        "wait text=Meet title",
+        "fill role=textbox[name=/^Meet title/] value=Riverbend Winter Invitational 2027",
+        "fill input[type=date] >> nth=0 value=2027-01-16",
+        "fill input[type=date] >> nth=1 value=2027-01-17",
+        "fill role=textbox[name=/^Location/] value=Riverbend, OR",
+        "fill role=textbox[name=/^Venue/] value=Riverbend Community Gym",
+        "click role=button[name='Create meet']",
+        "wait text=Meet created successfully",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
     }
   }
 }
