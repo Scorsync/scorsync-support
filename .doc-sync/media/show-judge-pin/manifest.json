@@ -2,6 +2,58 @@
   "slug": "show-judge-pin",
   "history": [
     {
+      "version": "v202612081315",
+      "reason": "reshoot: Command Center redesign (big drift); hide Herd badge",
+      "recorded_at": "2026-12-08T13:16:47Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612081315/show-judge-pin.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612081315/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 12.935,
+      "bytes": 749261,
+      "sha256": "9738a63656e0c921767b4af5a8a30d64f4b6ad93c8ef02e3261e33cf34c96aac",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-show-judge-pin",
+        "render": "2026-12-08T13-16-21-017Z-1280x800.mp4"
+      },
+      "docs_base_sha": "f4d63fd567aaccfe7fe34996a818f92361a51195",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 260,
+        "checkpoints": [
+          "schedule",
+          "panel-drawer",
+          "panel-seats",
+          "pin-shown"
+        ],
+        "recorded_seconds": 13.47
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/show-judge-pin/v202612081315/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612071220",
       "reason": "drift: Synchro pace chip 4m->5m ahead (live counter); added pace-chip text_mask",
       "recorded_at": "2026-12-07T12:22:09Z",
@@ -163,17 +215,17 @@
   "page": "src/content/docs/scoring-table/show-or-reset-a-pin.mdx",
   "anchor": "## Show a PIN",
   "current": {
-    "version": "v202612081315",
-    "reason": "reshoot: Command Center redesign (big drift); hide Herd badge",
-    "recorded_at": "2026-12-08T13:16:47Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612081315/show-judge-pin.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612081315/poster.jpg",
+    "version": "v202612091228",
+    "reason": "drift: live updates now on; Not live status left the schedule",
+    "recorded_at": "2026-12-09T12:29:51Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612091228/show-judge-pin.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/show-judge-pin/v202612091228/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 12.935,
-    "bytes": 749261,
-    "sha256": "9738a63656e0c921767b4af5a8a30d64f4b6ad93c8ef02e3261e33cf34c96aac",
+    "seconds": 12.109,
+    "bytes": 745922,
+    "sha256": "85ef91ec0fa39f214bb323bbc339753e1efc65975588d0feec387e1cb30f4cfe",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -187,9 +239,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-show-judge-pin",
-      "render": "2026-12-08T13-16-21-017Z-1280x800.mp4"
+      "render": "2026-12-09T12-29-27-106Z-1280x800.mp4"
     },
-    "docs_base_sha": "f4d63fd567aaccfe7fe34996a818f92361a51195",
+    "docs_base_sha": "b0124f688fd9dc216acb879ed3dcf9308e36be15",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -198,20 +250,20 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 260,
+      "frames": 232,
       "checkpoints": [
         "schedule",
         "panel-drawer",
         "panel-seats",
         "pin-shown"
       ],
-      "recorded_seconds": 13.47
+      "recorded_seconds": 12.11
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/show-judge-pin/v202612081315/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/show-judge-pin/v202612091228/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
