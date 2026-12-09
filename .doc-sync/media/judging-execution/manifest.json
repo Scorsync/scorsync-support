@@ -2,6 +2,62 @@
   "slug": "judging-execution",
   "history": [
     {
+      "version": "v202612061407",
+      "reason": "new",
+      "recorded_at": "2026-12-06T14:10:56Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612061407/judging-execution.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612061407/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612061407/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 67.879,
+      "bytes": 1207453,
+      "sha256": "e35e9c448d8322be8be55029231724d160b4d29a6c7f94454ae531fabfafe4b9",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
+        "version": "v1.1.24",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-execution",
+        "render": "2026-12-06T14-09-41-851Z-1194x834.mp4"
+      },
+      "docs_base_sha": "54b2a28dafc60297b98a39b8e7b74662f0afb7fd",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 640,
+        "checkpoints": [
+          "go-now",
+          "scoring",
+          "four-marks",
+          "fix-element-2",
+          "ten-marks",
+          "instability",
+          "check-score",
+          "sent"
+        ],
+        "recorded_seconds": 65.85
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-execution/v202612061407/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612061402",
       "reason": "new",
       "recorded_at": "2026-12-06T14:05:54Z",
@@ -62,22 +118,22 @@
   "page": "src/content/docs/judges/enter-your-marks.mdx",
   "anchor": "## Execution",
   "current": {
-    "version": "v202612061407",
-    "reason": "new",
-    "recorded_at": "2026-12-06T14:10:56Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612061407/judging-execution.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612061407/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612061407/captions.vtt",
+    "version": "v202612091000",
+    "reason": "reshoot: judge top bar changed (Ask Scorsync and dark mode moved to Account menu); hide Herd badge; Live updates on",
+    "recorded_at": "2026-12-09T10:04:08Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612091000/judging-execution.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612091000/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-execution/v202612091000/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 67.879,
-    "bytes": 1207453,
-    "sha256": "e35e9c448d8322be8be55029231724d160b4d29a6c7f94454ae531fabfafe4b9",
+    "seconds": 66.525,
+    "bytes": 1217603,
+    "sha256": "c13e590cad5d26e91c3dba37718e06082822a0bac0c248e8804a4e13933393de",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
-      "version": "v1.1.24",
+      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+      "version": "v1.1.26",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -86,9 +142,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-judging-execution",
-      "render": "2026-12-06T14-09-41-851Z-1194x834.mp4"
+      "render": "2026-12-09T10-02-52-601Z-1194x834.mp4"
     },
-    "docs_base_sha": "54b2a28dafc60297b98a39b8e7b74662f0afb7fd",
+    "docs_base_sha": "2ffd116ad4bdfe73e3d713a2d138698d022f985d",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -97,7 +153,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 640,
+      "frames": 631,
       "checkpoints": [
         "go-now",
         "scoring",
@@ -108,13 +164,13 @@
         "check-score",
         "sent"
       ],
-      "recorded_seconds": 65.85
+      "recorded_seconds": 64.11
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-execution/v202612061407/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-execution/v202612091000/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
