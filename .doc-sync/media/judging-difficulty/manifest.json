@@ -2,6 +2,63 @@
   "slug": "judging-difficulty",
   "history": [
     {
+      "version": "v202612070808",
+      "reason": "new",
+      "recorded_at": "2026-12-07T08:11:53Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612070808/judging-difficulty.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612070808/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612070808/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 68.268,
+      "bytes": 1843630,
+      "sha256": "88c90fafcd739131178ebba81798c6c4d3dff2447edb2d5487327be870ce568f",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
+        "version": "v1.1.24",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-difficulty",
+        "render": "2026-12-07T08-10-05-783Z-1194x834.mp4"
+      },
+      "docs_base_sha": "bf7a4dfc6c108fc529100ff91b0feaece4b11ceb",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 610,
+        "checkpoints": [
+          "go-now",
+          "first-voluntary",
+          "empty-list",
+          "as-carded",
+          "typing",
+          "typed-element",
+          "repeat",
+          "total",
+          "sent"
+        ],
+        "recorded_seconds": 67.78
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-difficulty/v202612070808/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612070802",
       "reason": "new",
       "recorded_at": "2026-12-07T08:06:34Z",
@@ -64,22 +121,22 @@
   "page": "src/content/docs/judges/enter-your-marks.mdx",
   "anchor": "## Difficulty",
   "current": {
-    "version": "v202612070808",
-    "reason": "new",
-    "recorded_at": "2026-12-07T08:11:53Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612070808/judging-difficulty.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612070808/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612070808/captions.vtt",
+    "version": "v202612091238",
+    "reason": "reshoot: hide Herd dev badge; dark-mode button left judge top bar",
+    "recorded_at": "2026-12-09T12:42:24Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612091238/judging-difficulty.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612091238/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-difficulty/v202612091238/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 68.268,
-    "bytes": 1843630,
-    "sha256": "88c90fafcd739131178ebba81798c6c4d3dff2447edb2d5487327be870ce568f",
+    "seconds": 66.877,
+    "bytes": 1785150,
+    "sha256": "d6d3a78241d23640b9117ad60cf92bd5402ee72a883d3d0841cd89b9d665f64f",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
-      "version": "v1.1.24",
+      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+      "version": "v1.1.26",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -88,9 +145,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-judging-difficulty",
-      "render": "2026-12-07T08-10-05-783Z-1194x834.mp4"
+      "render": "2026-12-09T12-40-37-016Z-1194x834.mp4"
     },
-    "docs_base_sha": "bf7a4dfc6c108fc529100ff91b0feaece4b11ceb",
+    "docs_base_sha": "846ef826bd20d5a4bde3fc616c502767da34943c",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -99,7 +156,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 610,
+      "frames": 544,
       "checkpoints": [
         "go-now",
         "first-voluntary",
@@ -111,13 +168,13 @@
         "total",
         "sent"
       ],
-      "recorded_seconds": 67.78
+      "recorded_seconds": 64.37
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-difficulty/v202612070808/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-difficulty/v202612091238/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
