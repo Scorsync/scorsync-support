@@ -2,6 +2,60 @@
   "slug": "judging-horizontal-displacement",
   "history": [
     {
+      "version": "v202612071227",
+      "reason": "new",
+      "recorded_at": "2026-12-07T12:29:53Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612071227/judging-horizontal-displacement.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612071227/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612071227/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 47.482,
+      "bytes": 530391,
+      "sha256": "885bf600d98f86cc2a52315f3d4ebc50366ab3ac02174618979944717d1081eb",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
+        "version": "v1.1.24",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-horizontal-displacement",
+        "render": "2026-12-07T12-29-00-539Z-1194x834.mp4"
+      },
+      "docs_base_sha": "72c2ca98ae617e4b653c0ba366bc555169bd3f04",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 593,
+        "checkpoints": [
+          "go-now",
+          "hd-pad",
+          "first-mark",
+          "long-side",
+          "ten-marks",
+          "sent"
+        ],
+        "recorded_seconds": 46.77
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-horizontal-displacement/v202612071227/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612071224",
       "reason": "new",
       "recorded_at": "2026-12-07T12:27:16Z",
@@ -61,22 +115,22 @@
   "page": "src/content/docs/judges/enter-your-marks.mdx",
   "anchor": "## Horizontal displacement",
   "current": {
-    "version": "v202612071227",
-    "reason": "new",
-    "recorded_at": "2026-12-07T12:29:53Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612071227/judging-horizontal-displacement.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612071227/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612071227/captions.vtt",
+    "version": "v202612091233",
+    "reason": "drift: dark-mode button left the judge top bar; hide Herd dev badge",
+    "recorded_at": "2026-12-09T12:35:57Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612091233/judging-horizontal-displacement.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612091233/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-horizontal-displacement/v202612091233/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 47.482,
-    "bytes": 530391,
-    "sha256": "885bf600d98f86cc2a52315f3d4ebc50366ab3ac02174618979944717d1081eb",
+    "seconds": 46.638,
+    "bytes": 535608,
+    "sha256": "4b2add1aaded984601fbc6ad51c2f98a5c0282d474f3442bff5bb219014fb09a",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0c5de73d32921215ccfe5a971f636d25aae3fe54",
-      "version": "v1.1.24",
+      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+      "version": "v1.1.26",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -85,9 +139,9 @@
       "repo": "Scorsync/reel",
       "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
       "video": "support-judging-horizontal-displacement",
-      "render": "2026-12-07T12-29-00-539Z-1194x834.mp4"
+      "render": "2026-12-09T12-35-05-989Z-1194x834.mp4"
     },
-    "docs_base_sha": "72c2ca98ae617e4b653c0ba366bc555169bd3f04",
+    "docs_base_sha": "b0124f688fd9dc216acb879ed3dcf9308e36be15",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -96,7 +150,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 593,
+      "frames": 569,
       "checkpoints": [
         "go-now",
         "hd-pad",
@@ -105,13 +159,13 @@
         "ten-marks",
         "sent"
       ],
-      "recorded_seconds": 46.77
+      "recorded_seconds": 44.04
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-horizontal-displacement/v202612071227/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-horizontal-displacement/v202612091233/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
