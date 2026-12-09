@@ -1,0 +1,100 @@
+{
+  "slug": "judging-chair-run-a-routine",
+  "kind": "walkthrough",
+  "title": "Chair: run a routine and move the panel on",
+  "page": "src/content/docs/judges/chair/index.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "wait": "role=link[name='Start Scoring']"
+    }
+  ],
+  "steps": [
+    {
+      "hover": "text=On the floor now",
+      "caption": "Your Dashboard shows the athlete on the floor.",
+      "zoom": 1.4,
+      "hold": 2600,
+      "checkpoint": "dashboard"
+    },
+    {
+      "click": "role=link[name='Start Scoring']",
+      "caption": "Select Start Scoring.",
+      "hold": 1200,
+      "checkpoint": "command-center"
+    },
+    {
+      "hover": "text=Judge scores",
+      "caption": "Each card is one judge. Waiting means no mark yet. The card shows Submitted when the mark arrives.",
+      "zoom": 1,
+      "hold": 4200
+    },
+    {
+      "hover": "text=Running score",
+      "caption": "The running score adds the marks as they arrive and shows who you still wait on.",
+      "zoom": 1.5,
+      "hold": 3600,
+      "checkpoint": "running-score"
+    },
+    {
+      "click": "role=button[name='More actions for this athlete']",
+      "caption": "Select More for the less common actions.",
+      "zoom": 1,
+      "hold": 1000
+    },
+    {
+      "hover": "role=menuitem[name='Reset scores']",
+      "caption": "Change a level or scratch, ask the host for a correction, score 0, or reset the timer or the scores. Back to flight is the button beside More.",
+      "zoom": 1.8,
+      "hold": 3600,
+      "checkpoint": "more-menu"
+    },
+    {
+      "hover": "role=button[name='Back to flight']",
+      "zoom": 1,
+      "hold": 2200
+    },
+    {
+      "press": "Escape",
+      "caption": "Press Escape to close the menu.",
+      "zoom": 1,
+      "hold": 1400
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "caption": "When every mark is in, select Confirm & next athlete. All tablets move to the next athlete.",
+      "hold": 1200
+    },
+    {
+      "wait": "text=Incomplete Submissions",
+      "caption": "If a judge has not submitted, Scorsync tells you who. Wait for them, or enter the mark from paper.",
+      "zoom": 1.4,
+      "hold": 4000,
+      "checkpoint": "incomplete"
+    },
+    {
+      "click": "role=button[name='Cancel']",
+      "caption": "Select Cancel to wait.",
+      "zoom": 1,
+      "hold": 1400,
+      "checkpoint": "back"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?(\\.\\d{2})?( ?[AP]M)?",
+    "Waiting on [A-Z0-9, ]+",
+    "(E1|E2|DD|HD|TF)(, (E1|E2|DD|HD|TF))*",
+    "\\d+ of \\d+ (seats|in)\\b[^\\n]*",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)"
+  ],
+  "end_hold": 800,
+  "style": "#herd-ai-host { display: none !important; }"
+}
