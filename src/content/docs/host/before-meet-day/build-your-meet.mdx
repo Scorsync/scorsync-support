@@ -20,7 +20,7 @@ Do this first, once your account works (Scorsync Cloud: see [Sign up for Scorsyn
 
 1. On **Choose a meet**, select **New meet**. If you don't see it, select the meet name at the top left, then **All meets**.
 
-   ![Choose a meet, with New meet at the top right, the last opened meet with Continue, and the Lakeshore Fall Classic 2026 meet in the list](./images/build-your-meet-create-a-meet.png)
+   ![Choose a meet, with New meet at the top right, a search box, and the meets under Active & upcoming and Past](./images/build-your-meet-create-a-meet.png)
 
 2. Under **USAG sanction ID**, type your sanction number, then select **Continue**. No sanction? Leave it blank and select **Continue**.
 
@@ -54,9 +54,15 @@ If your athletes came in from USAG when you created the meet, skip to [Add sessi
 
 1. In the **Find athlete** box at the top, select **+ Add** at its right end, then **Add from CSV**. (The same menu has **Add athlete**, **Sync from USAG** and **Import from ProScore or TScore**.)
 
-2. Choose your file, check the preview of new athletes, then select **Apply changes**.
+2. Choose your file, then select **Next**.
 
-3. Check that your athletes are in the list on the left, or in the **Athletes** tab. Their divisions are worked out for you from level, age and gender.
+3. Check the preview. If a row has a problem, the preview says how many rows are ready and how many need fixing, for example "3 rows ready, 1 row needs fixing". **Apply changes** stays grey until every row is fixed. Fix the rows in your spreadsheet, then select **Replace file**.
+
+   ![The CSV preview: "3 rows ready, 1 row needs fixing", the error for row 5 ("Birthdate is required for a new athlete: it sets their competition age and age group. Use a date like 2012-05-15."), and Ready to import with three athletes](./images/build-your-meet-csv-preview-needs-fixing.png)
+
+4. Select **Apply changes**.
+
+5. Check that your athletes are in the list on the left, or in the **Athletes** tab. Their divisions are worked out for you from level, age and gender.
 
 </Steps>
 
@@ -126,6 +132,8 @@ A session's panel appears only once the session has athletes in that event.
 
 ## If something goes wrong
 
+- **"Birthdate is required for a new athlete" in the CSV preview.** A new athlete in your file has no birthdate. Add it in a date like 2012-05-15, then select **Replace file**. An athlete already in the meet can keep a blank birthdate.
+- **"Birthdate not recognized" in the CSV preview.** Write the date like 2012-05-15, 05/15/2012 or 05/15/12, then select **Replace file**.
 - **"AthleteID is required" in the CSV preview.** A row in your file has no AthleteID. The preview names the line. Give that athlete an AthleteID (a guest without a USA Gymnastics number can use GUEST-01), then add the file again. Nothing is added until every row has one.
 - **"Schedule is locked"**. The schedule is locked. See [Lock the schedule](/host/before-meet-day/lock-the-schedule/#unlock-it), or for meet-day changes, [Meet-day changes](/host/meet-day-changes/).
 - **A session shows "TRA: no panel" (or another event).** Its judges aren't seated yet. Seat them in **Judges**.
