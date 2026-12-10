@@ -1,0 +1,79 @@
+{
+  "slug": "judging-data-entry-open-flight",
+  "kind": "walkthrough",
+  "title": "Data entry: sign in and open your flight",
+  "page": "src/content/docs/scoring-table/key-scores.mdx",
+  "anchor": "## Sign in and open your flight",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "/login"
+    }
+  ],
+  "steps": [
+    {
+      "type": "role=textbox[name='Email address']",
+      "text": "dataentry@scorsync.com",
+      "caption": "Type the username from your data-entry card.",
+      "zoom": 1.5,
+      "hold": 900,
+      "checkpoint": "login"
+    },
+    {
+      "type": "internal:label=\"Password or PIN\"s",
+      "text": "testing",
+      "caption": "Type the password from the card.",
+      "hold": 900,
+      "checkpoint": "typed"
+    },
+    {
+      "click": "role=button[name='Log in' s]",
+      "caption": "Select Log in.",
+      "hold": 600
+    },
+    {
+      "wait": "text=Your next panel",
+      "caption": "Your Dashboard shows your next panel.",
+      "zoom": 1,
+      "hold": 2500,
+      "checkpoint": "dashboard"
+    },
+    {
+      "click": "text=Open data entry",
+      "caption": "Select Open data entry.",
+      "hold": 600
+    },
+    {
+      "hover": "text=routines scored",
+      "caption": "The start list shows how many routines are scored.",
+      "zoom": 1.4,
+      "hold": 2500,
+      "checkpoint": "start-list"
+    },
+    {
+      "click": "text=Score Next",
+      "caption": "Select Score Next. It opens the first athlete with no score.",
+      "hold": 600,
+      "zoom": 1.4
+    },
+    {
+      "hover": "text=\"Routine 1\"",
+      "caption": "Key the marks from the paper slip into these boxes. Routine 1 has no DD box at this level. The next video shows how.",
+      "zoom": 1.3,
+      "hold": 4000,
+      "checkpoint": "routine-1"
+    }
+  ],
+  "style": "#email, #password, input[name=email], input[name=password] { filter: blur(7px); } section[aria-labelledby=dev-quick-login] { display: none !important; } #herd-ai-host { display: none !important; }",
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ seconds?",
+    "\\d+ (minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 800
+}
