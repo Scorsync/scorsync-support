@@ -1,0 +1,113 @@
+{
+  "slug": "judging-chair-add-deduction",
+  "history": [
+    {
+      "version": "v202612101245",
+      "reason": "new",
+      "recorded_at": "2026-12-10T12:47:40Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-add-deduction/v202612101245/judging-chair-add-deduction.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-add-deduction/v202612101245/poster.jpg",
+      "captions": null,
+      "width": 1194,
+      "height": 834,
+      "seconds": 16.763,
+      "bytes": 633324,
+      "sha256": "3a36643ff30495e51344f2e632e76a4a3e102adb6632e5bd7ba940d8ae141bd7",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ec6849f25f17a80cfeb3df5fdf5f6c54ac2756fa",
+        "version": "v1.1.28",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-judging-chair-add-deduction",
+        "render": "2026-12-10T12-47-11-554Z-1194x834.mp4"
+      },
+      "docs_base_sha": "ff1395f8f602038a95efec0ea4bdd14c464e0447",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 166,
+        "checkpoints": [
+          "command-center",
+          "nd-open",
+          "total-nd",
+          "hidden"
+        ],
+        "recorded_seconds": 17.39
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-chair-add-deduction/v202612101245/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
+  "kind": "clip",
+  "title": "Chair: add a neutral deduction",
+  "page": "src/content/docs/judges/chair/override-and-penalties.mdx",
+  "anchor": "## Add a deduction or penalty",
+  "current": {
+    "version": "v202612101247",
+    "reason": "new",
+    "recorded_at": "2026-12-10T12:49:47Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-add-deduction/v202612101247/judging-chair-add-deduction.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-add-deduction/v202612101247/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 16.769,
+    "bytes": 725834,
+    "sha256": "d9946c625a192547880863a08eda20e05052ea4f31f26f5fad8920f0b9d30248",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "ec6849f25f17a80cfeb3df5fdf5f6c54ac2756fa",
+      "version": "v1.1.28",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "video": "support-judging-chair-add-deduction",
+      "render": "2026-12-10T12-49-17-971Z-1194x834.mp4"
+    },
+    "docs_base_sha": "ff1395f8f602038a95efec0ea4bdd14c464e0447",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 145,
+      "checkpoints": [
+        "command-center",
+        "nd-open",
+        "total-nd",
+        "hidden"
+      ],
+      "recorded_seconds": 17.0
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/judging-chair-add-deduction/v202612101247/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
