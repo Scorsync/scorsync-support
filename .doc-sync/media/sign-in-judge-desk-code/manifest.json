@@ -2,6 +2,58 @@
   "slug": "sign-in-judge-desk-code",
   "history": [
     {
+      "version": "v202612091230",
+      "reason": "drift: hide Herd dev badge; new production build",
+      "recorded_at": "2026-12-09T12:31:32Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612091230/sign-in-judge-desk-code.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612091230/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 15.172,
+      "bytes": 618665,
+      "sha256": "f49dc5d37da9796ec9228c6e3f9fdd7f5dd0ed7fc1d4dfe40d4f1e21f75bc717",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-sign-in-judge-desk-code",
+        "render": "2026-12-09T12-31-04-930Z-1280x800.mp4"
+      },
+      "docs_base_sha": "b0124f688fd9dc216acb879ed3dcf9308e36be15",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 127,
+        "checkpoints": [
+          "stations",
+          "desk",
+          "code",
+          "next"
+        ],
+        "recorded_seconds": 15.3
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/sign-in-judge-desk-code/v202612091230/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612061221",
       "reason": "drift: new empty status live region in top bar; blur the desk code",
       "recorded_at": "2026-12-06T12:22:45Z",
@@ -267,33 +319,33 @@
   "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
   "anchor": "## A desk code",
   "current": {
-    "version": "v202612091230",
-    "reason": "drift: hide Herd dev badge; new production build",
-    "recorded_at": "2026-12-09T12:31:32Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612091230/sign-in-judge-desk-code.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612091230/poster.jpg",
+    "version": "v202612111232",
+    "reason": "drift: Stations page has new Displays section",
+    "recorded_at": "2026-12-11T12:33:57Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612111232/sign-in-judge-desk-code.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612111232/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 15.172,
-    "bytes": 618665,
-    "sha256": "f49dc5d37da9796ec9228c6e3f9fdd7f5dd0ed7fc1d4dfe40d4f1e21f75bc717",
+    "seconds": 15.306,
+    "bytes": 623547,
+    "sha256": "789e1ae666ad29c1cd1bc943c6194ed85aeced5a94a6ea493b75d73f3b77e592",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
-      "version": "v1.1.26",
+      "sha": "6e15a53f324e4c0c46cafd8a6527c3fd1772885c",
+      "version": "v1.1.33",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
       "video": "support-sign-in-judge-desk-code",
-      "render": "2026-12-09T12-31-04-930Z-1280x800.mp4"
+      "render": "2026-12-11T12-33-30-216Z-1280x800.mp4"
     },
-    "docs_base_sha": "b0124f688fd9dc216acb879ed3dcf9308e36be15",
+    "docs_base_sha": "1f573596737f553a4b66a8e85b84f2f0fbdcd420",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -309,13 +361,13 @@
         "code",
         "next"
       ],
-      "recorded_seconds": 15.3
+      "recorded_seconds": 15.74
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/sign-in-judge-desk-code/v202612091230/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/sign-in-judge-desk-code/v202612111232/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
