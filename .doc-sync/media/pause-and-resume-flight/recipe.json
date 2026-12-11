@@ -1,0 +1,70 @@
+{
+  "slug": "pause-and-resume-flight",
+  "kind": "clip",
+  "title": "Pause and resume a flight",
+  "page": "src/content/docs/scoring-table/pause-and-resume.mdx",
+  "anchor": "## Pause from the Command Center",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "pause": 700,
+      "checkpoint": "schedule"
+    },
+    {
+      "click": "role=button[name='Trampoline A']",
+      "zoom": 1.5,
+      "hold": 900,
+      "checkpoint": "panel-drawer"
+    },
+    {
+      "click": "role=button[name='Pause flight']",
+      "zoom": 1.3,
+      "hold": 2000,
+      "checkpoint": "paused"
+    },
+    {
+      "click": "role=button[name='Resume flight']",
+      "zoom": 1.3,
+      "hold": 1500,
+      "checkpoint": "resumed"
+    }
+  ],
+  "mask": [
+    "[data-testid='meet-clock']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(on time|(\\d+[dhm] )+(ahead|behind))",
+    "\\d+ devices? connected"
+  ],
+  "end_hold": 800
+}
