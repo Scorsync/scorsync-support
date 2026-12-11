@@ -14,7 +14,7 @@ Do this a few days before the meet, so you, the chair and a judge know the scree
 ## Before you start
 
 - The meet is built in Meet Builder and judges are seated. It doesn't need to be ready to start.
-- The meet hasn't started and has no scores.
+- The meet hasn't started. If it already has scores, the rehearsal deletes them first (see below).
 - A chair and at least one judge can sign in on tablets. See [Get judges signed in and scoring](/scoring-table/get-judges-signed-in/).
 
 ## Start the rehearsal
@@ -30,6 +30,8 @@ Do this a few days before the meet, so you, the chair and a judge know the scree
 3. When it asks "Open judge panels for practice scores?", select **Start rehearsal** again.
 
    ![Ready to start? with two rows to fix, and "Open judge panels for practice scores?" with Cancel and Start rehearsal](./images/rehearse-start-confirm.png)
+
+   If the meet already has scores, it asks "Delete … scores and rehearse?" instead. Check the number, then select **Delete and rehearse**. This can't be undone.
 
 4. To have Scorsync play the judges who aren't there, turn on **Simulate judges**.
 
@@ -77,6 +79,10 @@ For the email and PIN, a sign-in QR and the chair's panel sign-in, see [Get judg
 
 </Steps>
 
+To check the Awards desk during the rehearsal, select **Awards** in the list on the left. Before a rehearsal it is grey: "Awards opens when the meet starts."
+
+![Ready to start? with the pointer on the grey Awards item and the tip "Awards opens when the meet starts."](./images/rehearse-awards-locked.png)
+
 :::note
 Practice scores never appear on the venue results screen or on scorsync.com. Now and then one simulated score is set well apart from the others, so the chair sees the [out-of-range flag](/judges/chair/out-of-range-flag/) before meet day.
 :::
@@ -105,6 +111,10 @@ Use this to see results, rankings and awards fill up, with no one on the tablets
 
 Simulated scores are practice scores like any other: End rehearsal deletes them. A score a real judge entered stays as it is.
 
+:::review
+"Delete … scores and rehearse?" and the "This meet has … scores" messages come from scorsync PR #3499 (SCO-3417), not from walking the app: the demo meet in Build has no scores. Check them on a Build meet that holds scores.
+:::
+
 ## End the rehearsal
 
 <Steps>
@@ -127,7 +137,9 @@ If you change how the meet is scored after the rehearsal, the new way applies to
 
 ## If something goes wrong
 
-- **There's no Start rehearsal button.** The meet is live, or it already has scores. If it's live and nobody has scored yet, [return it to Build](/host/before-meet-day/go-live/#go-back-to-build) first. Otherwise, contact Scorsync support (support@scorsync.com).
+- **There's no Start rehearsal button.** The meet is live. If nobody has scored yet, [return it to Build](/host/before-meet-day/go-live/#go-back-to-build) first. Otherwise, contact Scorsync support (support@scorsync.com).
+- **"This meet has … scores. Reset it before a rehearsal."** Scorsync can't delete these scores from here, for example because the competition already started. Select **Settings › Reset** and reset the meet there. A co-host sees "Its host must reset it before a rehearsal": ask the host.
+- **"Scores changed. Nothing was deleted."** Someone scored while you were confirming. Check the new number and try again.
 - **I can't find the judge's code.** Rehearsal has no separate screen for it. Use Command Center → **Stations** → **Judge panels** → **Sign in someone**. Only the host or the meet's referee sees it.
 - **No simulated scores arrive.** Check that **Simulate judges** is on. Scorsync fills a seat only after a real judge on the same panel submits, and only seats that have a judge assigned.
 - **There's no Start meet button on Ready to start?** You're still rehearsing. End the rehearsal first, or use **Start meet** at the top of Command Center: it ends the rehearsal and deletes the practice scores for you. See [Start the meet](/host/before-meet-day/go-live/).

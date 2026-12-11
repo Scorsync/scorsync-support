@@ -2182,6 +2182,189 @@
       ],
       "crop": null,
       "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+    },
+    "src/content/docs/host/before-meet-day/images/rehearse-awards-locked.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
+      "description": "Ready to start? before a rehearsal, pointer on the grey Awards item: tip 'Awards opens when the meet starts.'",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "clickif role=button[name='Close checklist']",
+        "wait role=button[name='Start rehearsal']",
+        "hover [data-locked-reason]",
+        "wait [data-testid=sidenav-locked-tip]",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/meet-day-changes/images/add-a-late-entry-same-name.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/add-a-late-entry.mdx",
+      "description": "Add athlete warning after Save athlete for a second Mia Brooks: 'An athlete named Mia Brooks is already in the meet (...). Is this a different person?' with Open existing athlete",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='+ Add']",
+        "click text=Add athlete",
+        "wait text=First name",
+        "select role=combobox[name=/^Club/] label=Highland Flyers",
+        "fill role=textbox[name=/^First name/] value=Mia",
+        "fill role=textbox[name=/^Last name/] value=Brooks",
+        "select role=combobox[name=/^Gender/] index=1",
+        "fill .fi-modal-open input[type=date] value=2012-05-04",
+        "click role=button[name='Save athlete']",
+        "wait text=Is this a different person?",
+        "screenshot element=.fi-modal-open [class*=callout]"
+      ],
+      "crop": null,
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-early-warmup.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Session 1's warm-up editor open from the Warm-up bar: Starts, Length, Early start (Off), Remove warm-up and Done",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name=/^Warm-up/]",
+        "wait text=Early start",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 575,
+        "y": 330,
+        "width": 690,
+        "height": 130
+      },
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-add-display.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "Stations > Displays after Add display: the TV 1 card, Not joined, the /tv address, the 6-digit code with Copy and a QR code, Setup, Rename, New code, Remove",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=add-display]",
+        "wait [data-testid^=display-code-]",
+        "screenshot element=[data-testid^=display-card-]"
+      ],
+      "crop": null,
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-code-page.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "The TV's /tv page: Enter display code with the keypad and Join",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "viewport": "1280x720",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /tv",
+        "wait #tv-code",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-online.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "Stations > Displays after the TV joined: the TV 1 card reads Online, with Setup, Rename, New code and Remove",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=add-display]",
+        "wait [data-testid^=display-code-]",
+        "tvjoin [data-testid^=display-code-]",
+        "back",
+        "clickif role=button[name='Close checklist']",
+        "wait [data-testid^=display-state-]:has-text('Online')",
+        "screenshot element=[data-testid^=display-card-]"
+      ],
+      "crop": null,
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-tv-showing.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "The TV after Join during a session (run seed): Trampoline, Tumbling, Double Mini and Synchro, each with the latest score, Up now and the top 4; meet and session names at the bottom",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=add-display]",
+        "wait [data-testid^=display-code-]",
+        "tvjoin [data-testid^=display-code-]",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
     }
   }
 }
