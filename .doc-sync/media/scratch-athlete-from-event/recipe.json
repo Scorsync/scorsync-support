@@ -1,0 +1,89 @@
+{
+  "slug": "scratch-athlete-from-event",
+  "kind": "clip",
+  "title": "Scratch an athlete from one event",
+  "page": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+  "anchor": "## Scratch from one event",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "pause": 300,
+      "checkpoint": "run-screen"
+    },
+    {
+      "press": "ControlOrMeta+k",
+      "hold": 400,
+      "checkpoint": "search-open"
+    },
+    {
+      "type": "role=combobox[name='Search athletes, gyms, judges']",
+      "text": "Eli Irwin",
+      "hold": 600
+    },
+    {
+      "click": "role=option[name=/Eli Irwin/]",
+      "hold": 700,
+      "checkpoint": "athlete-page"
+    },
+    {
+      "click": "role=button[name='Meet-day changes']",
+      "hold": 700,
+      "checkpoint": "changes-drawer"
+    },
+    {
+      "click": "role=button[name=/^Scratch (Tumbling|Trampoline|Double Mini|Synchro)/]",
+      "zoom": 1.3,
+      "hold": 700,
+      "checkpoint": "scratch-sheet"
+    },
+    {
+      "click": "role=button[name='No-show']",
+      "hold": 600,
+      "zoom": 1
+    },
+    {
+      "click": "role=button[name='Scratch event']",
+      "hold": 2000,
+      "checkpoint": "scratched"
+    }
+  ],
+  "mask": [
+    "[data-testid='meet-clock']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(on time|(\\d+[dhm] )+(ahead|behind))",
+    "\\d+ devices? connected",
+    "\\d+ min (late|early)"
+  ],
+  "end_hold": 600
+}
