@@ -1,0 +1,119 @@
+{
+  "slug": "start-a-rehearsal",
+  "history": [
+    {
+      "version": "v202612111402",
+      "reason": "new",
+      "recorded_at": "2026-12-11T14:04:13Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/start-a-rehearsal/v202612111402/start-a-rehearsal.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/start-a-rehearsal/v202612111402/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 21.252,
+      "bytes": 468657,
+      "sha256": "db54ac4da5986c01b9a28fa3513cfb6aa243db8f6d02f89b30ad8685b8cc811b",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "6e15a53f324e4c0c46cafd8a6527c3fd1772885c",
+        "version": "v1.1.33",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-start-a-rehearsal",
+        "render": "2026-12-11T14-03-44-848Z-1280x800.mp4"
+      },
+      "docs_base_sha": "d805aede2971797642ed32eb038c438e06e0e1d1",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 106,
+        "checkpoints": [
+          "meet-builder",
+          "command-center",
+          "ready-to-start",
+          "confirm",
+          "rehearsing",
+          "simulate-on",
+          "rehearsal-bar"
+        ],
+        "recorded_seconds": 21.38
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/start-a-rehearsal/v202612111402/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
+  "kind": "clip",
+  "title": "Start a rehearsal with simulated judges",
+  "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
+  "anchor": "## Start the rehearsal",
+  "current": {
+    "version": "v202612111404",
+    "reason": "new",
+    "recorded_at": "2026-12-11T14:05:44Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/start-a-rehearsal/v202612111404/start-a-rehearsal.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/start-a-rehearsal/v202612111404/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 19.175,
+    "bytes": 452703,
+    "sha256": "cb7b330b32d4b91fe084782e6893c60e02f801c71da86c032fa2e1216d1f2cd2",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "6e15a53f324e4c0c46cafd8a6527c3fd1772885c",
+      "version": "v1.1.33",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "video": "support-start-a-rehearsal",
+      "render": "2026-12-11T14-05-18-931Z-1280x800.mp4"
+    },
+    "docs_base_sha": "d805aede2971797642ed32eb038c438e06e0e1d1",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 102,
+      "checkpoints": [
+        "meet-builder",
+        "command-center",
+        "ready-to-start",
+        "confirm",
+        "rehearsing",
+        "simulate-on",
+        "rehearsal-bar"
+      ],
+      "recorded_seconds": 19.65
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/start-a-rehearsal/v202612111404/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

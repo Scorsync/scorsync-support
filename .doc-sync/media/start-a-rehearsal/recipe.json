@@ -1,0 +1,88 @@
+{
+  "slug": "start-a-rehearsal",
+  "kind": "clip",
+  "title": "Start a rehearsal with simulated judges",
+  "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
+  "anchor": "## Start the rehearsal",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host, .fi-no, .fi-no-notification { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/build-readiness"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Meet Builder']"
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "pause": 300,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "click": "role=link[name='Command Center']",
+      "hold": 600,
+      "checkpoint": "command-center"
+    },
+    {
+      "click": "role=link[name='Start check']",
+      "hold": 700,
+      "checkpoint": "ready-to-start"
+    },
+    {
+      "click": "role=button[name='Start rehearsal']",
+      "zoom": 1.5,
+      "hold": 700,
+      "checkpoint": "confirm"
+    },
+    {
+      "click": "role=button[name='Start rehearsal']",
+      "hold": 800,
+      "checkpoint": "rehearsing"
+    },
+    {
+      "click": "role=switch[name='Simulate judges']",
+      "hold": 1000,
+      "checkpoint": "simulate-on"
+    },
+    {
+      "hover": "text=practice scores only",
+      "zoom": 1.4,
+      "hold": 1500,
+      "checkpoint": "rehearsal-bar"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ devices? connected",
+    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}(\u2013\\d{1,2})?"
+  ],
+  "end_hold": 500
+}
