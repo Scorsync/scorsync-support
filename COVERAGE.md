@@ -19,17 +19,18 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/` | Getting started as a host | Host | 56, 71 | 9 | yes | 0 |
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 2 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
-| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 12 | partly | 1 |
-| `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 5 | yes | 0 |
+| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 13 | partly | 2 |
+| `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 6 | partly | 1 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
-| `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 3 | yes | 0 |
+| `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 3 | partly | 1 |
 | `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 4 | yes | 1 |
+| `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 4 | partly | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | partly | 0 |
 | `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 6 | yes | 0 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
 | `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | partly | 1 |
-| `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 5 | yes | 0 |
+| `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 6 | yes | 0 |
 | `/host/meet-day-changes/change-level-or-flight/` | Change an athlete's level or flight | Host | 83 | 3 | yes | 1 |
 | `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 7 | yes | 0 |
 | `/offline-host/` | Getting started with Scorsync Desktop | Offline host | Hub, 6, 11 | 1 | yes | 1 |
