@@ -1,0 +1,106 @@
+{
+  "slug": "chair-override-a-mark",
+  "kind": "clip",
+  "title": "Override a judge's mark as chair",
+  "page": "src/content/docs/judges/chair/override-and-penalties.mdx",
+  "anchor": "## Override a mark",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.E1}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.5 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "wait": "role=link[name='Start Scoring']"
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=link[name='Start Scoring']",
+      "hold": 1200,
+      "checkpoint": "command-center"
+    },
+    {
+      "click": "role=button[name='Override mark for E1']",
+      "zoom": 1.6,
+      "hold": 900,
+      "checkpoint": "override-box"
+    },
+    {
+      "click": "role=textbox[name='Mark for E1']",
+      "zoom": 1.6,
+      "hold": 500
+    },
+    {
+      "type": "role=textbox[name='Mark for E1']",
+      "text": "86",
+      "zoom": 1.6,
+      "hold": 1000,
+      "checkpoint": "typed"
+    },
+    {
+      "click": "role=button[name='Confirm mark for E1']",
+      "zoom": 1.6,
+      "hold": 2600,
+      "checkpoint": "overridden"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?(\\.\\d{2})?( ?[AP]M)?",
+    "Waiting on [A-Z0-9, ]+",
+    "(E1|E2|DD|HD|TF)(, (E1|E2|DD|HD|TF))*",
+    "\\d+ of \\d+ (seats|in)\\b[^\\n]*",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)"
+  ],
+  "end_hold": 800,
+  "style": "#herd-ai-host { display: none !important; }"
+}
