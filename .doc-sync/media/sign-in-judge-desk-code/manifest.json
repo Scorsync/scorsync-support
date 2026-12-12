@@ -2,6 +2,57 @@
   "slug": "sign-in-judge-desk-code",
   "history": [
     {
+      "version": "v202612120841",
+      "reason": "reshoot: end on code window, no Next judge; blur 14px",
+      "recorded_at": "2026-12-12T08:42:34Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612120841/sign-in-judge-desk-code.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612120841/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 13.159,
+      "bytes": 493721,
+      "sha256": "1fb7b4b665f6bbe1caf4ad0275aeda6c322ac8132d54a3010f5078504b65067b",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-sign-in-judge-desk-code",
+        "render": "2026-12-12T08-42-09-016Z-1280x800.mp4"
+      },
+      "docs_base_sha": "12bcc066188ebe7662bb6538bf2cce77940503b2",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 127,
+        "checkpoints": [
+          "stations",
+          "desk",
+          "code"
+        ],
+        "recorded_seconds": 13.8
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/sign-in-judge-desk-code/v202612120841/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612111232",
       "reason": "drift: Stations page has new Displays section",
       "recorded_at": "2026-12-11T12:33:57Z",
@@ -371,17 +422,17 @@
   "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
   "anchor": "## A desk code",
   "current": {
-    "version": "v202612120841",
-    "reason": "reshoot: end on code window, no Next judge; blur 14px",
-    "recorded_at": "2026-12-12T08:42:34Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612120841/sign-in-judge-desk-code.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612120841/poster.jpg",
+    "version": "v202612121252",
+    "reason": "drift: clock text (meet chip Day 2 of 2 -> Today); same recipe",
+    "recorded_at": "2026-12-12T12:53:44Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612121252/sign-in-judge-desk-code.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-in-judge-desk-code/v202612121252/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 13.159,
-    "bytes": 493721,
-    "sha256": "1fb7b4b665f6bbe1caf4ad0275aeda6c322ac8132d54a3010f5078504b65067b",
+    "seconds": 13.098,
+    "bytes": 493062,
+    "sha256": "a214010607ea404b332852d54f9a00295cd8ed91fc9aed26329d7bf333608fb7",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -395,9 +446,9 @@
       "repo": "Scorsync/reel",
       "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
       "video": "support-sign-in-judge-desk-code",
-      "render": "2026-12-12T08-42-09-016Z-1280x800.mp4"
+      "render": "2026-12-12T12-53-17-707Z-1280x800.mp4"
     },
-    "docs_base_sha": "12bcc066188ebe7662bb6538bf2cce77940503b2",
+    "docs_base_sha": "e2b925a8a11854c890f1afaebf9f1e1a51d2b491",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -406,19 +457,19 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 127,
+      "frames": 122,
       "checkpoints": [
         "stations",
         "desk",
         "code"
       ],
-      "recorded_seconds": 13.8
+      "recorded_seconds": 13.43
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/sign-in-judge-desk-code/v202612120841/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/sign-in-judge-desk-code/v202612121252/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
