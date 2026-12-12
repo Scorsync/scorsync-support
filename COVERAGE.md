@@ -19,7 +19,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/` | Getting started as a host | Host | 56, 71 | 9 | yes | 0 |
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 2 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
-| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 13 | partly | 2 |
+| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 14 | partly | 2 |
 | `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 6 | partly | 1 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
@@ -32,14 +32,14 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | partly | 1 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 6 | yes | 0 |
 | `/host/meet-day-changes/change-level-or-flight/` | Change an athlete's level or flight | Host | 83 | 3 | yes | 1 |
-| `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 7 | yes | 0 |
+| `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 8 | yes | 0 |
 | `/offline-host/` | Getting started with Scorsync Desktop | Offline host | Hub, 6, 11 | 1 | yes | 1 |
 | `/offline-host/set-up-the-venue-network/` | Set up Scorsync Desktop and the venue network | Offline host | 14, 4, 5, 11 | 3 | partly | 0 |
 | `/offline-host/install-on-mac/` | Install Scorsync Desktop on a Mac | Offline host | 1, 2 | 2 | partly | 1 |
 | `/offline-host/install-on-windows/` | Install Scorsync Desktop on Windows | Offline host | 1, 3 | 1 | partly | 1 |
 | `/offline-host/first-run-setup/` | Run first-run setup | Offline host | 4 | 6 | partly | 0 |
 | `/offline-host/install-a-newer-version/` | Install a newer version | Offline host | 24 | 0 | partly | 1 |
-| `/offline-host/check-your-network/` | Check your network before the meet | Offline host | 5 | 3 | yes | 0 |
+| `/offline-host/check-your-network/` | Check your network before the meet | Offline host | 5 | 2 | yes | 0 |
 | `/offline-host/connect-judges-tablets/` | Connect the judges' tablets | Offline host | 11, 12, 13 | 3 | yes | 0 |
 | `/offline-host/backups/` | Back up your meet | Offline host | 17–20 | 3 | yes | 0 |
 | `/offline-host/tray-menu/` | Use the Scorsync tray menu | Offline host | 6 | 1 | yes | 0 |

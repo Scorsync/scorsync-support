@@ -1,10 +1,10 @@
 {
   "scorsync": {
-    "last_processed_commit_sha": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4",
-    "last_run_timestamp": "2026-12-11T10:34:04Z"
+    "last_processed_commit_sha": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c",
+    "last_run_timestamp": "2026-12-12T10:46:02Z"
   },
   "scorsync_online": {
-    "last_processed_commit_sha": "050f018b298f29b7370c93fc7d8da4698507c46e",
-    "last_run_timestamp": "2026-12-11T10:34:04Z"
+    "last_processed_commit_sha": "ad13f1a7809304e2f1a7e4e0e2ab3e7c824651fe",
+    "last_run_timestamp": "2026-12-12T10:46:02Z"
   }
 }
