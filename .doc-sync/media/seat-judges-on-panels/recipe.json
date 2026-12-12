@@ -1,0 +1,148 @@
+{
+  "slug": "seat-judges-on-panels",
+  "kind": "walkthrough",
+  "title": "Seat your judges on the panels",
+  "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+  "anchor": "## Seat your judges",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=link[name='Judges']"
+    },
+    {
+      "click": "role=button[name^='Own tablets']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Add judge']"
+    },
+    {
+      "click": "text=Paste a list"
+    },
+    {
+      "type": "role=textbox[name='USAG ID, last name, first name']",
+      "text": "900101, Chen, Sarah\n900102, Turner, Dallin\n900103, Reyes, Alma\n900104, Kessel, Bruno\n900105, Lindqvist, Cora\n900106, Holt, Maren\n900107, Wren, Tobias\n900108, Calloway, Iris\n900109, Moreau, Felix"
+    },
+    {
+      "click": "role=button[name^='Import ']"
+    },
+    {
+      "pause": 800
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "pause": 1000,
+      "caption": "In Meet Builder, select Judges in the list on the left.",
+      "checkpoint": "builder"
+    },
+    {
+      "click": "role=link[name='Judges']",
+      "hold": 1100,
+      "checkpoint": "judges"
+    },
+    {
+      "click": "role=tab[name^='Demo Session']",
+      "zoom": 1.4,
+      "hold": 2600,
+      "caption": "Select a session's tab. It shows how many seats are empty.",
+      "checkpoint": "session-tab"
+    },
+    {
+      "click": "role=button[name^='Fill the next']",
+      "zoom": 1.3,
+      "hold": 2200,
+      "caption": "Select Fill the next. The first empty seat opens.",
+      "checkpoint": "fill"
+    },
+    {
+      "click": "role=button[name^='Sarah Chen']",
+      "hold": 600,
+      "zoom": 1,
+      "caption": "Select each judge in seat order. Each judge takes the open seat.",
+      "checkpoint": "pick-1"
+    },
+    {
+      "click": "role=button[name^='Dallin Turner']",
+      "hold": 600
+    },
+    {
+      "click": "role=button[name^='Alma Reyes']",
+      "hold": 600
+    },
+    {
+      "click": "role=button[name^='Bruno Kessel']",
+      "hold": 600
+    },
+    {
+      "click": "role=button[name^='Cora Lindqvist']",
+      "hold": 600
+    },
+    {
+      "click": "role=button[name^='Maren Holt']",
+      "hold": 600,
+      "caption": "The next empty seat opens after each pick."
+    },
+    {
+      "click": "role=button[name^='Tobias Wren']",
+      "hold": 600
+    },
+    {
+      "click": "role=button[name^='Iris Calloway']",
+      "hold": 600
+    },
+    {
+      "click": "role=button[name^='Felix Moreau']",
+      "hold": 600,
+      "checkpoint": "pick-9"
+    },
+    {
+      "scroll": "role=heading[name='Judges'][level=1]",
+      "zoom": 1,
+      "hold": 400,
+      "caption": "Check that the session's tab shows a check mark."
+    },
+    {
+      "hover": "role=heading[name='Judges'][level=1]",
+      "zoom": 1.4,
+      "hold": 300,
+      "checkpoint": "seated"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ devices? connected"
+  ],
+  "end_hold": 2300
+}
