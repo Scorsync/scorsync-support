@@ -1,0 +1,96 @@
+{
+  "slug": "chair-sign-in-panel",
+  "kind": "walkthrough",
+  "title": "Sign in your whole panel as chair",
+  "page": "src/content/docs/judges/chair/sign-in-your-panel.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "wait": "role=heading[name='Dashboard']"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Your Dashboard shows the athlete on the floor.",
+      "pause": 1500,
+      "checkpoint": "dashboard"
+    },
+    {
+      "click": "role=link[name^='Open Flight']",
+      "caption": "Select Open Flight.",
+      "zoom": 1.5,
+      "hold": 400,
+      "checkpoint": "flight"
+    },
+    {
+      "click": "role=link[name^='Sign in judges']",
+      "caption": "Tap the QR-code sign-in button at the top.",
+      "zoom": 1.4,
+      "hold": 400,
+      "checkpoint": "sign-in-idle"
+    },
+    {
+      "click": "role=button[name='Start panel sign-in']",
+      "caption": "Select Start panel sign-in.",
+      "zoom": 1.5,
+      "hold": 800
+    },
+    {
+      "hover": "[data-testid=signin-qr]",
+      "caption": "Judges scan the QR code, or type the six-character code below it.",
+      "zoom": 1,
+      "hold": 3000,
+      "checkpoint": "qr"
+    },
+    {
+      "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (fn, ms = 15000) => { const t = Date.now(); for (;;) { const v = fn(); if (v) return v; if (Date.now() - t > ms) throw new Error('judge tablet: timed out'); await sleep(150); } };\n  const code = document.querySelector('[data-testid=short-code]').textContent.trim();\n  const f = document.createElement('iframe');\n  f.credentialless = true; f.id = 'judge-tablet'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;\n  f.style.cssText = 'position:fixed;left:-5000px;top:0;width:820px;height:1180px;border:0';\n  f.src = '/panel-signin?code=' + encodeURIComponent(code);\n  document.body.appendChild(f);\n  const doc = () => f.contentDocument;\n  const cont = await until(() => doc() && doc().readyState === 'complete' && [...doc().querySelectorAll('button')].find((b) => b.textContent.trim() === 'Continue'));\n  cont.click();\n  const name = await until(() => doc() && [...doc().querySelectorAll('[data-testid=judge-roster] button')].find((b) => b.textContent.includes('Sarah Chen')));\n  name.click();\n  await until(() => doc() && doc().querySelector('[data-testid=panel-signin-waiting]'));\n})()",
+      "caption": "On the judge tablet, the judge selects their name under Choose your name.",
+      "hold": 300
+    },
+    {
+      "wait": "role=button[name='Approve']",
+      "hold": 1500,
+      "checkpoint": "approve"
+    },
+    {
+      "hover": "[data-testid=challenge-code]",
+      "caption": "Ask the judge to read the number on their device. It must match this number.",
+      "zoom": 1.4,
+      "hold": 2800
+    },
+    {
+      "click": "role=button[name='Approve']",
+      "caption": "Select Approve.",
+      "zoom": 1.5,
+      "hold": 500
+    },
+    {
+      "wait": "[data-testid=seat-row][data-seat-state=signed_in]:has-text('Sarah Chen')",
+      "caption": "The Panel list shows the judge as Signed in.",
+      "zoom": 1.4,
+      "hold": 2800,
+      "checkpoint": "signed-in"
+    }
+  ],
+  "style": "[data-testid=signin-qr], [data-testid=short-code], [data-testid=code-entry-url] { filter: blur(7px); } #herd-ai-host { display: none !important; }",
+  "mask": [
+    "[data-testid=signin-qr]",
+    "[data-testid=short-code]",
+    "[data-testid=code-entry-url]",
+    "[data-testid=challenge-code]"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b(?=[A-Z0-9]*\\d)[A-Z0-9]{6}\\b",
+    "paragraph: \"\\d{1,3}\"",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ min left"
+  ],
+  "end_hold": 800
+}
