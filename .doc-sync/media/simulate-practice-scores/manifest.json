@@ -1,0 +1,60 @@
+{
+  "slug": "simulate-practice-scores",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Fill a rehearsal with practice scores",
+  "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
+  "anchor": "## Fill in practice scores without judges",
+  "current": {
+    "version": "v202612121450",
+    "reason": "new",
+    "recorded_at": "2026-12-12T14:52:12Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612121450/simulate-practice-scores.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612121450/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612121450/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 25.166,
+    "bytes": 719377,
+    "sha256": "317f8ae0f29de5cd7aabf1383cf8b2c1aa081932385fc82776fc2394ff0113d3",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "video": "support-simulate-practice-scores",
+      "render": "2026-12-12T14-51-35-911Z-1280x800.mp4"
+    },
+    "docs_base_sha": "0dd6a53653d030878d3d51b3aaaef8a5113328fc",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 151,
+      "checkpoints": [
+        "rehearsal-bar",
+        "simulate-form",
+        "choices",
+        "simulating"
+      ],
+      "recorded_seconds": 22.84
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/simulate-practice-scores/v202612121450/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
