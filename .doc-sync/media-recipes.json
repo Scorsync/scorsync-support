@@ -219,9 +219,9 @@
         "x": 0,
         "y": 0,
         "width": 1280,
-        "height": 240
+        "height": 284
       },
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/scoring-table/images/sign-in-from-a-seat.png": {
       "type": "screenshot",
@@ -247,7 +247,7 @@
       ],
       "crop": {
         "x": 96,
-        "y": 430,
+        "y": 325,
         "width": 510,
         "height": 345
       },
@@ -270,7 +270,7 @@
         "click role=button[name='Scorsync Demo Invitational']",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Reports ▾']",
+        "click role=button[name=/^Reports/]",
         "click role=button[name='All printouts…']",
         "wait text=Whole meet",
         "screenshot element=section.sc-printouts >> visible=true"
@@ -295,7 +295,7 @@
         "click role=button[name='Scorsync Demo Invitational']",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Reports ▾']",
+        "click role=button[name=/^Reports/]",
         "click role=button[name='All printouts…']",
         "wait text=Whole meet",
         "screenshot element=section.sc-printouts >> visible=true"
@@ -444,12 +444,12 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
+        "wait role=button[name=/^Sign in…/]",
         "wait text=How will scores be entered?",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-fill-the-next.png": {
       "type": "screenshot",
@@ -468,13 +468,13 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
+        "wait role=button[name=/^Sign in…/]",
         "hover role=button[name=/^Fill the next/]",
         "wait networkidle",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-judge-assignments.png": {
       "type": "screenshot",
@@ -493,13 +493,13 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
+        "wait role=button[name=/^Sign in…/]",
         "click role=button[name=/^Fill the next/]",
         "wait text=Seating",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-done.png": {
       "type": "screenshot",
@@ -524,7 +524,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-tab.png": {
       "type": "screenshot",
@@ -543,13 +543,13 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
+        "wait role=button[name=/^Sign in…/]",
         "clickif role=button[name='Close'] >> visible=true",
         "wait role=button[name='Own devices or data entry?']",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-panel-input.png": {
       "type": "screenshot",
@@ -568,7 +568,7 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
-        "wait role=button[name='Sign in a judge']",
+        "wait role=button[name=/^Sign in…/]",
         "clickif role=button[name='Close'] >> visible=true",
         "click role=button[name='Panel settings'] >> nth=1",
         "wait text=# Execution >> visible=true",
@@ -576,7 +576,7 @@
       ],
       "crop": {
         "x": 400,
-        "y": 236,
+        "y": 330,
         "width": 310,
         "height": 400
       },
@@ -606,11 +606,11 @@
       ],
       "crop": {
         "x": 0,
-        "y": 44,
+        "y": 88,
         "width": 560,
         "height": 300
       },
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/go-live-return-to-build.png": {
       "type": "screenshot",
@@ -756,7 +756,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/scoring-table/images/desk-code-window.png": {
       "type": "screenshot",
@@ -838,7 +838,7 @@
       ],
       "crop": {
         "x": 64,
-        "y": 44,
+        "y": 88,
         "width": 1376,
         "height": 470
       },
@@ -867,7 +867,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/images/getting-started-cohost-meet-setup.png": {
       "type": "screenshot",
@@ -893,7 +893,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/invite-a-co-host-drawer.png": {
       "type": "screenshot",
@@ -919,7 +919,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/scoring-table/images/open-a-station-active.png": {
       "type": "screenshot",
@@ -983,9 +983,9 @@
         "x": 0,
         "y": 0,
         "width": 1280,
-        "height": 260
+        "height": 304
       },
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/lock-the-schedule-lock-button.png": {
       "type": "screenshot",
@@ -1014,7 +1014,7 @@
         "width": 1280,
         "height": 260
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/lock-the-schedule-confirm.png": {
       "type": "screenshot",
@@ -1044,7 +1044,7 @@
         "width": 1280,
         "height": 480
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/lock-the-schedule-locked.png": {
       "type": "screenshot",
@@ -1078,7 +1078,7 @@
         "width": 1280,
         "height": 300
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/lock-the-schedule-unlock-confirm.png": {
       "type": "screenshot",
@@ -1112,7 +1112,7 @@
         "width": 1280,
         "height": 420
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/connect-to-scorsync-com-chip.png": {
       "type": "screenshot",
@@ -2152,7 +2152,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-create-meet-builder.png": {
       "type": "screenshot",
@@ -2365,6 +2365,86 @@
       ],
       "crop": null,
       "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-save-your-changes.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Save your changes? with Stay, Discard and Save, after an unsaved edit on Settings › Meet info and a click on Equipment",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/settings/meet-info",
+        "clickif role=button[name='Close checklist']",
+        "fill role=textbox[name='Venue name'] value=Scorsync Demo Center East",
+        "click role=link[name='Equipment']",
+        "wait text=Save your changes?",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-meet-builder-inbox.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Meet Builder's top bar with the Inbox open at its right end: the same requests as in Command Center",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+    },
+    "src/content/docs/offline-host/images/check-your-network-organization-tools.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/offline-host/check-your-network.mdx",
+      "description": "Scorsync Desktop: the menu under your initials open, Organization tools unfolded, with Venue: Setup wizard and Network diagnostics. Needs SCORSYNC_DEPLOYMENT=venue in the app worktree's .env (then swt up); set it back to cloud after.",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='User menu']",
+        "wait [data-testid=organization-tools-toggle] >> visible=true",
+        "click [data-testid=organization-tools-toggle]",
+        "wait text=Network diagnostics",
+        "hover [data-testid=organization-tools-toggle]",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 640,
+        "y": 0,
+        "width": 640,
+        "height": 730
+      },
+      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     }
   }
 }
