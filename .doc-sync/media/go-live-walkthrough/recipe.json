@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "[data-testid='host-tour-offer'], .fi-no-notification { display: none !important; } #herd-ai-host { display: none !important; }",
+  "style": "[data-testid='host-tour-offer'], [data-testid='host-tour'], .fi-no-notification, #herd-ai-host { display: none !important; }",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -29,80 +29,64 @@
   "steps": [
     {
       "caption": "Command Center shows Start meet at the top right.",
-      "pause": 1200,
+      "pause": 3000,
       "checkpoint": "command-center"
     },
     {
       "click": "role=link[name^='Start meet ·']",
       "caption": "If it reads Start meet · 1 to fix, select it.",
-      "zoom": 1.6,
-      "hold": 400
+      "zoom": 1.4,
+      "hold": 1500
     },
     {
       "caption": "Ready to start? opens. It lists what to fix.",
-      "pause": 1400,
+      "pause": 2600,
       "zoom": 1,
       "checkpoint": "ready-to-start"
     },
     {
       "click": "role=link[name='Confirm: Confirm the scoring method']",
-      "caption": "Select Confirm or Open next to each row that needs it.",
+      "caption": "Select Confirm next to each row that needs it.",
       "zoom": 1.4,
-      "hold": 900,
+      "hold": 1500,
       "checkpoint": "scoring"
     },
     {
-      "click": "role=button[name='Got it']",
-      "caption": "Check the scoring method.",
-      "zoom": 1.5,
-      "hold": 700
-    },
-    {
       "click": "role=button[name='Confirm scoring method']",
-      "caption": "Select Confirm scoring method.",
-      "zoom": 1.5,
-      "hold": 1000,
+      "caption": "Check the method, then select Confirm scoring method.",
+      "zoom": 1.4,
+      "hold": 1800,
       "checkpoint": "confirmed"
     },
     {
       "click": "role=link[name='Command Center']",
       "caption": "Select Command Center to come back.",
       "zoom": 1,
-      "hold": 900,
+      "hold": 1400,
       "checkpoint": "ready"
     },
     {
       "click": "role=button[name='Start meet']",
       "caption": "Select Start meet.",
-      "zoom": 1.6,
-      "hold": 1400,
+      "zoom": 1.3,
+      "hold": 900,
       "checkpoint": "start-confirm"
     },
     {
+      "caption": "Check the question it asks.",
+      "pause": 1600
+    },
+    {
       "click": "role=button[name='Yes, start meet']",
-      "caption": "Check the question, then select Yes, start meet.",
-      "zoom": 1.6,
-      "hold": 600,
+      "caption": "Then select Yes, start meet.",
+      "hold": 1400,
       "checkpoint": "live"
     },
     {
+      "hover": "text=No session in progress — it starts at the first score.",
       "caption": "Live shows at the top right. Each session starts at its first score.",
-      "pause": 1800,
-      "zoom": 1
-    },
-    {
-      "click": "role=button[name='Live. Leave live mode']",
-      "caption": "To go back before the first score, select Live.",
-      "zoom": 1.6,
-      "hold": 1400,
-      "checkpoint": "leave-live"
-    },
-    {
-      "click": "role=button[name='Back to setup']",
-      "caption": "Select Back to setup. After the first score, you cannot go back.",
       "zoom": 1,
-      "hold": 1500,
-      "checkpoint": "back-to-build"
+      "hold": 3600
     }
   ],
   "mask": [
@@ -110,7 +94,11 @@
   ],
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
-    "[A-Z][a-z]{2} \\d{1,2}, \\d{4}"
+    "[A-Z][a-z]{2} \\d{1,2}, \\d{4}",
+    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([–-]\\d{1,2})?",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b"
   ],
   "end_hold": 1200
 }
