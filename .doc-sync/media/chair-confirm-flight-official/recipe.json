@@ -128,46 +128,51 @@
   ],
   "steps": [
     {
-      "caption": "On the last athlete, the screen says Flight complete.",
-      "pause": 1800,
+      "caption": "The bar says Flight complete.",
+      "pause": 1500,
       "checkpoint": "flight-complete"
     },
     {
       "click": "role=button[name='Review and release']",
       "caption": "Select Review and release.",
-      "zoom": 1.5,
-      "hold": 800
+      "zoom": 1.3,
+      "hold": 200
     },
     {
       "wait": "text=Before this flight is official",
       "caption": "Wait for your judges to check their paper.",
-      "zoom": 1,
-      "hold": 2200,
+      "zoom": 1.4,
+      "hold": 2600,
       "checkpoint": "review"
     },
     {
       "hover": "text=Inquiry window closed",
-      "caption": "Read the checklist. Wait until Inquiry window closed has a tick.",
-      "zoom": 1.6,
+      "caption": "Wait until Inquiry window closed has a tick.",
+      "zoom": 1.4,
       "hold": 2800
     },
     {
       "click": "role=button[name='Confirm official']",
       "caption": "Select Confirm official.",
+      "zoom": 1.4,
       "hold": 1000,
       "checkpoint": "confirm-sheet"
     },
     {
-      "click": "role=button[name='Yes, confirm official']",
+      "hover": "role=button[name='Yes, confirm official']",
       "caption": "Select Yes, confirm official.",
-      "zoom": 1.5,
-      "hold": 800
+      "zoom": 1.25,
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Yes, confirm official']",
+      "hold": 200
     },
     {
       "wait": "text=Flight is official",
       "caption": "Check that the box says Flight is official.",
       "zoom": 1.4,
-      "hold": 2600,
+      "hold": 1800,
       "checkpoint": "official"
     }
   ],
@@ -177,6 +182,6 @@
     "\\d+ min left",
     "[A-Z][a-z]{2} \\d{1,2}\\b"
   ],
-  "end_hold": 800,
+  "end_hold": 1200,
   "style": "#herd-ai-host { display: none !important; }"
 }

@@ -2,6 +2,58 @@
   "slug": "chair-confirm-flight-official",
   "history": [
     {
+      "version": "v202612081304",
+      "reason": "drift: Ask Scorsync and dark-mode buttons left the chair top bar; seats chip gone from Judge scores",
+      "recorded_at": "2026-12-08T13:12:00Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612081304/chair-confirm-flight-official.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612081304/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612081304/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 23.506,
+      "bytes": 894518,
+      "sha256": "9023fe2071ea8091ea954ab469391d9c2363270289566119f68c4792596618d7",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-chair-confirm-flight-official",
+        "render": "2026-12-08T13-11-27-367Z-1194x834.mp4"
+      },
+      "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 27,
+        "checkpoints": [
+          "flight-complete",
+          "review",
+          "confirm-sheet",
+          "official"
+        ],
+        "recorded_seconds": 21.01
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/chair-confirm-flight-official/v202612081304/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612051232",
       "reason": "new",
       "recorded_at": "2026-12-05T12:40:36Z",
@@ -59,33 +111,33 @@
   "page": "src/content/docs/judges/chair/confirm-flight-official.mdx",
   "anchor": "## Steps",
   "current": {
-    "version": "v202612081304",
-    "reason": "drift: Ask Scorsync and dark-mode buttons left the chair top bar; seats chip gone from Judge scores",
-    "recorded_at": "2026-12-08T13:12:00Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612081304/chair-confirm-flight-official.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612081304/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612081304/captions.vtt",
+    "version": "v202612121410",
+    "reason": "reshoot: quality 15/20 framing 0 (confirm dialog cut, empty frame); cps fixes",
+    "recorded_at": "2026-12-12T14:17:53Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612121410/chair-confirm-flight-official.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612121410/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-confirm-flight-official/v202612121410/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 23.506,
-    "bytes": 894518,
-    "sha256": "9023fe2071ea8091ea954ab469391d9c2363270289566119f68c4792596618d7",
+    "seconds": 23.638,
+    "bytes": 802853,
+    "sha256": "9397080e48f7efc4f0f4813982ce37132b6b5cc2c56ec68f074ba087c48fce4a",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
-      "version": "v1.1.26",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
       "video": "support-chair-confirm-flight-official",
-      "render": "2026-12-08T13-11-27-367Z-1194x834.mp4"
+      "render": "2026-12-12T14-17-15-774Z-1194x834.mp4"
     },
-    "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
+    "docs_base_sha": "0dd6a53653d030878d3d51b3aaaef8a5113328fc",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -94,20 +146,20 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 27,
+      "frames": 42,
       "checkpoints": [
         "flight-complete",
         "review",
         "confirm-sheet",
         "official"
       ],
-      "recorded_seconds": 21.01
+      "recorded_seconds": 21.48
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/chair-confirm-flight-official/v202612081304/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/chair-confirm-flight-official/v202612121410/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
