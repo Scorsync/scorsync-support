@@ -1,7 +1,8 @@
 ---
 /**
  * Video hosted on DigitalOcean Spaces. `clip` = silent looping GIF-style loop;
- * `walkthrough` = captioned video with controls.
+ * `walkthrough` = video with controls. Captions are burned into the video, so the
+ * captions track is off by default (on, it showed every caption twice).
  * Wrapped in a <p> so spacing matches a markdown screenshot (`<p><img></p>`).
  */
 interface Props {
@@ -56,7 +57,7 @@ const captions = `${dir}/captions.vtt`;
         style={`aspect-ratio: ${width} / ${height}`}
       >
         <source src={src} type="video/mp4" />
-        <track kind="captions" srclang="en" label="English" src={captions} default />
+        <track kind="captions" srclang="en" label="English" src={captions} />
         <a href={src}>{title} (video)</a>
       </video>
     )
