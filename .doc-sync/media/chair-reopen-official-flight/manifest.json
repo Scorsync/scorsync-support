@@ -1,22 +1,81 @@
 {
   "slug": "chair-reopen-official-flight",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612120857",
+      "reason": "new",
+      "recorded_at": "2026-12-12T09:00:10Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612120857/chair-reopen-official-flight.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612120857/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612120857/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 44.419,
+      "bytes": 3140618,
+      "sha256": "8b35ded8c434b984471645152b0e0056242e3a6e12234910dca9a5b1831a1215",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-chair-reopen-official-flight",
+        "render": "2026-12-12T08-59-05-729Z-1194x834.mp4"
+      },
+      "docs_base_sha": "12bcc066188ebe7662bb6538bf2cce77940503b2",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 271,
+        "checkpoints": [
+          "flight-view",
+          "review",
+          "reopen-sheet",
+          "reopened",
+          "flight-again",
+          "pass",
+          "overridden",
+          "flight-fixed",
+          "review-again",
+          "official"
+        ],
+        "recorded_seconds": 42.18
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/chair-reopen-official-flight/v202612120857/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Reopen an official flight to fix a score",
   "page": "src/content/docs/judges/chair/reopen-official-flight.mdx",
   "anchor": "## Reopen, fix and confirm again",
   "current": {
-    "version": "v202612120857",
-    "reason": "new",
-    "recorded_at": "2026-12-12T09:00:10Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612120857/chair-reopen-official-flight.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612120857/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612120857/captions.vtt",
+    "version": "v202612121432",
+    "reason": "reshoot: false drift from timestamp wrap; mask history line; zoom 1 on screen-change clicks",
+    "recorded_at": "2026-12-12T14:36:38Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612121432/chair-reopen-official-flight.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612121432/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612121432/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 44.419,
-    "bytes": 3140618,
-    "sha256": "8b35ded8c434b984471645152b0e0056242e3a6e12234910dca9a5b1831a1215",
+    "seconds": 44.353,
+    "bytes": 3706713,
+    "sha256": "975924a37246f7d74592e870e5993a39afe171ef4eee64d254bb2db624c07886",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -30,9 +89,9 @@
       "repo": "Scorsync/reel",
       "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
       "video": "support-chair-reopen-official-flight",
-      "render": "2026-12-12T08-59-05-729Z-1194x834.mp4"
+      "render": "2026-12-12T14-35-20-146Z-1194x834.mp4"
     },
-    "docs_base_sha": "12bcc066188ebe7662bb6538bf2cce77940503b2",
+    "docs_base_sha": "0dd6a53653d030878d3d51b3aaaef8a5113328fc",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +100,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 271,
+      "frames": 270,
       "checkpoints": [
         "flight-view",
         "review",
@@ -54,13 +113,13 @@
         "review-again",
         "official"
       ],
-      "recorded_seconds": 42.18
+      "recorded_seconds": 41.96
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/chair-reopen-official-flight/v202612120857/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/chair-reopen-official-flight/v202612121432/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
