@@ -1,0 +1,114 @@
+{
+  "slug": "add-a-late-entry",
+  "kind": "walkthrough",
+  "title": "Add a late entry",
+  "page": "src/content/docs/host/meet-day-changes/add-a-late-entry.mdx",
+  "anchor": "## Add the athlete",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; } .fi-modal-window-ctn { padding-bottom: 200px !important; } .fi-no, .fi-no-notification { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "pause": 900,
+      "caption": "In the Find athlete box, select + Add, then Add athlete.",
+      "checkpoint": "builder"
+    },
+    {
+      "click": "role=button[name='+ Add' s]",
+      "zoom": 1.4,
+      "hold": 700,
+      "checkpoint": "add-menu"
+    },
+    {
+      "click": "role=button[name='Add athlete' s]",
+      "zoom": 1,
+      "hold": 800,
+      "checkpoint": "form"
+    },
+    {
+      "select": "role=combobox[name='Club']",
+      "value": "Riverside Bouncers",
+      "zoom": 1.2,
+      "hold": 400,
+      "caption": "Fill in Club, First name, Last name, Gender and Birthdate."
+    },
+    {
+      "type": "role=textbox[name='First name']",
+      "text": "Juniper",
+      "hold": 200
+    },
+    {
+      "type": "role=textbox[name='Last name']",
+      "text": "Hale",
+      "hold": 200
+    },
+    {
+      "select": "role=combobox[name='Gender']",
+      "value": "Female",
+      "hold": 300
+    },
+    {
+      "type": "role=textbox[name='Birthdate']",
+      "text": "03142012",
+      "hold": 600,
+      "checkpoint": "filled"
+    },
+    {
+      "select": "role=combobox[name='Trampoline level']",
+      "value": "Level 9",
+      "hold": 1200,
+      "caption": "Under Event levels, choose a level for each event they compete in.",
+      "checkpoint": "level"
+    },
+    {
+      "eval": "document.querySelector('.fi-modal-window-ctn').scrollTo({top:100000,behavior:'smooth'})",
+      "hold": 1500
+    },
+    {
+      "click": "role=button[name='Save athlete']",
+      "zoom": 1.2,
+      "hold": 300,
+      "caption": "Select Save athlete. The start list shows their division."
+    },
+    {
+      "hover": "role=columnheader[name='Sort or filter club']",
+      "zoom": 1.4,
+      "hold": 300,
+      "checkpoint": "saved"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "Live \u00b7 since [^\\n]*",
+    "\\d+ devices? connected"
+  ],
+  "end_hold": 2300
+}
