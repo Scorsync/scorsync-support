@@ -1,0 +1,63 @@
+{
+  "slug": "seat-judges-on-panels",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Seat your judges on the panels",
+  "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+  "anchor": "## Seat your judges",
+  "current": {
+    "version": "v202612121012",
+    "reason": "new",
+    "recorded_at": "2026-12-12T10:14:24Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612121012/seat-judges-on-panels.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612121012/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612121012/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 41.646,
+    "bytes": 1207234,
+    "sha256": "4074c85d51ecedaab4cc360d2e7b39b55778976afbac15fd836c78bfdf50e835",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "video": "support-seat-judges-on-panels",
+      "render": "2026-12-12T10-13-27-787Z-1280x800.mp4"
+    },
+    "docs_base_sha": "a953d79ebc4ea65aedaec6c89c2c4f9e9c0f73d4",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 310,
+      "checkpoints": [
+        "builder",
+        "judges",
+        "session-tab",
+        "fill",
+        "pick-1",
+        "pick-9",
+        "seated"
+      ],
+      "recorded_seconds": 39.15
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/seat-judges-on-panels/v202612121012/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
