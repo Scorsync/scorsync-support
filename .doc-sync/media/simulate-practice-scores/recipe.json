@@ -1,0 +1,137 @@
+{
+  "slug": "simulate-practice-scores",
+  "kind": "walkthrough",
+  "title": "Fill a rehearsal with practice scores",
+  "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
+  "anchor": "## Fill in practice scores without judges",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/build-readiness"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Command Center']"
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Start check']"
+    },
+    {
+      "click": "role=button[name='Start rehearsal']"
+    },
+    {
+      "click": "role=button[name='Start rehearsal']"
+    },
+    {
+      "wait": "text=Rehearsal running"
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Open Command Center']"
+    },
+    {
+      "wait": "role=button[name='Simulate scores']"
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "pause": 7000
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=button[name='Simulate scores']",
+      "caption": "In the Rehearsal running bar, select Simulate scores.",
+      "zoom": 1.4,
+      "hold": 2600,
+      "checkpoint": "rehearsal-bar"
+    },
+    {
+      "click": "role=button[name='Simulate scores']",
+      "hold": 500,
+      "zoom": 1.4,
+      "checkpoint": "simulate-form"
+    },
+    {
+      "select": "role=combobox[name='Scenario']",
+      "value": "close",
+      "caption": "In the first box, choose Close finish (ties).",
+      "zoom": 1.4,
+      "hold": 2400
+    },
+    {
+      "hover": "role=combobox[name='Athletes']",
+      "caption": "In the second box, keep Whole meet.",
+      "zoom": 1.4,
+      "hold": 1800
+    },
+    {
+      "select": "role=combobox[name='Pace']",
+      "value": "live",
+      "caption": "In the third box, choose Live, one by one.",
+      "zoom": 1.4,
+      "hold": 2300,
+      "checkpoint": "choices"
+    },
+    {
+      "click": "role=button[name='Simulate']",
+      "caption": "Select Simulate.",
+      "zoom": 1.4,
+      "hold": 100
+    },
+    {
+      "hover": "text=/it starts at the first score/",
+      "hold": 100
+    },
+    {
+      "wait": "text=/Simulating \\d+/",
+      "caption": "Check for Simulating and the number of routines.",
+      "zoom": 1.4,
+      "hold": 2000,
+      "checkpoint": "simulating"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "Simulating \\d+",
+    "\\d+ (routines?|scores?)",
+    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([\u2013-]\\d{1,2})?",
+    "\\bToday\\b"
+  ],
+  "end_hold": 1200
+}
