@@ -18,7 +18,7 @@
   "steps": [
     {
       "caption": "Your Dashboard shows the athlete on the floor.",
-      "pause": 1500,
+      "pause": 2500,
       "checkpoint": "dashboard"
     },
     {
@@ -32,7 +32,7 @@
       "click": "role=link[name^='Sign in judges']",
       "caption": "Tap the QR-code sign-in button at the top.",
       "zoom": 1.4,
-      "hold": 400,
+      "hold": 1200,
       "checkpoint": "sign-in-idle"
     },
     {
@@ -45,24 +45,24 @@
       "hover": "[data-testid=signin-qr]",
       "caption": "Judges scan the QR code, or type the six-character code below it.",
       "zoom": 1,
-      "hold": 3000,
+      "hold": 4200,
       "checkpoint": "qr"
     },
     {
       "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (fn, ms = 15000) => { const t = Date.now(); for (;;) { const v = fn(); if (v) return v; if (Date.now() - t > ms) throw new Error('judge tablet: timed out'); await sleep(150); } };\n  const code = document.querySelector('[data-testid=short-code]').textContent.trim();\n  const f = document.createElement('iframe');\n  f.credentialless = true; f.id = 'judge-tablet'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;\n  f.style.cssText = 'position:fixed;left:-5000px;top:0;width:820px;height:1180px;border:0';\n  f.src = '/panel-signin?code=' + encodeURIComponent(code);\n  document.body.appendChild(f);\n  const doc = () => f.contentDocument;\n  const cont = await until(() => doc() && doc().readyState === 'complete' && [...doc().querySelectorAll('button')].find((b) => b.textContent.trim() === 'Continue'));\n  cont.click();\n  const name = await until(() => doc() && [...doc().querySelectorAll('[data-testid=judge-roster] button')].find((b) => b.textContent.includes('Sarah Chen')));\n  name.click();\n  await until(() => doc() && doc().querySelector('[data-testid=panel-signin-waiting]'));\n})()",
-      "caption": "On the judge tablet, the judge selects their name under Choose your name.",
+      "caption": "When a judge picks their name, a request shows here.",
       "hold": 300
     },
     {
       "wait": "role=button[name='Approve']",
-      "hold": 1500,
+      "hold": 2600,
       "checkpoint": "approve"
     },
     {
       "hover": "[data-testid=challenge-code]",
-      "caption": "Ask the judge to read the number on their device. It must match this number.",
+      "caption": "Check that the judge's number matches this one.",
       "zoom": 1.4,
-      "hold": 2800
+      "hold": 3000
     },
     {
       "click": "role=button[name='Approve']",
@@ -78,7 +78,7 @@
       "checkpoint": "signed-in"
     }
   ],
-  "style": "[data-testid=signin-qr], [data-testid=short-code], [data-testid=code-entry-url] { filter: blur(7px); } #herd-ai-host { display: none !important; }",
+  "style": "[data-testid=signin-qr], [data-testid=short-code], [data-testid=code-entry-url] { filter: blur(16px) !important; } #herd-ai-host { display: none !important; }",
   "mask": [
     "[data-testid=signin-qr]",
     "[data-testid=short-code]",
@@ -90,7 +90,11 @@
     "\\b(?=[A-Z0-9]*\\d)[A-Z0-9]{6}\\b",
     "paragraph: \"\\d{1,3}\"",
     "[A-Z][a-z]{2} \\d{1,2}\\b",
-    "\\d+ min left"
+    "\\d+ min left",
+    "\\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b"
   ],
   "end_hold": 800
 }

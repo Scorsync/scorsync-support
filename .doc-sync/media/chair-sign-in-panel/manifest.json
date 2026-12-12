@@ -1,22 +1,77 @@
 {
   "slug": "chair-sign-in-panel",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612120811",
+      "reason": "new",
+      "recorded_at": "2026-12-12T08:13:57Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612120811/chair-sign-in-panel.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612120811/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612120811/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 30.735,
+      "bytes": 1051813,
+      "sha256": "b68471fc0af9c387a0830843b0696960c486ef3f914d8ba2e482f8a0f922b05b",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-chair-sign-in-panel",
+        "render": "2026-12-12T08-13-14-536Z-1194x834.mp4"
+      },
+      "docs_base_sha": "c79f825b70f89bc92410c49f56e13ae4019f4d06",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 424,
+        "checkpoints": [
+          "dashboard",
+          "flight",
+          "sign-in-idle",
+          "qr",
+          "approve",
+          "signed-in"
+        ],
+        "recorded_seconds": 28.4
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/chair-sign-in-panel/v202612120811/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Sign in your whole panel as chair",
   "page": "src/content/docs/judges/chair/sign-in-your-panel.mdx",
   "anchor": "## Steps",
   "current": {
-    "version": "v202612120811",
-    "reason": "new",
-    "recorded_at": "2026-12-12T08:13:57Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612120811/chair-sign-in-panel.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612120811/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612120811/captions.vtt",
+    "version": "v202612121309",
+    "reason": "reshoot: quality auto-fail (code readable through 7px blur), cues over 15 cps, day heading drift",
+    "recorded_at": "2026-12-12T13:11:58Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612121309/chair-sign-in-panel.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612121309/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-sign-in-panel/v202612121309/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 30.735,
-    "bytes": 1051813,
-    "sha256": "b68471fc0af9c387a0830843b0696960c486ef3f914d8ba2e482f8a0f922b05b",
+    "seconds": 36.051,
+    "bytes": 1044595,
+    "sha256": "d9263425b7f15e9aa0efec25442d5456b8a2c3246c092729bd31485bc5ccd551",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -30,9 +85,9 @@
       "repo": "Scorsync/reel",
       "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
       "video": "support-chair-sign-in-panel",
-      "render": "2026-12-12T08-13-14-536Z-1194x834.mp4"
+      "render": "2026-12-12T13-11-08-903Z-1194x834.mp4"
     },
-    "docs_base_sha": "c79f825b70f89bc92410c49f56e13ae4019f4d06",
+    "docs_base_sha": "5cd8a837ce9753479018936c97628275e1d5aecd",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +96,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 424,
+      "frames": 491,
       "checkpoints": [
         "dashboard",
         "flight",
@@ -50,13 +105,13 @@
         "approve",
         "signed-in"
       ],
-      "recorded_seconds": 28.4
+      "recorded_seconds": 34.42
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/chair-sign-in-panel/v202612120811/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/chair-sign-in-panel/v202612121309/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
