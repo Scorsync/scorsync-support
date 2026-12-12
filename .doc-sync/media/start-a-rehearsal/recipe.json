@@ -30,7 +30,11 @@
       "optional": true
     },
     {
-      "click": "role=link[name='Meet Builder']"
+      "click": "role=link[name='Command Center']"
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
     },
     {
       "pause": 800
@@ -38,12 +42,7 @@
   ],
   "steps": [
     {
-      "pause": 300,
-      "checkpoint": "meet-builder"
-    },
-    {
-      "click": "role=link[name='Command Center']",
-      "hold": 600,
+      "pause": 1500,
       "checkpoint": "command-center"
     },
     {
@@ -53,8 +52,8 @@
     },
     {
       "click": "role=button[name='Start rehearsal']",
-      "zoom": 1.5,
-      "hold": 700,
+      "zoom": 1.3,
+      "hold": 800,
       "checkpoint": "confirm"
     },
     {
@@ -64,14 +63,19 @@
     },
     {
       "click": "role=switch[name='Simulate judges']",
-      "hold": 1000,
+      "zoom": 1.3,
+      "hold": 900,
       "checkpoint": "simulate-on"
     },
     {
       "hover": "text=practice scores only",
       "zoom": 1.4,
-      "hold": 1500,
+      "hold": 300,
       "checkpoint": "rehearsal-bar"
+    },
+    {
+      "hover": "role=heading[name='Ready to start?']",
+      "hold": 200
     }
   ],
   "mask": [],
@@ -82,7 +86,9 @@
     "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
     "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
     "\\d+ devices? connected",
-    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}(\u2013\\d{1,2})?"
+    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([–-]\\d{1,2})?",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b"
   ],
-  "end_hold": 500
+  "end_hold": 2000
 }
