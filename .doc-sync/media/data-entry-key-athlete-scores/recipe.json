@@ -1,0 +1,118 @@
+{
+  "slug": "data-entry-key-athlete-scores",
+  "kind": "walkthrough",
+  "title": "Key an athlete's scores from paper",
+  "page": "src/content/docs/scoring-table/key-scores.mdx",
+  "anchor": "## Key an athlete's scores",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "/login"
+    },
+    {
+      "type": "role=textbox[name='Email address']",
+      "text": "dataentry@scorsync.com"
+    },
+    {
+      "type": "internal:label=\"Password or PIN\"s",
+      "text": "testing"
+    },
+    {
+      "click": "role=button[name='Log in' s]"
+    },
+    {
+      "wait": "text=Open data entry"
+    },
+    {
+      "click": "text=Open data entry"
+    },
+    {
+      "click": "text=Score Next"
+    },
+    {
+      "wait": "text=\"Routine 1\""
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=heading[name='Ivo Reed']",
+      "caption": "Check the name and number match the paper sheet.",
+      "zoom": 1.3,
+      "hold": 2600,
+      "checkpoint": "athlete"
+    },
+    {
+      "click": "role=button[name='E1 \u00b7 Routine 1']",
+      "caption": "Select the E1 box. A number pad opens.",
+      "zoom": 1.3,
+      "hold": 1500,
+      "checkpoint": "keypad"
+    },
+    {
+      "press": "8",
+      "caption": "Type the mark without the dot: 8 6 is 8.6.",
+      "hold": 900
+    },
+    {
+      "press": "6",
+      "hold": 1300,
+      "checkpoint": "typed"
+    },
+    {
+      "press": "Enter",
+      "caption": "Press Enter to go to the next box.",
+      "zoom": 1,
+      "hold": 1600,
+      "checkpoint": "e2"
+    },
+    {
+      "eval": "(async()=>{for(const k of [\"9\", \"0\", \"Enter\", \"9\", \"5\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}})()",
+      "caption": "Type each mark, then press Enter.",
+      "hold": 900
+    },
+    {
+      "eval": "(async()=>{for(const k of [\"Enter\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}})()",
+      "caption": "After the last box, Enter goes to Routine 2.",
+      "hold": 2700,
+      "checkpoint": "routine-2"
+    },
+    {
+      "eval": "(async()=>{for(const k of [\"8\", \"8\", \"Enter\", \"8\", \"7\", \"Enter\", \"6\", \"8\", \"Enter\", \"9\", \"6\", \"Enter\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}await new Promise(r=>setTimeout(r,300));document.querySelector('h1').dispatchEvent(new MouseEvent('click',{bubbles:true}));})()",
+      "caption": "Key Routine 2 the same way.",
+      "hold": 800,
+      "checkpoint": "keyed"
+    },
+    {
+      "hover": "text=E Total >> nth=0",
+      "caption": "Check E Total and Total against the paper.",
+      "zoom": 1.3,
+      "hold": 2300,
+      "checkpoint": "totals"
+    },
+    {
+      "click": "role=button[name^='Save & Next']",
+      "caption": "Select Save & Next.",
+      "zoom": 1,
+      "hold": 600
+    },
+    {
+      "wait": "text=Scores saved successfully",
+      "caption": "Check for Scores saved successfully. The next athlete opens.",
+      "zoom": 1.3,
+      "hold": 2500,
+      "checkpoint": "saved"
+    }
+  ],
+  "style": "#herd-ai-host { display: none !important; }",
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ seconds?",
+    "\\d+ (minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 1500
+}
