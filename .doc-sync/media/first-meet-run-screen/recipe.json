@@ -1,0 +1,133 @@
+{
+  "slug": "first-meet-run-screen",
+  "kind": "walkthrough",
+  "title": "Your meet-day screen: Command Center",
+  "page": "src/content/docs/scoring-table/index.mdx",
+  "anchor": "## The Command Center",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "[data-testid='host-tour-offer'], [data-testid='host-tour'], .fi-no, .fi-no-notification, #herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "wait": "role=link[name='Floor']",
+      "caption": "Command Center runs the meet. Floor shows every station.",
+      "zoom": 1.2,
+      "hold": 4000,
+      "checkpoint": "floor"
+    },
+    {
+      "hover": "role=button[name='Trampoline A']",
+      "caption": "Each station has a column, with its flights from top to bottom.",
+      "zoom": 1.3,
+      "hold": 3600
+    },
+    {
+      "click": "role=button[name='Trampoline A']",
+      "caption": "Select a station to open its panel drawer.",
+      "zoom": 1,
+      "hold": 200,
+      "checkpoint": "drawer"
+    },
+    {
+      "wait": "role=dialog[name='Panel and judges'] >> role=button[name='Release panel']",
+      "zoom": 1.3,
+      "hold": 1800
+    },
+    {
+      "wait": "role=button[name='Nudge station']",
+      "caption": "You can pause or nudge a station here.",
+      "zoom": 1.4,
+      "hold": 2300
+    },
+    {
+      "click": "role=dialog[name='Panel and judges'] >> role=button[name='Close']",
+      "zoom": 1.4,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Inbox']",
+      "caption": "Requests from coaches and staff wait in the Inbox.",
+      "zoom": 1.3,
+      "hold": 2500,
+      "checkpoint": "inbox"
+    },
+    {
+      "click": "role=button[name='Close inbox']",
+      "caption": "Select Close inbox.",
+      "zoom": 1.3,
+      "hold": 100
+    },
+    {
+      "click": "role=link[name='Stations']",
+      "caption": "Stations has the station codes, and Sign in someone for judges.",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "stations"
+    },
+    {
+      "wait": "text=Judge panels",
+      "zoom": 1.3,
+      "hold": 2600
+    },
+    {
+      "click": "role=link[name='Floor']",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name^='More']",
+      "caption": "Online shows if results get to scorsync.com.",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "more"
+    },
+    {
+      "wait": "role=button[name^='Online']",
+      "zoom": 1.6,
+      "hold": 2300
+    },
+    {
+      "wait": "role=link[name='All results']",
+      "caption": "The menu also has Data entry and All results.",
+      "zoom": 1.6,
+      "hold": 2200
+    }
+  ],
+  "mask": [
+    "[data-testid='meet-clock']",
+    "role=button[name=/^\\d{1,2}:\\d{2}/]",
+    "text=/\\d+ devices? connected/"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ devices? connected",
+    "\\d+m (ahead|behind|late)",
+    "\\d+ left"
+  ],
+  "end_hold": 700
+}
