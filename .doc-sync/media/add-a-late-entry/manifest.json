@@ -1,22 +1,77 @@
 {
   "slug": "add-a-late-entry",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612121032",
+      "reason": "new",
+      "recorded_at": "2026-12-12T10:34:39Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612121032/add-a-late-entry.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612121032/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612121032/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 30.215,
+      "bytes": 1048811,
+      "sha256": "e948f5055b8cf4ca23028214d3081bc9528309a14ee07cba891db1181037e608",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-add-a-late-entry",
+        "render": "2026-12-12T10-33-54-390Z-1280x800.mp4"
+      },
+      "docs_base_sha": "a953d79ebc4ea65aedaec6c89c2c4f9e9c0f73d4",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 176,
+        "checkpoints": [
+          "builder",
+          "add-menu",
+          "form",
+          "filled",
+          "level",
+          "saved"
+        ],
+        "recorded_seconds": 27.71
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/add-a-late-entry/v202612121032/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Add a late entry",
   "page": "src/content/docs/host/meet-day-changes/add-a-late-entry.mdx",
   "anchor": "## Add the athlete",
   "current": {
-    "version": "v202612121032",
-    "reason": "new",
-    "recorded_at": "2026-12-12T10:34:39Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612121032/add-a-late-entry.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612121032/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612121032/captions.vtt",
+    "version": "v202612131249",
+    "reason": "drift: wall-clock date tab (Sat, Dec 12 -> Sun, Dec 13); text_mask now covers 'Day, Mon D'",
+    "recorded_at": "2026-12-13T12:51:30Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612131249/add-a-late-entry.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612131249/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-late-entry/v202612131249/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 30.215,
-    "bytes": 1048811,
-    "sha256": "e948f5055b8cf4ca23028214d3081bc9528309a14ee07cba891db1181037e608",
+    "seconds": 30.566,
+    "bytes": 1213740,
+    "sha256": "40787a480eb8a53aaa10fb5bf3d6df18f22628b79df08dd4dcfbeea206685939",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -28,11 +83,11 @@
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
       "video": "support-add-a-late-entry",
-      "render": "2026-12-12T10-33-54-390Z-1280x800.mp4"
+      "render": "2026-12-13T12-50-45-900Z-1280x800.mp4"
     },
-    "docs_base_sha": "a953d79ebc4ea65aedaec6c89c2c4f9e9c0f73d4",
+    "docs_base_sha": "62eee65f61241b31e7e9109f77a7ce38755d0fab",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +96,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 176,
+      "frames": 183,
       "checkpoints": [
         "builder",
         "add-menu",
@@ -50,13 +105,13 @@
         "level",
         "saved"
       ],
-      "recorded_seconds": 27.71
+      "recorded_seconds": 28.61
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/add-a-late-entry/v202612121032/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/add-a-late-entry/v202612131249/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
