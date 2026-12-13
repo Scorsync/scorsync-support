@@ -2,6 +2,57 @@
   "slug": "judging-sign-in",
   "history": [
     {
+      "version": "v202612081300",
+      "reason": "drift: login page adds 'Here for scores? Go to scorsync.com' link; Ask Scorsync and dark-mode buttons left the top bar",
+      "recorded_at": "2026-12-08T13:02:18Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612081300/judging-sign-in.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612081300/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612081300/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 19.056,
+      "bytes": 577142,
+      "sha256": "efcfdd267744f24151193f2054b1e6669cf9478f74320af5e9f1141f59b36cf9",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-sign-in",
+        "render": "2026-12-08T13-01-49-171Z-1194x834.mp4"
+      },
+      "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 414,
+        "checkpoints": [
+          "login",
+          "typed",
+          "dashboard"
+        ],
+        "recorded_seconds": 16.79
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-sign-in/v202612081300/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612060803",
       "reason": "new",
       "recorded_at": "2026-12-06T08:04:51Z",
@@ -58,33 +109,33 @@
   "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
   "anchor": "## Email and PIN",
   "current": {
-    "version": "v202612081300",
-    "reason": "drift: login page adds 'Here for scores? Go to scorsync.com' link; Ask Scorsync and dark-mode buttons left the top bar",
-    "recorded_at": "2026-12-08T13:02:18Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612081300/judging-sign-in.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612081300/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612081300/captions.vtt",
+    "version": "v202612131002",
+    "reason": "reshoot: quality 12/20, ended under pull-in modal; cue speed",
+    "recorded_at": "2026-12-13T10:04:48Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612131002/judging-sign-in.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612131002/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-sign-in/v202612131002/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 19.056,
-    "bytes": 577142,
-    "sha256": "efcfdd267744f24151193f2054b1e6669cf9478f74320af5e9f1141f59b36cf9",
+    "seconds": 28.872,
+    "bytes": 629532,
+    "sha256": "08cf1a2e360b3efa547f33cee9de6cac22b27bea2912b8a18a06c92aff4d6e8d",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
-      "version": "v1.1.26",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
       "video": "support-judging-sign-in",
-      "render": "2026-12-08T13-01-49-171Z-1194x834.mp4"
+      "render": "2026-12-13T10-04-09-897Z-1194x834.mp4"
     },
-    "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
+    "docs_base_sha": "99ff11527db1fbb988f1193b545b3d10adc2ad47",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -93,19 +144,21 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 414,
+      "frames": 109,
       "checkpoints": [
         "login",
         "typed",
-        "dashboard"
+        "dashboard",
+        "seat-chip",
+        "meet-chip"
       ],
-      "recorded_seconds": 16.79
+      "recorded_seconds": 26.89
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-sign-in/v202612081300/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-sign-in/v202612131002/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
