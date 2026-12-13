@@ -1,0 +1,66 @@
+{
+  "slug": "first-meet-find-your-way",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Find your way around Scorsync",
+  "page": "src/content/docs/host/index.mdx",
+  "anchor": "## Take the tour",
+  "current": {
+    "version": "v202612130821",
+    "reason": "new",
+    "recorded_at": "2026-12-13T08:24:49Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612130821/first-meet-find-your-way.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612130821/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612130821/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 45.678,
+    "bytes": 2741519,
+    "sha256": "f97d3bb17b797b7bf70410457e6a33e4a534acb61f3217a73667379e5b067081",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "video": "support-first-meet-find-your-way",
+      "render": "2026-12-13T08-23-31-067Z-1280x800.mp4"
+    },
+    "docs_base_sha": "9e9e4dd3ec7917e1762708b4b78b1e60a119e49e",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 211,
+      "checkpoints": [
+        "builder",
+        "athletes",
+        "judges",
+        "settings",
+        "schedule",
+        "checklist",
+        "checklist-groups",
+        "checklist-closed",
+        "command-center",
+        "start-check"
+      ],
+      "recorded_seconds": 44.55
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/first-meet-find-your-way/v202612130821/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
