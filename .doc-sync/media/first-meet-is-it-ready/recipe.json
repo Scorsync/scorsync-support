@@ -1,0 +1,132 @@
+{
+  "slug": "first-meet-is-it-ready",
+  "kind": "walkthrough",
+  "title": "Is my meet ready?",
+  "page": "src/content/docs/host/index.mdx",
+  "anchor": "## Your path",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; } [data-checklist-offer], [data-testid='host-tour-offer'] { display: none !important; } .fi-no, .fi-no-notification { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name^='Checklist']"
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "pause": 300
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name^='Checklist']",
+      "caption": "Not sure what is next? Select Checklist.",
+      "zoom": 1.3,
+      "hold": 1300,
+      "checkpoint": "checklist"
+    },
+    {
+      "hover": "role=complementary[name='Checklist'] >> text=Meet details",
+      "caption": "Done items have a check. Open items are in order.",
+      "zoom": 1.4,
+      "hold": 3000
+    },
+    {
+      "hover": "li:has-text('Every panel staffed') >> role=button[name='Show me']",
+      "caption": "Select Show me on an open item.",
+      "zoom": 1.4,
+      "hold": 1800
+    },
+    {
+      "click": "li:has-text('Every panel staffed') >> role=button[name='Show me']",
+      "zoom": 1,
+      "hold": 300,
+      "caption": "Show me points at the screen that fixes it."
+    },
+    {
+      "hover": "role=button[name='Next']",
+      "zoom": 1.2,
+      "hold": 2400,
+      "checkpoint": "tour"
+    },
+    {
+      "click": "role=button[name='Next']",
+      "zoom": 1.2,
+      "hold": 1000,
+      "checkpoint": "tour-next"
+    },
+    {
+      "click": "role=button[name='Skip tour']",
+      "caption": "You can skip a tour at any time.",
+      "zoom": 1.3,
+      "hold": 1200,
+      "checkpoint": "skipped"
+    },
+    {
+      "hover": "role=link[name='Open start check']",
+      "caption": "When the list is done, open the start check.",
+      "zoom": 1.3,
+      "hold": 2200
+    },
+    {
+      "click": "role=link[name='Open start check']",
+      "zoom": 1,
+      "hold": 300
+    },
+    {
+      "hover": "role=main >> text=Sessions & flights set up",
+      "caption": "Ready to start? shows what still stops the meet from starting.",
+      "zoom": 1.3,
+      "hold": 3600,
+      "checkpoint": "start-check"
+    },
+    {
+      "hover": "role=button[name='Start rehearsal']",
+      "caption": "Rehearse first. Start meet comes last.",
+      "zoom": 1.4,
+      "hold": 1300
+    },
+    {
+      "hover": "role=main >> text=Start meet >> nth=0",
+      "zoom": 1.4,
+      "hold": 1000
+    },
+    {
+      "hover": "text=real scores, schedule is published and locked",
+      "zoom": 1.4,
+      "hold": 1300,
+      "checkpoint": "start-meet"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?\\b",
+    "\\d+ (minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 400
+}
