@@ -1,0 +1,142 @@
+{
+  "slug": "first-meet-add-athletes",
+  "kind": "walkthrough",
+  "title": "Add your athletes",
+  "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+  "anchor": "## Add your athletes",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; } [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'] { display: none !important; } .fi-modal-window-ctn { padding-bottom: 200px !important; } .fi-no, .fi-no-notification { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "pause": 300
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=button[name='+ Add' s]",
+      "caption": "Select Add.",
+      "zoom": 1.4,
+      "hold": 700,
+      "checkpoint": "add-menu"
+    },
+    {
+      "hover": "role=button[name='Import from ProScore or TScore' s]",
+      "caption": "Import a full start list from USAG, ProScore, TScore or a CSV file.",
+      "zoom": 1.4,
+      "hold": 4300
+    },
+    {
+      "hover": "role=button[name='Add athlete' s]",
+      "caption": "To add one athlete, select Add athlete.",
+      "zoom": 1.4,
+      "hold": 1900
+    },
+    {
+      "click": "role=button[name='Add athlete' s]",
+      "zoom": 1,
+      "hold": 600,
+      "checkpoint": "form"
+    },
+    {
+      "select": "role=combobox[name='Club']",
+      "value": "Highland Flyers",
+      "caption": "Select the club.",
+      "zoom": 1.2,
+      "hold": 900
+    },
+    {
+      "type": "role=textbox[name='First name']",
+      "text": "Riley",
+      "caption": "Type the first name.",
+      "zoom": 1.2,
+      "hold": 700
+    },
+    {
+      "type": "role=textbox[name='Last name']",
+      "text": "Park",
+      "caption": "Type the last name.",
+      "zoom": 1.2,
+      "hold": 700
+    },
+    {
+      "select": "role=combobox[name='Gender']",
+      "value": "Female",
+      "caption": "Select the gender.",
+      "zoom": 1.2,
+      "hold": 900
+    },
+    {
+      "type": "role=textbox[name='Birthdate']",
+      "text": "05022014",
+      "caption": "Type the birthdate.",
+      "zoom": 1.2,
+      "hold": 700,
+      "checkpoint": "filled"
+    },
+    {
+      "select": "role=combobox[name='Trampoline level']",
+      "value": "Level 5",
+      "caption": "Select a level for each event the athlete competes in.",
+      "zoom": 1.2,
+      "hold": 2600,
+      "checkpoint": "level"
+    },
+    {
+      "eval": "document.querySelector('.fi-modal-window-ctn').scrollTo({top:100000,behavior:'smooth'})",
+      "caption": "Select Save athlete.",
+      "zoom": 1,
+      "hold": 700
+    },
+    {
+      "click": "role=button[name='Save athlete']",
+      "zoom": 1,
+      "hold": 300
+    },
+    {
+      "wait": "role=button[name='Show the athletes of TRA Level 5']",
+      "hold": 0
+    },
+    {
+      "click": "role=button[name='Show the athletes of TRA Level 5']",
+      "caption": "The athlete is now in the start list, ready for a flight.",
+      "zoom": 1.4,
+      "hold": 400
+    },
+    {
+      "hover": "role=row[name^='Select Riley Park'] >> text=HFL",
+      "zoom": 1.4,
+      "hold": 3200,
+      "checkpoint": "saved"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?\\b",
+    "\\d+ (minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 600
+}
