@@ -2445,6 +2445,58 @@
         "height": 730
       },
       "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-early-warmup-bar.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Session 2 early warm-up bar: 2:40–3:10 PM, TRA, DMT, TUM during Session 1's flights, with the TRA, DMT in use warning",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='+ Add session']",
+        "wait role=button[name=/^Warm-up/] >> nth=1",
+        "click role=button[name=/^Warm-up/] >> nth=1",
+        "select select[data-test=early-warmup-minutes]:visible label=30 min before",
+        "wait [data-test=early-warmup-bar]",
+        "eval document.querySelectorAll('.fi-no').forEach(e => e.remove())",
+        "screenshot element=[data-test=early-warmup]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0db5cb025fc3d8640db20a64e5aa0402668b5efb"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-early-warmup-chip.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Session 1's Flight A with the warning chip 'Session 2 warm-up from 2:40 PM · TRA in use'",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build, then the recipe for build-your-meet-early-warmup-bar.png (it adds Session 2 and its early start)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "wait [data-test=flight-warmup-overlap]",
+        "eval document.querySelectorAll('.fi-no').forEach(e => e.remove())",
+        "screenshot element=[data-test=flight]:has([data-test=flight-warmup-overlap])"
+      ],
+      "crop": null,
+      "last_updated_commit": "0db5cb025fc3d8640db20a64e5aa0402668b5efb"
     }
   }
 }
