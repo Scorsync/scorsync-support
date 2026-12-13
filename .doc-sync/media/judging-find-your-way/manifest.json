@@ -2,6 +2,61 @@
   "slug": "judging-find-your-way",
   "history": [
     {
+      "version": "v202612081302",
+      "reason": "drift: Dark mode moved into the Account menu; Ask Scorsync and dark-mode buttons left the top bar",
+      "recorded_at": "2026-12-08T13:04:42Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612081302/judging-find-your-way.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612081302/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612081302/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 42.14,
+      "bytes": 973375,
+      "sha256": "e3edfb9f4912068bd700db7ef0f879c52a1d690929c93fb852ec442ce7ce5566",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
+        "version": "v1.1.26",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+        "video": "support-judging-find-your-way",
+        "render": "2026-12-08T13-03-54-841Z-1194x834.mp4"
+      },
+      "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 697,
+        "checkpoints": [
+          "pull-in",
+          "scoring",
+          "tour",
+          "tour-closed",
+          "menu",
+          "schedule",
+          "sign-out"
+        ],
+        "recorded_seconds": 48.0
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-find-your-way/v202612081302/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612061003",
       "reason": "new",
       "recorded_at": "2026-12-06T10:05:23Z",
@@ -62,33 +117,33 @@
   "page": "src/content/docs/judges/index.mdx",
   "anchor": "## Find your way on the tablet",
   "current": {
-    "version": "v202612081302",
-    "reason": "drift: Dark mode moved into the Account menu; Ask Scorsync and dark-mode buttons left the top bar",
-    "recorded_at": "2026-12-08T13:04:42Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612081302/judging-find-your-way.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612081302/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612081302/captions.vtt",
+    "version": "v202612131306",
+    "reason": "reshoot: quality 11/20, zoom on top bar, cues <=15 cps",
+    "recorded_at": "2026-12-13T13:08:44Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612131306/judging-find-your-way.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612131306/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-find-your-way/v202612131306/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 42.14,
-    "bytes": 973375,
-    "sha256": "e3edfb9f4912068bd700db7ef0f879c52a1d690929c93fb852ec442ce7ce5566",
+    "seconds": 44.6,
+    "bytes": 1166990,
+    "sha256": "26b4d07827ae6b4583b42870fc69466545dfd189fc9d2419b52f3e2bb5969833",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "4550e05c3fc0cfff1274acbdb64b62b65108f54e",
-      "version": "v1.1.26",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "4f1dab30cd6aa690a381ac04c17f79948360e6aa",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
       "video": "support-judging-find-your-way",
-      "render": "2026-12-08T13-03-54-841Z-1194x834.mp4"
+      "render": "2026-12-13T13-07-58-416Z-1194x834.mp4"
     },
-    "docs_base_sha": "8ad5fe02cc4f6dbc563e05a866d395ae580a1294",
+    "docs_base_sha": "54af74ce60e30748bd760698392866be8eb72091",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -97,23 +152,22 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 697,
+      "frames": 700,
       "checkpoints": [
         "pull-in",
         "scoring",
         "tour",
         "tour-closed",
         "menu",
-        "schedule",
-        "sign-out"
+        "schedule"
       ],
-      "recorded_seconds": 48.0
+      "recorded_seconds": 48.99
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-find-your-way/v202612081302/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-find-your-way/v202612131306/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
