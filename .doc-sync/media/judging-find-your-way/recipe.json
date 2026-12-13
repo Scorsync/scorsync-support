@@ -14,89 +14,97 @@
   ],
   "steps": [
     {
-      "wait": "text=You're being pulled into scoring",
+      "wait": "role=alertdialog[name=\"You're being pulled into scoring\"]",
       "caption": "When the chair calls up an athlete, your tablet opens the scoring screen by itself.",
-      "hold": 400,
+      "zoom": 1.3,
+      "hold": 2300,
       "checkpoint": "pull-in"
     },
     {
       "wait": "[data-panel-lock]",
-      "hold": 1200,
+      "zoom": 1,
+      "hold": 1900,
       "checkpoint": "scoring"
     },
     {
-      "wait": "[data-testid='judge-bar']",
-      "caption": "The top bar shows your seat, the meet and the connection. The signal icon means the tablet is connected.",
-      "hold": 3200
+      "wait": "role=banner[name='Judge top bar'] >> text=Execution 1",
+      "caption": "The top bar shows your seat and flight.",
+      "zoom": 1.6,
+      "hold": 2700
     },
     {
-      "caption": "The scoring screen shows the athlete. You do not choose the athlete. The chair moves the panel.",
-      "pause": 3000
+      "wait": "role=banner[name='Judge top bar'] >> role=status",
+      "caption": "Then the meet. The signal icon means the tablet is connected.",
+      "zoom": 1.6,
+      "hold": 4400
+    },
+    {
+      "wait": "role=heading[name='Lucas Garcia']",
+      "caption": "The scoring screen shows the athlete. You do not choose the athlete.",
+      "zoom": 1.5,
+      "hold": 4900
+    },
+    {
+      "hover": "role=button[name='Take the tour']",
+      "caption": "To learn this screen, select Tour.",
+      "zoom": 1.4,
+      "hold": 300
     },
     {
       "click": "role=button[name='Take the tour']",
-      "caption": "To learn this screen, select Tour.",
-      "zoom": 1.5,
-      "hold": 1200,
+      "zoom": 1.4,
+      "hold": 200,
       "checkpoint": "tour"
     },
     {
       "click": "role=dialog[name='Screen tour'] >> role=button[name='Next']",
       "caption": "Select Next to go to the next part.",
-      "zoom": 1,
-      "hold": 1800
+      "zoom": 1.3,
+      "hold": 200
     },
     {
       "click": "role=dialog[name='Screen tour'] >> role=button[name='Next']",
-      "caption": "Each seat has its own tour.",
-      "hold": 1800
+      "zoom": 1.3,
+      "hold": 200
     },
     {
       "click": "role=dialog[name='Screen tour'] >> role=button[name='Skip']",
       "caption": "Select Skip to close the tour.",
+      "zoom": 1.3,
       "hold": 900,
       "checkpoint": "tour-closed"
     },
     {
       "wait": "[data-panel-lock]",
-      "caption": "The lock means the chair controls the panel. All judges stay on the same athlete.",
-      "zoom": 1.8,
-      "hold": 3000
+      "caption": "The lock means the chair controls the panel. All judges stay on one athlete.",
+      "zoom": 1.6,
+      "hold": 5600
     },
     {
       "click": "role=button[name='Account menu']",
       "caption": "Select Account menu.",
-      "zoom": 1.5,
-      "hold": 900,
+      "zoom": 1.3,
+      "hold": 150,
       "checkpoint": "menu"
+    },
+    {
+      "hover": "role=menuitem[name='Sign out']",
+      "caption": "Sign out is always available.",
+      "zoom": 1.4,
+      "hold": 1600
     },
     {
       "click": "role=menuitem[name='My schedule']",
       "caption": "Select My schedule to see your panels for the day.",
-      "hold": 1200
+      "zoom": 1.4,
+      "hold": 2400
     },
     {
-      "wait": "role=heading[name='My schedule']",
-      "caption": "The schedule is for reading only. Press Escape to close it.",
-      "zoom": 1,
-      "hold": 2500,
-      "checkpoint": "schedule"
-    },
-    {
-      "press": "Escape",
-      "hold": 900
-    },
-    {
-      "click": "role=button[name='Account menu']",
-      "caption": "Open the Account menu again.",
+      "wait": "role=dialog[name='My schedule'] >> role=heading[level=3]",
+      "caption": "The schedule is for reading only.",
       "zoom": 1.5,
-      "hold": 900
-    },
-    {
-      "wait": "role=menuitem[name='Sign out']",
-      "caption": "Sign out is always available.",
-      "hold": 2500,
-      "checkpoint": "sign-out"
+      "hold": 1500,
+      "checkpoint": "schedule"
     }
   ],
   "mask": [],
@@ -109,6 +117,6 @@
     "\\d+ (seconds?|minutes?|hours?) ago",
     "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
   ],
-  "end_hold": 800,
+  "end_hold": 700,
   "style": "#herd-ai-host { display: none !important; }"
 }
