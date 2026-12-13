@@ -1,0 +1,110 @@
+{
+  "slug": "first-meet-create-the-meet",
+  "kind": "walkthrough",
+  "title": "Create your meet",
+  "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+  "anchor": "## Create the meet",
+  "seed_stage": "build",
+  "viewport": "1278x800",
+  "scale": 2,
+  "style": "[data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'], #herd-ai-host { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "pause": 400
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=main >> role=link[name='New meet']",
+      "caption": "Select New meet.",
+      "zoom": 1.3,
+      "hold": 600,
+      "checkpoint": "new-meet"
+    },
+    {
+      "click": "role=button[name='Continue']",
+      "caption": "No sanction ID? Leave it empty and select Continue.",
+      "zoom": 1.3,
+      "hold": 2600,
+      "checkpoint": "details"
+    },
+    {
+      "type": "role=textbox[name='Meet title']",
+      "text": "Spring Fling Invitational",
+      "caption": "Type the meet title.",
+      "zoom": 1.3,
+      "hold": 400
+    },
+    {
+      "hover": "role=button[name='Timezone']",
+      "caption": "Check the timezone.",
+      "zoom": 1.3,
+      "hold": 900
+    },
+    {
+      "type": "role=textbox[name='Start date']",
+      "text": "03132027",
+      "caption": "Type the start and end dates.",
+      "zoom": 1.3,
+      "hold": 200
+    },
+    {
+      "type": "role=textbox[name='End date']",
+      "text": "03142027",
+      "zoom": 1.3,
+      "hold": 600,
+      "checkpoint": "dates"
+    },
+    {
+      "type": "role=textbox[name='Venue']",
+      "text": "Riverside Gym",
+      "caption": "Everything below the dates is optional.",
+      "zoom": 1.3,
+      "hold": 1800
+    },
+    {
+      "eval": "[...document.querySelectorAll('h2')].find(h=>h.textContent.trim()==='Scheduling').scrollIntoView({block:'center',behavior:'instant'})",
+      "caption": "Scoring and scheduling can wait. You can change them later in Settings.",
+      "zoom": 1,
+      "hold": 300
+    },
+    {
+      "hover": "role=heading[name='Scoring & options']",
+      "zoom": 1.2,
+      "hold": 4300,
+      "checkpoint": "options"
+    },
+    {
+      "hover": "role=button[name='Create meet']",
+      "caption": "Select Create meet.",
+      "zoom": 1.3,
+      "hold": 700
+    },
+    {
+      "click": "role=button[name='Create meet']",
+      "zoom": 1,
+      "hold": 200
+    },
+    {
+      "wait": "text=Meet created successfully",
+      "caption": "Scorsync opens your new meet in Meet Builder.",
+      "hold": 2900,
+      "checkpoint": "builder",
+      "zoom": 1.4
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?\\b",
+    "\\d+ (minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 700
+}
