@@ -106,8 +106,8 @@
     "\\b\\d{4,8}\\b",
     "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
     "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
-    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
-    "Live \u00b7 since [^\\n]*",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "Live · since [^\\n]*",
     "\\d+ devices? connected"
   ],
   "end_hold": 2300
