@@ -1,0 +1,61 @@
+{
+  "slug": "nudge-a-panel",
+  "history": [],
+  "kind": "clip",
+  "title": "Nudge a panel that has stopped scoring",
+  "page": "src/content/docs/scoring-table/free-a-stuck-panel.mdx",
+  "anchor": "## Nudge the panel",
+  "current": {
+    "version": "v202612131432",
+    "reason": "new",
+    "recorded_at": "2026-12-13T14:34:28Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612131432/nudge-a-panel.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612131432/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 15.284,
+    "bytes": 1171372,
+    "sha256": "554236cfa97510f7e05401d661ab52ca49decd682c0107523437473b21bcf4b7",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "video": "support-nudge-a-panel",
+      "render": "2026-12-13T14-34-01-754Z-1280x800.mp4"
+    },
+    "docs_base_sha": "ca2499a437c159896673e89f41507d9d7e1c400c",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 311,
+      "checkpoints": [
+        "start",
+        "panel-drawer",
+        "nudged",
+        "todo",
+        "nudge-sent"
+      ],
+      "recorded_seconds": 15.35
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/nudge-a-panel/v202612131432/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
