@@ -1,0 +1,92 @@
+{
+  "slug": "publish-the-schedule",
+  "kind": "walkthrough",
+  "title": "Publish (lock) the schedule",
+  "page": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
+  "anchor": "## Lock it",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host { display: none !important; } [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'] { display: none !important; } .fi-no, .fi-no-notification { display: none !important; }",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "pause": 300
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=link[name='Meet Builder' s]",
+      "caption": "Select Meet Builder at the top.",
+      "zoom": 1.8,
+      "hold": 900,
+      "checkpoint": "start"
+    },
+    {
+      "click": "role=link[name='Meet Builder' s]",
+      "zoom": 1,
+      "hold": 600,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "click": "role=button[name^='Publish options']",
+      "caption": "Select the lock button next to Start meet, then Publish schedule.",
+      "zoom": 1.6,
+      "hold": 2800,
+      "checkpoint": "lock-menu"
+    },
+    {
+      "click": "text=Publish schedule",
+      "zoom": 1,
+      "hold": 600,
+      "checkpoint": "confirm"
+    },
+    {
+      "hover": "role=dialog[name='Publish schedule?'] >> text=Still open",
+      "caption": "Check what locks, what stays open, and what to fix.",
+      "zoom": 1.25,
+      "hold": 3400
+    },
+    {
+      "click": "role=button[name='Yes, publish']",
+      "caption": "Select Yes, publish.",
+      "zoom": 1,
+      "hold": 1100
+    },
+    {
+      "wait": "role=region[name='Schedule'] >> role=status",
+      "caption": "The bar says sessions and flights are locked. Athletes can still move.",
+      "zoom": 1.4,
+      "hold": 4600,
+      "checkpoint": "locked"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 300
+}

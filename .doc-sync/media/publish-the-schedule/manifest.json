@@ -1,0 +1,61 @@
+{
+  "slug": "publish-the-schedule",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Publish (lock) the schedule",
+  "page": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
+  "anchor": "## Lock it",
+  "current": {
+    "version": "v202612131420",
+    "reason": "new",
+    "recorded_at": "2026-12-13T14:22:06Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612131420/publish-the-schedule.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612131420/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612131420/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 26.498,
+    "bytes": 1612855,
+    "sha256": "b8e125d4816afc1ba0167af808a1f058eda928ff41632a9d7211504366aba52b",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+      "version": "v1.1.36",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "video": "support-publish-the-schedule",
+      "render": "2026-12-13T14-21-25-104Z-1280x800.mp4"
+    },
+    "docs_base_sha": "ca2499a437c159896673e89f41507d9d7e1c400c",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 122,
+      "checkpoints": [
+        "start",
+        "meet-builder",
+        "lock-menu",
+        "confirm",
+        "locked"
+      ],
+      "recorded_seconds": 24.83
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/publish-the-schedule/v202612131420/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
