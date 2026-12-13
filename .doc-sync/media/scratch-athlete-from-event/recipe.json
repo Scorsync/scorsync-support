@@ -83,7 +83,8 @@
     "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
     "(on time|(\\d+[dhm] )+(ahead|behind))",
     "\\d+ devices? connected",
-    "\\d+ min (late|early)"
+    "\\d+ min (late|early)",
+    "DOB [A-Z][a-z]{2} \\d{1,2}"
   ],
   "end_hold": 600
 }
