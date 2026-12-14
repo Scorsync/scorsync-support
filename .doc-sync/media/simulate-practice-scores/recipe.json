@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; }",
+  "style": "#herd-ai-host { display: none !important; } .fi-no { padding-bottom: 150px !important; }",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -67,29 +67,58 @@
       "optional": true
     },
     {
+      "click": "role=navigation[name='Host mode'] >> role=link[name='Meet Builder']"
+    },
+    {
+      "wait": "role=navigation[name='Host mode'] >> role=link[name='Command Center']"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
       "pause": 7000
     }
   ],
   "steps": [
     {
+      "hover": "role=navigation[name='Host mode'] >> role=link[name='Command Center']",
+      "caption": "Select Command Center at the top, then Simulate scores.",
+      "zoom": 1.3,
+      "hold": 1800,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "click": "role=navigation[name='Host mode'] >> role=link[name='Command Center']",
+      "zoom": 1,
+      "hold": 200
+    },
+    {
       "hover": "role=button[name='Simulate scores']",
-      "caption": "In the Rehearsal running bar, select Simulate scores.",
       "zoom": 1.4,
-      "hold": 2600,
+      "hold": 1200,
       "checkpoint": "rehearsal-bar"
     },
     {
       "click": "role=button[name='Simulate scores']",
-      "hold": 500,
+      "caption": "In the first box, choose Close finish (ties).",
       "zoom": 1.4,
+      "hold": 300,
       "checkpoint": "simulate-form"
     },
     {
       "select": "role=combobox[name='Scenario']",
       "value": "close",
-      "caption": "In the first box, choose Close finish (ties).",
       "zoom": 1.4,
-      "hold": 2400
+      "hold": 1800
     },
     {
       "hover": "role=combobox[name='Athletes']",
@@ -106,20 +135,21 @@
       "checkpoint": "choices"
     },
     {
-      "click": "role=button[name='Simulate']",
+      "hover": "role=button[name='Simulate']",
       "caption": "Select Simulate.",
       "zoom": 1.4,
-      "hold": 100
+      "hold": 600
     },
     {
-      "hover": "text=/it starts at the first score/",
+      "click": "role=button[name='Simulate']",
+      "caption": "Check for Simulating and the number of routines.",
+      "zoom": 1,
       "hold": 100
     },
     {
       "wait": "text=/Simulating \\d+/",
-      "caption": "Check for Simulating and the number of routines.",
       "zoom": 1.4,
-      "hold": 2000,
+      "hold": 2400,
       "checkpoint": "simulating"
     }
   ],
@@ -133,5 +163,5 @@
     "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([\u2013-]\\d{1,2})?",
     "\\bToday\\b"
   ],
-  "end_hold": 1200
+  "end_hold": 300
 }
