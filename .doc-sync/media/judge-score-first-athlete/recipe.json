@@ -7,83 +7,28 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
+  "style": "#herd-ai-host{display:none !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} .sc-workzone--fit{padding-bottom:130px;box-sizing:border-box}",
   "setup": [
-    {
-      "goto": "{{state:panels[0].seat_urls.E1}}"
-    }
+    {"goto": "{{state:panels[0].seat_urls.E1}}"}
   ],
   "steps": [
-    {
-      "caption": "Wait on your Dashboard. The chair calls up the athlete.",
-      "pause": 1800,
-      "checkpoint": "dashboard"
-    },
-    {
-      "click": "role=button[name='Go Now']",
-      "caption": "Select Go Now to skip the wait.",
-      "zoom": 1.5,
-      "hold": 600
-    },
-    {
-      "caption": "Enter a mark for each element, including 0.0.",
-      "pause": 1200,
-      "zoom": 1,
-      "checkpoint": "scoring"
-    },
-    {
-      "click": "role=button[name='Deduct 0.1 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.2 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.1 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.5 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.2 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.1 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.2 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.1 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.1 on the active element']",
-      "hold": 350
-    },
-    {
-      "click": "role=button[name='Deduct 0.2 on the active element']",
-      "hold": 350,
-      "checkpoint": "marks"
-    },
-    {
-      "click": "role=button[name='Submit Score']",
-      "caption": "Select Submit Score.",
-      "zoom": 1.5,
-      "hold": 600
-    },
-    {
-      "wait": "role=button[name='Revise score']",
-      "caption": "Check that the score went to the chair.",
-      "zoom": 1,
-      "hold": 2200,
-      "checkpoint": "sent"
-    }
+    {"caption": "Wait on your Dashboard until the chair calls you.", "pause": 3400, "checkpoint": "dashboard"},
+    {"hover": "role=button[name='Go Now']", "caption": "Select Go Now to skip the wait.", "zoom": 1.3, "hold": 1100},
+    {"click": "role=button[name='Go Now']", "zoom": 1, "hold": 200},
+    {"wait": "role=button[name='Submit Score']", "caption": "Enter a mark for each element, including 0.0.", "hold": 900, "checkpoint": "scoring"},
+    {"click": "role=button[name='Deduct 0.1 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.2 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.1 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.5 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.2 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.1 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.2 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.1 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.1 on the active element']", "hold": 250},
+    {"click": "role=button[name='Deduct 0.2 on the active element']", "hold": 500, "checkpoint": "marks"},
+    {"hover": "role=button[name='Submit Score']", "caption": "Select Submit Score.", "zoom": 1.2, "hold": 900},
+    {"click": "role=button[name='Submit Score']", "caption": "Check that the score went to the chair.", "zoom": 1, "hold": 100},
+    {"wait": "text=sent to the chair", "zoom": 1.4, "hold": 2300, "checkpoint": "sent"}
   ],
   "mask": [],
   "text_mask": [
@@ -93,6 +38,5 @@
     "[A-Z][a-z]{2} \\d{1,2}\\b",
     "Redirecting in\\n\\s*- strong: \"\\d+\""
   ],
-  "end_hold": 800,
-  "style": "#herd-ai-host { display: none !important; }"
+  "end_hold": 500
 }
