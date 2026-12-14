@@ -51,7 +51,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/scoring-table/show-or-reset-a-pin/` | Show or reset a judge's PIN | Scoring table, host | 59, 65 | 3 | yes | 0 |
 | `/scoring-table/start-a-session/` | Start a session | Scoring table, chair | 74 | 4 | yes | 0 |
 | `/scoring-table/key-scores/` | Key scores as a data-entry judge | Data-entry judge | 63, 107 | 6 | yes | 1 |
-| `/scoring-table/run-the-table/` | Run the table as the data-entry judge | Data-entry judge | 63, 96, 107, 108 | 3 | partly | 1 |
+| `/scoring-table/run-the-table/` | Run the table as the data-entry judge | Data-entry judge | 63, 96, 107, 108 | 6 | yes | 1 |
 | `/scoring-table/pause-and-resume/` | Pause and resume a flight | Scoring table, host, chair | 75 | 5 | yes | 0 |
 | `/scoring-table/free-a-stuck-panel/` | Free a stuck panel or nudge a station | Scoring table, host | 76, 77 | 5 | yes | 1 |
 | `/scoring-table/replace-a-judge/` | Replace a judge mid-meet | Scoring table, host, meet referee | 64 | 4 | yes | 0 |
