@@ -1,0 +1,61 @@
+{
+  "slug": "data-entry-fix-keyed-score",
+  "history": [],
+  "kind": "clip",
+  "title": "Fix a score you keyed",
+  "page": "src/content/docs/scoring-table/key-scores.mdx",
+  "anchor": "## Fix a score you keyed",
+  "current": {
+    "version": "v202612141035",
+    "reason": "new",
+    "recorded_at": "2026-12-14T10:37:00Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-fix-keyed-score/v202612141035/data-entry-fix-keyed-score.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-fix-keyed-score/v202612141035/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 17.276,
+    "bytes": 991253,
+    "sha256": "5829f2d52cf7c2f03d25e2288bc9850845c497b151689908fb8c9fcafc0e307d",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+      "version": "v1.1.37",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "video": "support-data-entry-fix-keyed-score",
+      "render": "2026-12-14T10-36-35-427Z-1194x834.mp4"
+    },
+    "docs_base_sha": "cc329788105269997c97b42d7c6caeee7035648c",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 135,
+      "checkpoints": [
+        "scoring-screen",
+        "start-list",
+        "edit",
+        "changed",
+        "new-score"
+      ],
+      "recorded_seconds": 17.4
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/data-entry-fix-keyed-score/v202612141035/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
