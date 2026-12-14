@@ -3,11 +3,11 @@
   "kind": "walkthrough",
   "title": "Find your way around Scorsync",
   "page": "src/content/docs/host/index.mdx",
-  "anchor": "## Take the tour",
+  "anchor": "## The three stages",
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "[data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'], .fi-no-notification, #herd-ai-host { display: none !important; }",
+  "style": "[data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'], .fi-no, .fi-no-notification, .sc-tooltip, [popover=hint], #herd-ai-host { display: none !important; }",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -31,82 +31,61 @@
   ],
   "steps": [
     {
-      "caption": "Meet Builder is where you build your meet.",
-      "pause": 1800,
+      "hover": "role=navigation[name='Host mode'] >> role=link[name='Meet Builder']",
+      "caption": "Meet Builder is where you build your meet. This is the Build stage.",
+      "zoom": 1.3,
+      "hold": 3600,
       "checkpoint": "builder"
     },
     {
       "hover": "role=navigation[name='Host mode']",
       "caption": "Use this switch at the top to go between Meet Builder and Command Center.",
       "zoom": 1.4,
-      "hold": 4700
+      "hold": 4300
     },
     {
-      "click": "role=navigation[name='Meet Builder'] >> role=link[name='Athletes'] >> svg",
-      "caption": "Athletes holds your start list.",
+      "hover": "text=/^Start meet \u00b7 /",
+      "caption": "When the meet is ready, you select Start meet.",
       "zoom": 1.3,
-      "hold": 400,
-      "checkpoint": "athletes"
+      "hold": 3800,
+      "checkpoint": "start-meet"
     },
     {
-      "click": "role=navigation[name='Meet Builder'] >> role=link[name='Judges'] >> svg",
-      "caption": "Judges is where you put a judge in each seat of each panel.",
-      "zoom": 1.3,
-      "hold": 2400,
-      "checkpoint": "judges"
-    },
-    {
-      "click": "role=navigation[name='Meet Builder'] >> role=link[name='Settings'] >> svg",
-      "caption": "Settings holds the dates, venue, scoring and public page.",
-      "zoom": 1.3,
-      "hold": 2150,
-      "checkpoint": "settings"
-    },
-    {
-      "click": "role=navigation[name='Meet Builder'] >> role=link[name='Schedule'] >> svg",
-      "caption": "Schedule holds the days, sessions and flights.",
-      "zoom": 1.3,
-      "hold": 1250,
-      "checkpoint": "schedule"
-    },
-    {
-      "click": "role=button[name^='Checklist,']",
-      "caption": "The checklist shows what is left to do, in order.",
-      "zoom": 1.3,
-      "hold": 800,
-      "checkpoint": "checklist"
-    },
-    {
-      "hover": "text=Meet day",
-      "zoom": 1.3,
-      "hold": 600,
-      "checkpoint": "checklist-groups"
-    },
-    {
-      "hover": "role=button[name='Show me'] >> nth=0",
-      "caption": "Each open item has Show me. It points at the screen that does the step.",
-      "zoom": 1.3,
-      "hold": 4500
-    },
-    {
-      "click": "role=button[name='Close checklist']",
+      "hover": "role=navigation[name='Host mode'] >> role=link[name='Command Center']",
       "caption": "Command Center is where you run the meet on meet day.",
-      "zoom": 1,
-      "hold": 200,
-      "checkpoint": "checklist-closed"
+      "zoom": 1.3,
+      "hold": 1600
     },
     {
       "click": "role=navigation[name='Host mode'] >> role=link[name='Command Center']",
-      "zoom": 1.3,
-      "hold": 1200,
+      "zoom": 1,
+      "hold": 200,
       "checkpoint": "command-center"
     },
     {
-      "hover": "role=navigation[name='Command Center'] >> role=link[name='Start check'] >> svg",
-      "caption": "Before the meet starts, Start meet tells you what to fix.",
+      "hover": "role=navigation[name='Command Center']",
+      "caption": "Here you start the meet, sign judges in and watch the floor.",
       "zoom": 1.3,
-      "hold": 2200,
-      "checkpoint": "start-check"
+      "hold": 4600
+    },
+    {
+      "hover": "role=link[name='Finalize']",
+      "caption": "At the end of the meet, select Finalize.",
+      "zoom": 1.3,
+      "hold": 1400,
+      "checkpoint": "finalize-button"
+    },
+    {
+      "click": "role=link[name='Finalize']",
+      "caption": "Finalize lists the divisions. Here, none has started scoring.",
+      "zoom": 1,
+      "hold": 200
+    },
+    {
+      "wait": "role=heading[level=1][name^='Finalize']",
+      "zoom": 1.3,
+      "hold": 3600,
+      "checkpoint": "finalize"
     }
   ],
   "mask": [
@@ -115,8 +94,8 @@
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
     "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\b",
-    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?\\b",
     "\\d+ (minutes?|hours?|days?) ago"
   ],
-  "end_hold": 700
+  "end_hold": 300
 }
