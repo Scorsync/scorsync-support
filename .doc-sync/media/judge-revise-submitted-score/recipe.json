@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; }",
+  "style": "#herd-ai-host{display:none !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important}",
   "setup": [
     {
       "goto": "{{state:panels[0].seat_urls.E1}}"
@@ -58,13 +58,19 @@
       "checkpoint": "sent"
     },
     {
+      "hover": "role=button[name='Revise score']",
+      "zoom": 1.4,
+      "hold": 600
+    },
+    {
       "click": "role=button[name='Revise score']",
-      "hold": 500,
-      "checkpoint": "revise"
+      "hold": 200,
+      "checkpoint": "revise",
+      "zoom": 1
     },
     {
       "click": "role=listitem[name^='Element 4,']",
-      "zoom": 1.5,
+      "zoom": 1.3,
       "hold": 600,
       "checkpoint": "element-4"
     },
@@ -74,11 +80,12 @@
     },
     {
       "click": "role=button[name='Submit Score']",
-      "zoom": 1,
+      "zoom": 1.2,
       "hold": 100
     },
     {
       "wait": "text=replacing the earlier mark",
+      "zoom": 1.4,
       "hold": 1500,
       "checkpoint": "resent"
     }
@@ -87,5 +94,5 @@
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?"
   ],
-  "end_hold": 800
+  "end_hold": 700
 }
