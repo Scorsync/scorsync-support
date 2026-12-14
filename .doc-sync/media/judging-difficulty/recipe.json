@@ -7,105 +7,90 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; }",
+  "style": "#herd-ai-host { display: none !important; } .fi-no { display: none !important; } .sc-workzone--fit { padding-bottom: 110px !important; box-sizing: border-box !important; }",
   "setup": [
     {
       "goto": "{{state:competition_card.dd_seat_url}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "text=Total difficulty"
+    },
+    {
+      "pause": 600
     }
   ],
   "steps": [
     {
-      "click": "role=button[name='Go Now']",
-      "caption": "Select Go Now.",
-      "hold": 1200,
-      "checkpoint": "go-now"
-    },
-    {
-      "wait": "text=First voluntary · DD not counted",
-      "caption": "At Level 8 and above, difficulty does not count on routine 1. Still enter it: Scorsync checks repeats and requirements.",
-      "zoom": 2.2,
-      "hold": 5200,
-      "checkpoint": "first-voluntary"
-    },
-    {
-      "wait": "text=Total difficulty",
-      "caption": "The list shows each element you enter and the total difficulty.",
-      "zoom": 1,
-      "hold": 3400,
-      "checkpoint": "empty-list"
-    },
-    {
       "click": "role=button[name=/^Commit as carded/]",
-      "caption": "If the athlete did the element on the competition card, tap As carded. One tap enters it.",
-      "hold": 4200,
+      "caption": "On the competition card? Tap As carded. One tap enters it.",
+      "hold": 3000,
       "checkpoint": "as-carded"
     },
     {
       "click": "role=button[name='8' s]",
-      "caption": "To type an element, tap the quarter somersaults first. 8 is a double.",
-      "hold": 3600,
+      "caption": "To type an element, tap the quarter somersaults. 8 is a double.",
+      "hold": 3200,
       "checkpoint": "typing"
     },
     {
       "click": "role=button[name='1' s]",
-      "caption": "Then tap the half twists in the first somersault.",
-      "hold": 2600
+      "caption": "Then the half twists in each somersault.",
+      "hold": 1300
     },
     {
       "click": "role=button[name='1' s]",
-      "caption": "Then the half twists in the second somersault.",
-      "hold": 2400
+      "hold": 350
     },
     {
       "click": "role=button[name=/Pike/]",
-      "caption": "Then tap the shape: Tuck, Pike or Straight. The element goes into the list.",
-      "hold": 3800,
+      "caption": "Then the shape: Tuck, Pike or Straight.",
+      "hold": 1700,
       "checkpoint": "typed-element"
     },
     {
       "click": "role=button[name='8' s]",
-      "caption": "Now type the same element again.",
-      "hold": 1600
+      "caption": "Type the same element again.",
+      "hold": 700
     },
     {
       "click": "role=button[name='1' s]",
-      "caption": "Half twist in the first somersault.",
-      "hold": 1500
+      "hold": 350
     },
     {
       "click": "role=button[name='1' s]",
-      "caption": "Half twist in the second somersault.",
-      "hold": 1500
+      "hold": 350
     },
     {
       "click": "role=button[name=/Pike/]",
-      "caption": "Pike.",
-      "hold": 1200
+      "hold": 400
     },
     {
       "wait": "text=/repeats element/",
-      "caption": "When an element repeats an earlier one, the list tells you and shows the result.",
-      "zoom": 1.5,
-      "hold": 4400,
+      "caption": "When an element repeats an earlier one, the list tells you.",
+      "zoom": 1.4,
+      "hold": 3600,
       "checkpoint": "repeat"
     },
     {
       "wait": "text=Total difficulty",
-      "caption": "On a first voluntary the total stays 0.0. On routine 2 it adds up.",
-      "hold": 3800,
-      "checkpoint": "total",
-      "zoom": 1
+      "caption": "Routine 1 at Level 8+: the total stays 0.0. Then select Submit Score.",
+      "zoom": 1.3,
+      "hold": 4200,
+      "checkpoint": "total"
     },
     {
       "click": "role=button[name='Submit Score']",
-      "caption": "Select Submit Score.",
       "zoom": 1,
-      "hold": 1000
+      "hold": 600
     },
     {
       "wait": "role=button[name='Revise score']",
       "caption": "Your entry goes to the chair.",
-      "hold": 3400,
+      "zoom": 1.4,
+      "hold": 2300,
       "checkpoint": "sent"
     }
   ],
@@ -119,5 +104,5 @@
     "\\d+ (seconds?|minutes?|hours?) ago",
     "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
   ],
-  "end_hold": 800
+  "end_hold": 600
 }
