@@ -2497,6 +2497,161 @@
       ],
       "crop": null,
       "last_updated_commit": "0db5cb025fc3d8640db20a64e5aa0402668b5efb"
+    },
+    "src/content/docs/scoring-table/images/run-the-table-row-menu.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-the-table.mdx",
+      "description": "Start list with the row menu open on an athlete: Move in the order, Mark DNS, Change level, Scratch from event",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /judge/data-entry/athlete-start-list/17/tra/14",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>.fi-no,#herd-ai-host{display:none !important}</style>')",
+        "click role=button[name='Actions for Nell Moss']",
+        "wait role=menuitem[name='Scratch from event']",
+        "screenshot"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 420,
+        "width": 1194,
+        "height": 316
+      },
+      "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
+    },
+    "src/content/docs/scoring-table/images/run-the-table-scratch-reasons.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-the-table.mdx",
+      "description": "Scratch dialog with the four reasons and Cancel",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /judge/data-entry/athlete-start-list/17/tra/14",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>.fi-no,#herd-ai-host{display:none !important}</style>')",
+        "click role=button[name='Actions for Otto Tate']",
+        "click role=menuitem[name='Scratch from event']",
+        "wait role=button[name='Coach request']",
+        "screenshot element=role=dialog >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
+    },
+    "src/content/docs/scoring-table/images/run-the-table-reorder.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-the-table.mdx",
+      "description": "Start list while reordering: up and down arrows on each row, Done reordering at the top",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /judge/data-entry/athlete-start-list/17/tra/14",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>.fi-no,#herd-ai-host{display:none !important}</style>')",
+        "click role=button[name='Reorder']",
+        "wait role=button[name='Done reordering']",
+        "screenshot"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 160,
+        "width": 1194,
+        "height": 666
+      },
+      "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
+    },
+    "src/content/docs/scoring-table/images/run-the-table-checklist.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-the-table.mdx",
+      "description": "Flight complete and Checked, with the Before this flight is official list and Confirm official",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then node ~/Herd/scorsync/artifacts/doc-sync/keyflight.mjs (keys all 8 athletes of Flight P as data_entry)",
+        "login_role": "data_entry",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /judge/data-entry/athlete-start-list/17/tra/14",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>.fi-no,#herd-ai-host{display:none !important}</style>')",
+        "clickif role=button[name='Mark flight checked']",
+        "wait text=Checked",
+        "screenshot"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 205,
+        "width": 1194,
+        "height": 466
+      },
+      "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
+    },
+    "src/content/docs/scoring-table/images/run-the-table-official.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-the-table.mdx",
+      "description": "Flight confirmed official. and Flight is official, with Reopen results",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then node ~/Herd/scorsync/artifacts/doc-sync/keyflight.mjs (keys all 8 athletes of Flight P as data_entry), then run-the-table-checklist.png",
+        "login_role": "data_entry",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /judge/data-entry/athlete-start-list/17/tra/14",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>.fi-no,#herd-ai-host{display:none !important}</style>')",
+        "click role=button[name='Confirm official']",
+        "click role=button[name='Yes, confirm official']",
+        "wait text=Flight confirmed official.",
+        "screenshot"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 205,
+        "width": 1194,
+        "height": 368
+      },
+      "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
+    },
+    "src/content/docs/scoring-table/images/run-the-table-reopen.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-the-table.mdx",
+      "description": "Reopen dialog: Results go back to Provisional, optional Reason, Cancel and Yes, reopen",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then node ~/Herd/scorsync/artifacts/doc-sync/keyflight.mjs (keys all 8 athletes of Flight P as data_entry), then run-the-table-official.png",
+        "login_role": "data_entry",
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /judge/data-entry/athlete-start-list/17/tra/14",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>.fi-no,#herd-ai-host{display:none !important}</style>')",
+        "click role=button[name='Start list']",
+        "click role=button[name='Reopen results']",
+        "wait role=button[name='Yes, reopen']",
+        "screenshot element=role=dialog >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
     }
   }
 }
