@@ -1,0 +1,73 @@
+{
+  "slug": "chair-mark-athlete-dns",
+  "kind": "clip",
+  "title": "Mark an athlete DNS",
+  "page": "src/content/docs/judges/chair/reorder-dns-reinstate.mdx",
+  "anchor": "## Mark an athlete DNS",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}",
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "click": "role=link[name^='Open Flight F']"
+    },
+    {
+      "wait": "role=button[name='Chair actions for James Anderson']"
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "pause": 400,
+      "checkpoint": "flight"
+    },
+    {
+      "hover": "role=cell[name^='James Anderson']",
+      "zoom": 1.4,
+      "hold": 500
+    },
+    {
+      "click": "role=button[name='Chair actions for James Anderson']",
+      "hold": 400,
+      "checkpoint": "row-menu"
+    },
+    {
+      "hover": "role=menuitem[name='Mark DNS']",
+      "zoom": 1.4,
+      "hold": 500
+    },
+    {
+      "click": "role=menuitem[name='Mark DNS']",
+      "hold": 200,
+      "checkpoint": "confirm"
+    },
+    {
+      "hover": "role=heading[name^='Mark James Anderson DNS']",
+      "zoom": 1.25,
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Mark athlete DNS']",
+      "hold": 200
+    },
+    {
+      "wait": "role=cell[name^='James Anderson DNS']",
+      "zoom": 1.4,
+      "hold": 1500,
+      "checkpoint": "dns-row"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b"
+  ],
+  "end_hold": 600
+}

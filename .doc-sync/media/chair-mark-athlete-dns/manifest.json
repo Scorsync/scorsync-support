@@ -1,0 +1,60 @@
+{
+  "slug": "chair-mark-athlete-dns",
+  "history": [],
+  "kind": "clip",
+  "title": "Mark an athlete DNS",
+  "page": "src/content/docs/judges/chair/reorder-dns-reinstate.mdx",
+  "anchor": "## Mark an athlete DNS",
+  "current": {
+    "version": "v202612140831",
+    "reason": "new",
+    "recorded_at": "2026-12-14T08:33:24Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612140831/chair-mark-athlete-dns.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612140831/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 13.686,
+    "bytes": 973438,
+    "sha256": "b842a185ed354fa142b875f841fb0e1d3e7f75842d17f05a1bf517a021434fe1",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+      "version": "v1.1.37",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "video": "support-chair-mark-athlete-dns",
+      "render": "2026-12-14T08-32-54-763Z-1194x834.mp4"
+    },
+    "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 67,
+      "checkpoints": [
+        "flight",
+        "row-menu",
+        "confirm",
+        "dns-row"
+      ],
+      "recorded_seconds": 13.69
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/chair-mark-athlete-dns/v202612140831/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
