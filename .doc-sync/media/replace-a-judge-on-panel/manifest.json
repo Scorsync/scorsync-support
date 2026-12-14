@@ -1,22 +1,76 @@
 {
   "slug": "replace-a-judge-on-panel",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612140823",
+      "reason": "new",
+      "recorded_at": "2026-12-14T08:25:40Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/replace-a-judge-on-panel/v202612140823/replace-a-judge-on-panel.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/replace-a-judge-on-panel/v202612140823/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 17.682,
+      "bytes": 1214233,
+      "sha256": "c3d5d8af20849e23b711e34d01216d293f5d2af3151d8799306be4dd73edd50c",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+        "version": "v1.1.37",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-replace-a-judge-on-panel",
+        "render": "2026-12-14T08-25-06-643Z-1280x800.mp4"
+      },
+      "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 381,
+        "checkpoints": [
+          "schedule",
+          "panel-drawer",
+          "judge-chosen",
+          "confirm",
+          "replaced"
+        ],
+        "recorded_seconds": 18.57
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/replace-a-judge-on-panel/v202612140823/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "clip",
   "title": "Replace a judge on a panel",
   "page": "src/content/docs/scoring-table/replace-a-judge.mdx",
   "anchor": "## Replace a judge",
   "current": {
-    "version": "v202612140823",
-    "reason": "new",
-    "recorded_at": "2026-12-14T08:25:40Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/replace-a-judge-on-panel/v202612140823/replace-a-judge-on-panel.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/replace-a-judge-on-panel/v202612140823/poster.jpg",
+    "version": "v202612141303",
+    "reason": "drift: meet chip reads Today, new on-floor athlete",
+    "recorded_at": "2026-12-14T13:05:42Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/replace-a-judge-on-panel/v202612141303/replace-a-judge-on-panel.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/replace-a-judge-on-panel/v202612141303/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 17.682,
-    "bytes": 1214233,
-    "sha256": "c3d5d8af20849e23b711e34d01216d293f5d2af3151d8799306be4dd73edd50c",
+    "seconds": 18.079,
+    "bytes": 1219305,
+    "sha256": "b220a130208c52ee72e1bcdcf98b14fff82a4e1a592dea6c3d92242b0dcb1434",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -30,9 +84,9 @@
       "repo": "Scorsync/reel",
       "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
       "video": "support-replace-a-judge-on-panel",
-      "render": "2026-12-14T08-25-06-643Z-1280x800.mp4"
+      "render": "2026-12-14T13-05-04-977Z-1280x800.mp4"
     },
-    "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+    "docs_base_sha": "fdaa105292420d326f095bf17d0e4fcbeba254b4",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +95,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 381,
+      "frames": 386,
       "checkpoints": [
         "schedule",
         "panel-drawer",
@@ -49,13 +103,13 @@
         "confirm",
         "replaced"
       ],
-      "recorded_seconds": 18.57
+      "recorded_seconds": 18.68
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/replace-a-judge-on-panel/v202612140823/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/replace-a-judge-on-panel/v202612141303/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
