@@ -1,27 +1,81 @@
 {
   "slug": "first-meet-run-screen",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612131341",
+      "reason": "new",
+      "recorded_at": "2026-12-13T13:44:20Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612131341/first-meet-run-screen.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612131341/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612131341/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 40.791,
+      "bytes": 2116665,
+      "sha256": "44e1fa141f425e6377c2748d1cb9f7aa973f7a44d5bb49bfcf7b2958e1baf9fe",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-first-meet-run-screen",
+        "render": "2026-12-13T13-43-15-512Z-1280x800.mp4"
+      },
+      "docs_base_sha": "54af74ce60e30748bd760698392866be8eb72091",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 1065,
+        "checkpoints": [
+          "floor",
+          "drawer",
+          "inbox",
+          "stations",
+          "more"
+        ],
+        "recorded_seconds": 39.13
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/first-meet-run-screen/v202612131341/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Your meet-day screen: Command Center",
   "page": "src/content/docs/scoring-table/index.mdx",
   "anchor": "## The Command Center",
   "current": {
-    "version": "v202612131341",
-    "reason": "new",
-    "recorded_at": "2026-12-13T13:44:20Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612131341/first-meet-run-screen.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612131341/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612131341/captions.vtt",
+    "version": "v202612141434",
+    "reason": "reshoot: audit quick drift (on-floor athlete, on-time text)",
+    "recorded_at": "2026-12-14T14:37:12Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612141434/first-meet-run-screen.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612141434/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-run-screen/v202612141434/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 40.791,
-    "bytes": 2116665,
-    "sha256": "44e1fa141f425e6377c2748d1cb9f7aa973f7a44d5bb49bfcf7b2958e1baf9fe",
+    "seconds": 39.575,
+    "bytes": 2648777,
+    "sha256": "91af1eb081d9bd5f3aeef6fc901c65ad962defea523d1870824768784b4d0fa6",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
-      "version": "v1.1.36",
+      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+      "version": "v1.1.37",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -30,9 +84,9 @@
       "repo": "Scorsync/reel",
       "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
       "video": "support-first-meet-run-screen",
-      "render": "2026-12-13T13-43-15-512Z-1280x800.mp4"
+      "render": "2026-12-14T14-35-57-177Z-1280x800.mp4"
     },
-    "docs_base_sha": "54af74ce60e30748bd760698392866be8eb72091",
+    "docs_base_sha": "ce114b510f4b3d49e95ad0565305134b8b809b82",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,21 +95,20 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 1065,
+      "frames": 1117,
       "checkpoints": [
         "floor",
         "drawer",
-        "inbox",
         "stations",
         "more"
       ],
-      "recorded_seconds": 39.13
+      "recorded_seconds": 37.99
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/first-meet-run-screen/v202612131341/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/first-meet-run-screen/v202612141434/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
