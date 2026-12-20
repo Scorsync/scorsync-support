@@ -87,10 +87,10 @@
       "hold": 600
     },
     {
-      "wait": "role=button[name='Revise score']",
-      "caption": "Your entry goes to the chair.",
+      "wait": "text=/sent to the chair/",
+      "caption": "Your entry goes to the chair. DD is not counted.",
       "zoom": 1.4,
-      "hold": 2300,
+      "hold": 3000,
       "checkpoint": "sent"
     }
   ],
