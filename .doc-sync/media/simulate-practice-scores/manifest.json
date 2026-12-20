@@ -2,6 +2,59 @@
   "slug": "simulate-practice-scores",
   "history": [
     {
+      "version": "v202612141314",
+      "reason": "reshoot: audit quick drift; also start on Meet Builder (page step 1), zoom 1 on Simulate click, toast above caption",
+      "recorded_at": "2026-12-14T13:16:41Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612141314/simulate-practice-scores.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612141314/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612141314/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 27.13,
+      "bytes": 1303460,
+      "sha256": "66aefdb9202abe63094f6b470a8d2cc6984c7e7765ab6058d1dbc6ceff8dee9d",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+        "version": "v1.1.37",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-simulate-practice-scores",
+        "render": "2026-12-14T13-16-03-565Z-1280x800.mp4"
+      },
+      "docs_base_sha": "90e720436f1ceab5d9bb929d50e477410b46eab6",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 159,
+        "checkpoints": [
+          "meet-builder",
+          "rehearsal-bar",
+          "simulate-form",
+          "choices",
+          "simulating"
+        ],
+        "recorded_seconds": 25.19
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/simulate-practice-scores/v202612141314/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612121450",
       "reason": "new",
       "recorded_at": "2026-12-12T14:52:12Z",
@@ -59,33 +112,33 @@
   "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
   "anchor": "## Fill in practice scores without judges",
   "current": {
-    "version": "v202612141314",
-    "reason": "reshoot: audit quick drift; also start on Meet Builder (page step 1), zoom 1 on Simulate click, toast above caption",
-    "recorded_at": "2026-12-14T13:16:41Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612141314/simulate-practice-scores.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612141314/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612141314/captions.vtt",
+    "version": "v202612201400",
+    "reason": "reshoot: audit quick drift (Events filter chips, schedule badges)",
+    "recorded_at": "2026-12-20T14:03:14Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612201400/simulate-practice-scores.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612201400/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/simulate-practice-scores/v202612201400/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 27.13,
-    "bytes": 1303460,
-    "sha256": "66aefdb9202abe63094f6b470a8d2cc6984c7e7765ab6058d1dbc6ceff8dee9d",
+    "seconds": 30.986,
+    "bytes": 1323810,
+    "sha256": "2d42a476de9f86d9bfe28a0ca30386570e5f585a94ac0035c2fbb191e0b3332b",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
-      "version": "v1.1.37",
+      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+      "version": "v1.1.42",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
       "video": "support-simulate-practice-scores",
-      "render": "2026-12-14T13-16-03-565Z-1280x800.mp4"
+      "render": "2026-12-20T14-02-32-912Z-1280x800.mp4"
     },
-    "docs_base_sha": "90e720436f1ceab5d9bb929d50e477410b46eab6",
+    "docs_base_sha": "e775440e070c7329a5fe9566059ec9108ebe7a68",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -94,7 +147,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 159,
+      "frames": 282,
       "checkpoints": [
         "meet-builder",
         "rehearsal-bar",
@@ -102,13 +155,13 @@
         "choices",
         "simulating"
       ],
-      "recorded_seconds": 25.19
+      "recorded_seconds": 61.08
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/simulate-practice-scores/v202612141314/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/simulate-practice-scores/v202612201400/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
