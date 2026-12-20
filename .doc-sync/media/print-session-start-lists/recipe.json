@@ -1,0 +1,73 @@
+{
+  "slug": "print-session-start-lists",
+  "kind": "clip",
+  "title": "Print a session's start lists",
+  "page": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+  "anchor": "## Print a session's start lists",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 1,
+  "style": "#herd-ai-host{content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Reports']"
+    },
+    {
+      "click": "text=All printouts\u2026"
+    },
+    {
+      "wait": "role=dialog >> role=link[name='Start lists']"
+    },
+    {
+      "eval": "document.querySelectorAll('a[target]').forEach(a => { a.removeAttribute('target'); if (a.href.includes('start-lists.pdf')) a.href += '#zoom=150&navpanes=0'; })"
+    }
+  ],
+  "steps": [
+    {
+      "wait": "role=heading[name='By session']",
+      "hold": 500,
+      "checkpoint": "print-menu"
+    },
+    {
+      "hover": "role=dialog >> role=link[name='Start lists']",
+      "zoom": 1.2,
+      "hold": 900,
+      "checkpoint": "by-session"
+    },
+    {
+      "click": "role=dialog >> role=link[name='Start lists']",
+      "zoom": 1,
+      "hold": 200
+    },
+    {
+      "pause": 1900
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?",
+    "(SUN|MON|TUE|WED|THU|FRI|SAT) (JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) \\d{1,2}",
+    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?(, \\d{4})?",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "Next up"
+  ],
+  "end_hold": 500
+}
