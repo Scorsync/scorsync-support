@@ -1,0 +1,41 @@
+{
+  "slug": "release-a-stuck-panel",
+  "kind": "walkthrough",
+  "title": "Free a panel that is stuck",
+  "page": "src/content/docs/scoring-table/free-a-stuck-panel.mdx",
+  "anchor": "## Release a stuck panel",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no,.sc-toast-region{display:none !important} [data-testid='host-tour'],[data-testid='host-tour-offer'],[data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}",
+  "setup": [
+    {"goto": "/dev-login/admin"},
+    {"goto": "/admin/meet-picker"},
+    {"click": "role=button[name='Scorsync Demo Invitational' s]"},
+    {"goto": "/meet-control/run"},
+    {"click": "role=button[name='Close checklist']", "optional": true},
+    {"click": "role=button[name='Not now']", "optional": true}
+  ],
+  "steps": [
+    {"hover": "role=button[name='Trampoline A']", "zoom": 1.4, "caption": "In Schedule, select the panel's name at the top of its column.", "hold": 3500, "checkpoint": "schedule"},
+    {"click": "role=button[name='Trampoline A']", "zoom": 1, "caption": "Next to Panel locked, select Release panel.", "hold": 600, "checkpoint": "drawer"},
+    {"hover": "role=button[name='Release panel']", "zoom": 1.5, "hold": 1700},
+    {"click": "role=button[name='Release panel']", "caption": "Read the message, then select Release this panel.", "hold": 3300, "checkpoint": "confirm"},
+    {"click": "role=button[name='Release this panel']", "caption": "The drawer says Flight in progress and shows Undo panel release.", "hold": 1500, "checkpoint": "released"},
+    {"hover": "text='passes scored'", "hold": 300}
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "last score \\d+[smh]( \\d+[sm])? ago",
+    "\\d+[smh] ago",
+    "\\d+m (ahead|behind|late)",
+    "on time",
+    "Connecting…"
+  ],
+  "end_hold": 1800
+}
