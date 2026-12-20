@@ -1,0 +1,58 @@
+{
+  "slug": "print-session-start-lists",
+  "history": [],
+  "kind": "clip",
+  "title": "Print a session's start lists",
+  "page": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+  "anchor": "## Print a session's start lists",
+  "current": {
+    "version": "v202612201024",
+    "reason": "new",
+    "recorded_at": "2026-12-20T10:24:59Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612201024/print-session-start-lists.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612201024/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 8.123,
+    "bytes": 429361,
+    "sha256": "2980acc1ceb5b5e7be3ede0c162a48bcbbb2acd3e7d7edef698fe627cb608249",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+      "version": "v1.1.42",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+      "video": "support-print-session-start-lists",
+      "render": "2026-12-20T10-24-41-006Z-1280x800.mp4"
+    },
+    "docs_base_sha": "9e7801d54ab8aaac8b8d287709e9186df5cc311b",
+    "capture": {
+      "browser": "chromium 159.0.8154.59",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 1,
+      "frames": 32,
+      "checkpoints": [
+        "print-menu",
+        "by-session"
+      ],
+      "recorded_seconds": 8.36
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/print-session-start-lists/v202612201024/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
