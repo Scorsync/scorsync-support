@@ -2,6 +2,59 @@
   "slug": "publish-the-schedule",
   "history": [
     {
+      "version": "v202612141319",
+      "reason": "reshoot: audit quick drift (flight status text on start screen); same recipe",
+      "recorded_at": "2026-12-14T13:21:13Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612141319/publish-the-schedule.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612141319/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612141319/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 26.465,
+      "bytes": 1555021,
+      "sha256": "3b5ce95ba782d4223ae2bdea61a07c3e6ac9eab2f6fd228886b77b93acd84dce",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+        "version": "v1.1.37",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-publish-the-schedule",
+        "render": "2026-12-14T13-20-30-880Z-1280x800.mp4"
+      },
+      "docs_base_sha": "90e720436f1ceab5d9bb929d50e477410b46eab6",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 128,
+        "checkpoints": [
+          "start",
+          "meet-builder",
+          "lock-menu",
+          "confirm",
+          "locked"
+        ],
+        "recorded_seconds": 24.86
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/publish-the-schedule/v202612141319/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612131420",
       "reason": "new",
       "recorded_at": "2026-12-13T14:22:06Z",
@@ -60,33 +113,33 @@
   "page": "src/content/docs/host/before-meet-day/lock-the-schedule.mdx",
   "anchor": "## Lock it",
   "current": {
-    "version": "v202612141319",
-    "reason": "reshoot: audit quick drift (flight status text on start screen); same recipe",
-    "recorded_at": "2026-12-14T13:21:13Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612141319/publish-the-schedule.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612141319/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612141319/captions.vtt",
+    "version": "v202612201405",
+    "reason": "reshoot: audit drift (Events filter chips, schedule cell text)",
+    "recorded_at": "2026-12-20T14:07:20Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612201405/publish-the-schedule.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612201405/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/publish-the-schedule/v202612201405/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 26.465,
-    "bytes": 1555021,
-    "sha256": "3b5ce95ba782d4223ae2bdea61a07c3e6ac9eab2f6fd228886b77b93acd84dce",
+    "seconds": 26.911,
+    "bytes": 1601738,
+    "sha256": "f7bf93e417fd69bbc1ebd355f5226f9cec8cb8810dda3a13a562c57b51b71ea6",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
-      "version": "v1.1.37",
+      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+      "version": "v1.1.42",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
       "video": "support-publish-the-schedule",
-      "render": "2026-12-14T13-20-30-880Z-1280x800.mp4"
+      "render": "2026-12-20T14-06-37-035Z-1280x800.mp4"
     },
-    "docs_base_sha": "90e720436f1ceab5d9bb929d50e477410b46eab6",
+    "docs_base_sha": "0e4c54d87dc60258ff22f8fbdeb15f19898957f9",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -95,7 +148,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 128,
+      "frames": 138,
       "checkpoints": [
         "start",
         "meet-builder",
@@ -103,13 +156,13 @@
         "confirm",
         "locked"
       ],
-      "recorded_seconds": 24.86
+      "recorded_seconds": 26.2
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/publish-the-schedule/v202612141319/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/publish-the-schedule/v202612201405/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
