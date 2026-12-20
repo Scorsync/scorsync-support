@@ -1,38 +1,92 @@
 {
   "slug": "first-meet-add-athletes",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612131016",
+      "reason": "new",
+      "recorded_at": "2026-12-13T10:19:01Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612131016/first-meet-add-athletes.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612131016/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612131016/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 40.507,
+      "bytes": 1399336,
+      "sha256": "d826abe91bb00e07a4613f3f4a04c8224d9cc2aed4fdfe11a27c66b4c8277416",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-first-meet-add-athletes",
+        "render": "2026-12-13T10-17-59-505Z-1280x800.mp4"
+      },
+      "docs_base_sha": "99ff11527db1fbb988f1193b545b3d10adc2ad47",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 199,
+        "checkpoints": [
+          "add-menu",
+          "form",
+          "filled",
+          "level",
+          "saved"
+        ],
+        "recorded_seconds": 38.51
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/first-meet-add-athletes/v202612131016/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Add your athletes",
   "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
   "anchor": "## Add your athletes",
   "current": {
-    "version": "v202612131016",
-    "reason": "new",
-    "recorded_at": "2026-12-13T10:19:01Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612131016/first-meet-add-athletes.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612131016/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612131016/captions.vtt",
+    "version": "v202612201331",
+    "reason": "drift: new Events filter chips (TRA/SYN/TUM/DMT) in Meet Builder list",
+    "recorded_at": "2026-12-20T13:33:59Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612201331/first-meet-add-athletes.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612201331/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-add-athletes/v202612201331/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 40.507,
-    "bytes": 1399336,
-    "sha256": "d826abe91bb00e07a4613f3f4a04c8224d9cc2aed4fdfe11a27c66b4c8277416",
+    "seconds": 42.065,
+    "bytes": 1639809,
+    "sha256": "67df66ec9efb76ee4f99b19a00403dd4541573dda78877f68db4ed1b77d4fe2b",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
-      "version": "v1.1.36",
+      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+      "version": "v1.1.42",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
       "video": "support-first-meet-add-athletes",
-      "render": "2026-12-13T10-17-59-505Z-1280x800.mp4"
+      "render": "2026-12-20T13-32-55-658Z-1280x800.mp4"
     },
-    "docs_base_sha": "99ff11527db1fbb988f1193b545b3d10adc2ad47",
+    "docs_base_sha": "66ec020a7d0245d07478806bf032c5169a71b7dd",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +95,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 199,
+      "frames": 240,
       "checkpoints": [
         "add-menu",
         "form",
@@ -49,13 +103,13 @@
         "level",
         "saved"
       ],
-      "recorded_seconds": 38.51
+      "recorded_seconds": 41.22
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/first-meet-add-athletes/v202612131016/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/first-meet-add-athletes/v202612201331/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
