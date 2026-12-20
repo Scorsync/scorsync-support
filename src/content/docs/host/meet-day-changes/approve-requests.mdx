@@ -9,7 +9,7 @@ sidebar:
 
 Use this when the **Inbox** button shows a number. It's at the top right of **Command Center** and of every Meet Builder page. Each request waits for you: nothing changes until you approve it.
 
-Under each request, a line says who sent it:
+Requests are listed oldest first. The number on the right is how long a request has waited, such as **12m** or **3h**. Under each request, a line says who sent it:
 
 | Source | Who sent it | For example |
 | -- | -- | -- |
@@ -17,23 +17,24 @@ Under each request, a line says who sent it:
 | **scorsync.com** | A coach, on scorsync.com | A level change, a new athlete or a new synchro partner |
 | **Staff** | The chair, from their tablet | A name, gender or birth date fix |
 | **Door** | The door check-in volunteer | An athlete who isn't on the start list |
-| **Paper** | You, from a coach's paper form | Any of the above, handed to the head table |
+| **Paper · entered by host** | You, from a coach's paper form | Any of the above, handed to the head table, or a fix to an athlete's details |
 
 Some requests also show a tag that tells you what approving does: **Safe** (a scratch or restore: one tap) or **Changes** (moves results or the schedule). A request with no tag needs a closer look.
 
 When you approve or reject a **scorsync.com** request, Scorsync sends your decision back to the coach on scorsync.com.
 
-When you open a **scorsync.com** request, a line at the top says how scorsync.com knows the coach is with that club. Select **?** next to it to read more. A line with a warning sign means no person checked that the coach is with the club.
+A **scorsync.com** request shows how scorsync.com knows the coach is with that club. Select **?** next to it to read more. A warning sign means no person checked that the coach is with the club.
 
-| The line says | Warning sign |
+| The request says | Warning sign |
 | -- | -- |
-| **USAG contact for this club**, **Proven by USAG email**, **On the USAG coach list · proven by USAG email**, **Approved by the club lead**, **Club checked by a person**, **Granted by the host** or **Head-table code** | No |
-| **Self-claimed · member number and birth date**, **Not on the list · self-claimed** or **Club auto-checked** | Yes |
+| **USAG contact for this club** | No |
+| **Club checked by a person** | No |
+| **⚠ No one checked this club** | Yes |
 
 The line is only information: it doesn't stop you approving or rejecting.
 
 :::review
-The club-check lines come from scorsync PR #3598 (SCO-3462), not from walking the app: the demo meet has no scorsync.com requests. Check them on a connected meet and add a screenshot.
+The club-check lines come from scorsync PR #3598 (SCO-3462) and PR #3739 (three tiers), not from walking the app: the demo meet has no scorsync.com requests. Check them on a connected meet and add a screenshot.
 :::
 
 ## Before you start
@@ -50,19 +51,21 @@ The club-check lines come from scorsync PR #3598 (SCO-3462), not from walking th
 
    In Meet Builder, the same **Inbox** is the last button at the top right. It shows the same requests.
 
+   To see more room, select **View all**. The full Inbox page lists the requests on the left and opens the first one on the right.
+
    ![Meet Builder with the Inbox open at the top right: the same three requests as in Command Center](./images/approve-requests-meet-builder-inbox.png)
 
 2. Select a request.
 
-   ![A request from the chair, Diane Holloway: Sophia Diaz, Correct date of birth, New birth date 2011-03-09, with Later, Reject and Approve](./images/approve-requests-drawer.png)
+   ![A request from the chair, Diane Holloway: Sophia Diaz, Fix details · Date of birth, New birth date 2011-03-09, with Later, Reject and Approve](./images/approve-requests-drawer.png)
 
 3. Select **Approve**.
 
-4. If a sheet opens with what changes, read it.
+4. If a sheet opens with what changes, read it. It lists only the warnings.
 
-5. Under **Reason for the log**, choose a reason or type one, then select **Approve**.
+5. Under **Reason (for the log)**, choose a reason or type one, then select the button at the bottom, such as **Approve** or **Approve level change**.
 
-   ![Change level: Ava Anderson moves from Level 5 to Level 6, both divisions re-rank, with Reason for the log and Approve](./images/approve-requests-impact.png)
+   ![Approve level change: Ava Anderson, Level 5 → Level 6, Trampoline only, two warnings, Reason (for the log) Coach request, with Cancel and Approve level change](./images/approve-requests-impact.png)
 
 6. Check that the request has gone from the list.
 
@@ -86,7 +89,7 @@ A new athlete needs a flight for each event. You pick it in the request. You don
 
 3. Under each event's flight, such as **Trampoline · Level 5 flight**, choose the flight they compete in. Only open flights for that event and level are listed. To see all flights, tick **Show every flight**.
 
-   ![A new athlete request: Rowan Pell, with Trampoline level Level 5 (requested), Choose a flight, Show every flight, and Later, Reject and Approve](./images/approve-requests-new-athlete.png)
+   ![A new athlete request: Rowan Pell, New athlete · Trampoline · Level 5, with Trampoline level Level 5 (requested), Choose a flight, Show every flight, and Later, Reject and Approve](./images/approve-requests-new-athlete.png)
 
 4. Select **Approve**.
 
@@ -122,35 +125,35 @@ New-athlete requests read "billable add". **Billable add:** an athlete added by 
 
 1. Open the request and select **Reject**.
 
-2. Under **Reason to reject**, type why. For a **scorsync.com** request, the box is **Reason the coach will see**: the coach is told to send a new request.
+2. Under **Reason to reject**, select a reason, such as **Past deadline** or **Call the desk**, or type your own. For a **scorsync.com** request, the box is headed **Sent to** and the coach's name: the coach sees this reason.
 
-   ![Reject opened on Sophia Diaz, Correct date of birth: Reason to reject typed, with Cancel and Reject request](./images/approve-requests-reject.png)
+   ![Reject opened on Sophia Diaz, Fix details · Date of birth: Reason to reject with the reasons Already scratched, Past deadline, Flight full, Not on start list and Call the desk, and Cancel and Reject request](./images/approve-requests-reject.png)
 
-3. Select **Reject request**, then **Reject request** again to confirm.
+3. Select **Reject request**.
 
 4. For a **scorsync.com** request, you're done: the coach sees your reason on scorsync.com. For any other request, tell the chair or coach why yourself. Scorsync doesn't send them a message.
 
 </Steps>
 
-To change your mind before you confirm, select **Cancel**.
+To change your mind, select **Cancel** before **Reject request**.
 
 ## Decide later
 
-**Later** only hides the request from the list. It stays waiting in the change queue, and the chair still sees "Correction pending". To say no, use **Reject**.
+**Later** only moves the request out of the list. It stays waiting in the change queue, and the chair still sees "Correction pending". The coach isn't told. To say no, use **Reject**.
 
 <Steps>
 
 1. Open the request and select **Later**.
 
-2. Select **Later** again to confirm.
+2. Check the message "Moved to Later · Coach isn’t told". To bring the request straight back, select **Undo** on it.
 
 </Steps>
 
-The Inbox then shows "1 waiting for a decision". Select **Show** to see those requests, and **Reopen** to bring one back to the list.
+To decide a request you moved to Later, select the **Later** tab, then **Decide** on the request.
 
 Rejected requests are under **Rejected** at the bottom of the list. Select **Reopen** to bring one back. A rejected **scorsync.com** request can't be reopened: the coach sends a new one.
 
-![The Inbox: 1 waiting for a decision with Show, and one request under Rejected with Reopen](./images/approve-requests-closed.png)
+![The Inbox: Later 1 on the tabs, and one request under Rejected with Reopen](./images/approve-requests-closed.png)
 
 ## Add a paper request
 
@@ -158,21 +161,21 @@ A coach hands you a paper form? Add it to the Inbox. It then goes through the sa
 
 <Steps>
 
-1. In the **Inbox**, select **Paper request**. On the full Inbox page, it's at the top right.
+1. In the **Inbox**, select **⋯** at the top, then **Paper request**. On the full Inbox page, **Paper request** is at the top right.
 
-   ![The Inbox with Paper request at the top, and a paper request from Jordan Lee in the list](./images/approve-requests-paper-added.png)
+2. Under **Athlete**, type the athlete's name or number, then select them.
 
-2. Type the athlete's name, then select them.
-
-3. Choose the change: **Level**, **Move flight**, **Add event** or **Scratch**. Then choose the entry, level, flight or event it asks for.
+3. Under **Change**, choose **Level**, **Move flight**, **Add event**, **Scratch** or **Fix details**. Then choose the entry, level, flight or event it asks for. For **Fix details**, choose the detail under **What to fix**, then type or pick the **Correct value**.
 
 4. Under **From**, type the coach's name from the paper.
 
-5. Under **Reason**, type the coach's reason, if any.
+5. Under **Note**, type what the paper says, if anything.
 
-   ![Paper request for Ava Demo-Brooks: Add event, Tumbling, Level 8, from Jordan Lee, with Cancel and Add request](./images/approve-requests-paper.png)
+   ![Paper request for Dana Bishop: Add event, Trampoline, Level 5, from Jordan Lee, Not checked against the club · Paper · entered by host, with Cancel and Add to Inbox](./images/approve-requests-paper.png)
 
-6. Select **Add request**. It shows in the list as **Paper** with the coach's name.
+6. Select **Add to Inbox**. It shows in the list with the coach's name and **Paper · entered by host**.
+
+   ![The Inbox with Dana Bishop's paper request: Add event · Trampoline · Level 5, Jordan Lee, Paper · entered by host](./images/approve-requests-paper-added.png)
 
 7. Approve, reject or decide later, as for any other request.
 
@@ -186,16 +189,16 @@ Scorsync doesn't message the coach about a paper request. Tell them your decisio
 
 On the full Inbox page (**View all**), select **History**. Use the two menus to show one source, such as **Paper**, or one result.
 
-![History filtered to Paper: Ava Demo-Brooks, Add event Tumbling Level 9, Approved with edit](./images/approve-requests-history.png)
+![History filtered to Paper: Dana Bishop, Add event · Trampoline · Level 5, Paper · entered by host, Approved](./images/approve-requests-history.png)
 
 | Result | Meaning |
 | -- | -- |
 | **Approved** | Applied as asked |
 | **Approved with edit** | Applied with a different level or partner than asked |
 | **Rejected** | Not applied. A scorsync.com coach sees your reason |
-| **Later** | Still waiting for a decision |
 | **Cancelled** | The coach withdrew it |
 | **Reverted** | Applied, then undone |
+| **Closed by meet** | A held scorsync.com request you closed with **Close request** |
 
 ## A new synchro partner from scorsync.com
 
@@ -217,23 +220,23 @@ If the new partner can't be paired with this athlete, the sheet opens on the par
 
 ## Turn scorsync.com requests on or off
 
-Once your meet is [connected to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/), the **Inbox** has a **scorsync.com requests** switch. Coach requests from scorsync.com are off until you turn them on.
+Once your meet is [connected to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/), the full Inbox page has a **Requests off** button at the top right. Coach requests from scorsync.com are off until you turn them on.
 
 <Steps>
 
-1. In **Command Center**, open the **Inbox**.
+1. In **Command Center**, open the **Inbox** and select **View all**.
 
-2. Select the **scorsync.com requests** switch.
+2. Select **Requests off**.
 
-3. Under **Confirm clubs**, tick each club whose scorsync.com name matches yours.
+3. Under **Clubs that can send**, tick each club whose scorsync.com name matches yours.
 
-4. Select **Turn on**.
+4. Select **Turn on & notify coaches**. Every coach at those clubs gets one notice. (If coaches were told before, the button is **Turn on**.)
 
-5. Check that the switch reads "Coaches can send requests."
+5. Check that the button now reads **Requests on**.
 
 </Steps>
 
-To stop new requests, select the switch again. It reads "Coaches cannot send requests." Requests already in the Inbox stay there.
+To stop new requests, select **Requests on**, then **Turn off** to confirm. Coaches aren't sent anything. Requests already in the Inbox stay there.
 
 :::note
 A scorsync.com request that Scorsync can't file as asked waits under **Held**. Type why under **Reason the coach will see**, then select **Close request**.
@@ -247,7 +250,7 @@ A scorsync.com request that Scorsync can't file as asked waits under **Held**. T
 - **"This change needs details only Manage can add before it can be applied — it has been left pending."** Open it in the change queue instead, and use **Place & Approve**: see [A new athlete from a coach](#a-new-athlete-from-a-coach).
 - **"Someone already handled this change. Reload to see where it went."** Another host got there first. Reload the page.
 - **"Already at the requested level — nothing to apply. Reject it or choose Later."** Someone already made the change. Reject it with that reason.
-- **The Inbox has no scorsync.com requests switch.** The meet isn't connected to scorsync.com. See [Connect your meet to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/).
+- **The Inbox page has no Requests on or Requests off button.** The meet isn't connected to scorsync.com. See [Connect your meet to scorsync.com](/host/before-meet-day/connect-to-scorsync-com/).
 - **"The pair changed since the coach sent this. Reject it."** Someone already changed the synchro pair. Reject the request with that reason.
 - **"Not sent to the coach"**, with a reason. scorsync.com didn't take your decision, so the coach doesn't know it. Tell the coach yourself, then select **Done, I told the coach**.
 - **"Paused: …"** at the top of the Inbox. Scorsync isn't collecting scorsync.com requests right now, for example while you rehearse or when scorsync.com publishing is off. Follow what the message says.

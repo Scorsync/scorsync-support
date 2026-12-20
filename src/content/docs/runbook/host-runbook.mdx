@@ -21,7 +21,7 @@ The buttons do the same thing as before.
 
 ## Sync athletes and judges from USAG
 
-**Sync from USAG** reads your sanction. You see every change before you apply it.
+**Sync from USAG** reads your sanction. It handles athletes, synchro pairs and judges. You see every change before you apply it.
 
 When USAG has changes for your meet, **+ Add** and **Sync from USAG** show how many.
 
@@ -29,9 +29,9 @@ When USAG has changes for your meet, **+ Add** and **Sync from USAG** show how m
 
 1. In Meet Builder, select **+ Add** at the right end of the **Find athlete** box, then **Sync from USAG**.
 
-2. Read the preview. It counts the changes, for example "1 new athlete · 3 new judges".
+2. Read the preview. It counts the changes, for example "1 new athlete · 3 new judges". Pair changes count too, for example "2 synchro pair changes".
 
-3. To see the judges, open **New judges**.
+3. To see the judges, open **New judges**. To see the pairs, open **Synchro pairs**.
 
 4. Select the **Apply** button. It counts the changes, for example "Apply 4 changes".
 
@@ -40,9 +40,12 @@ When USAG has changes for your meet, **+ Add** and **Sync from USAG** show how m
 | Sync adds | Sync removes | Sync does not change |
 | -- | -- | -- |
 | New athletes on the sanction | Athletes who are no longer registered | Judges already on your list, from USAG or added by hand |
-| New judges on the sanction | No judges | Judge seats and PINs |
+| New synchro pairs | Synchro pairs no longer in USAG | Judge seats and PINs |
+| New judges on the sanction | No judges | |
 
 Sync sends no email.
+
+Sync also changes a pair's partner or level when USAG changed it. The **Synchro pairs** section lists each change in three columns: **Pair**, **Change** and **Detail**. The **Change** chip is **New**, **Removed**, **Partner** (a new partner) or **Level**. A pair with a flight seat is scratched, not removed.
 
 An athlete whose level changed while they're already in a flight gets three choices on their row:
 
