@@ -2,6 +2,58 @@
   "slug": "judge-revise-submitted-score",
   "history": [
     {
+      "version": "v202612140805",
+      "reason": "reshoot: quality 12/20, c3=0 pad cut by 1.5 zoom",
+      "recorded_at": "2026-12-14T08:07:01Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-revise-submitted-score/v202612140805/judge-revise-submitted-score.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-revise-submitted-score/v202612140805/poster.jpg",
+      "captions": null,
+      "width": 1194,
+      "height": 834,
+      "seconds": 13.996,
+      "bytes": 465633,
+      "sha256": "261c143aff495ba622d4b1eb6dcf9351b2476434c27bfff765bc464da0430727",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+        "version": "v1.1.37",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-judge-revise-submitted-score",
+        "render": "2026-12-14T08-06-38-434Z-1194x834.mp4"
+      },
+      "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 500,
+        "checkpoints": [
+          "sent",
+          "revise",
+          "element-4",
+          "resent"
+        ],
+        "recorded_seconds": 13.9
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judge-revise-submitted-score/v202612140805/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612091226",
       "reason": "drift: revise opens on Instability, not Element 1",
       "recorded_at": "2026-12-09T12:28:16Z",
@@ -319,33 +371,33 @@
   "page": "src/content/docs/judges/fix-a-score.mdx",
   "anchor": "## Steps",
   "current": {
-    "version": "v202612140805",
-    "reason": "reshoot: quality 12/20, c3=0 pad cut by 1.5 zoom",
-    "recorded_at": "2026-12-14T08:07:01Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-revise-submitted-score/v202612140805/judge-revise-submitted-score.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-revise-submitted-score/v202612140805/poster.jpg",
+    "version": "v202612201337",
+    "reason": "reshoot: audit quick drift (keypad opens on Instability after Revise)",
+    "recorded_at": "2026-12-20T13:39:15Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-revise-submitted-score/v202612201337/judge-revise-submitted-score.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-revise-submitted-score/v202612201337/poster.jpg",
     "captions": null,
     "width": 1194,
     "height": 834,
-    "seconds": 13.996,
-    "bytes": 465633,
-    "sha256": "261c143aff495ba622d4b1eb6dcf9351b2476434c27bfff765bc464da0430727",
+    "seconds": 14.023,
+    "bytes": 474204,
+    "sha256": "648062373767aafba3c4f9b523d609188706a860f00ee7f6dc598e24d9d6521f",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
-      "version": "v1.1.37",
+      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+      "version": "v1.1.42",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
       "video": "support-judge-revise-submitted-score",
-      "render": "2026-12-14T08-06-38-434Z-1194x834.mp4"
+      "render": "2026-12-20T13-38-57-803Z-1194x834.mp4"
     },
-    "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+    "docs_base_sha": "e775440e070c7329a5fe9566059ec9108ebe7a68",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -354,20 +406,20 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 500,
+      "frames": 493,
       "checkpoints": [
         "sent",
         "revise",
         "element-4",
         "resent"
       ],
-      "recorded_seconds": 13.9
+      "recorded_seconds": 14.47
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judge-revise-submitted-score/v202612140805/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judge-revise-submitted-score/v202612201337/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
