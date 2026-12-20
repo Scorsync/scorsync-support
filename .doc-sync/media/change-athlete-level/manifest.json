@@ -1,0 +1,63 @@
+{
+  "slug": "change-athlete-level",
+  "history": [],
+  "kind": "clip",
+  "title": "Change an athlete's level",
+  "page": "src/content/docs/host/meet-day-changes/change-level-or-flight.mdx",
+  "anchor": "## Change the level",
+  "current": {
+    "version": "v202612200831",
+    "reason": "new",
+    "recorded_at": "2026-12-20T08:33:14Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612200831/change-athlete-level.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612200831/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 20.644,
+    "bytes": 1401603,
+    "sha256": "68aa59d13b1ef9b15e838885ce8d4f4ea940586030e0a69b0b7e7ef03b5b774b",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+      "version": "v1.1.42",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+      "video": "support-change-athlete-level",
+      "render": "2026-12-20T08-32-43-588Z-1280x800.mp4"
+    },
+    "docs_base_sha": "02ef58cdcb6b13513492d946bf4f57a08fdc30c5",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 338,
+      "checkpoints": [
+        "run-screen",
+        "search-open",
+        "athlete-page",
+        "changes-drawer",
+        "change-level-open",
+        "what-changes",
+        "changed"
+      ],
+      "recorded_seconds": 21.28
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/change-athlete-level/v202612200831/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
