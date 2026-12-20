@@ -7,23 +7,23 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; }",
+  "style": "#herd-ai-host { display: none !important; } .sc-workzone--fit { padding-bottom: 130px !important; box-sizing: border-box !important; }",
   "setup": [
     {
       "goto": "{{state:panels[3].seat_urls.SY1}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "eval": "(()=>{const k=()=>document.getElementById('herd-ai-host')?.remove();k();new MutationObserver(k).observe(document.documentElement,{childList:true,subtree:true});})()"
     }
   ],
   "steps": [
     {
-      "click": "role=button[name='Go Now']",
-      "caption": "Select Go Now.",
-      "hold": 1200,
-      "checkpoint": "go-now"
-    },
-    {
-      "wait": "text=Your synchro score",
+      "wait": "text=Entering Element 1",
       "caption": "For each element, tap how far out of sync the pair was, from 0 to .5.",
-      "hold": 3800,
+      "hold": 5000,
       "checkpoint": "scoring"
     },
     {
@@ -44,7 +44,7 @@
     {
       "click": "role=button[name='Deduct 0.1 on the active element']",
       "caption": "Element 4.",
-      "hold": 1100,
+      "hold": 900,
       "checkpoint": "four-marks"
     },
     {
@@ -75,19 +75,26 @@
     {
       "click": "role=button[name='Deduct 0.1 on the active element']",
       "caption": "Element 10.",
-      "hold": 1100,
+      "hold": 700,
       "checkpoint": "ten-marks"
     },
     {
-      "click": "role=button[name='Submit Score']",
       "caption": "Select Submit Score. The synchro seat has no Instability row.",
-      "hold": 1200,
-      "checkpoint": "submit"
+      "zoom": 1.3,
+      "hold": 4200,
+      "checkpoint": "check-score",
+      "hover": "role=button[name='Submit Score']"
     },
     {
-      "wait": "text=sent to the chair",
-      "caption": "Your synchronisation score goes to the chair.",
-      "hold": 3200,
+      "click": "role=button[name='Submit Score']",
+      "zoom": 1,
+      "hold": 600,
+      "caption": "Your synchronisation score goes to the chair."
+    },
+    {
+      "wait": "role=button[name='Revise score']",
+      "zoom": 1.6,
+      "hold": 2200,
       "checkpoint": "sent"
     }
   ],
@@ -101,5 +108,5 @@
     "\\d+ (seconds?|minutes?|hours?) ago",
     "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
   ],
-  "end_hold": 800
+  "end_hold": 300
 }
