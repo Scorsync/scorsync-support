@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; } .fi-no { padding-bottom: 150px !important; }",
+  "style": "#herd-ai-host{display:none !important;content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no { padding-bottom: 150px !important; }",
   "setup": [
     {
       "goto": "/dev-login/admin"
