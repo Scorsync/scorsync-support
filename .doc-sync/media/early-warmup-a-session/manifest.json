@@ -1,0 +1,61 @@
+{
+  "slug": "early-warmup-a-session",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Let a session warm up early",
+  "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+  "anchor": "### Let a session warm up early",
+  "current": {
+    "version": "v202612211417",
+    "reason": "new",
+    "recorded_at": "2026-12-21T14:19:16Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/early-warmup-a-session/v202612211417/early-warmup-a-session.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/early-warmup-a-session/v202612211417/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/early-warmup-a-session/v202612211417/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 28.278,
+    "bytes": 1469565,
+    "sha256": "1a4f5e48e0592adeb11ae911adc919013e5834b7ca6cb6cbe23e648943970d2c",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+      "version": "v1.1.43",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "video": "support-early-warmup-a-session",
+      "render": "2026-12-21T14-18-25-754Z-1280x800.mp4"
+    },
+    "docs_base_sha": "c3562c84f4b7f81ee8144b13819209fb4af4b1c0",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 134,
+      "checkpoints": [
+        "session-2",
+        "warm-up-editor",
+        "early-start",
+        "early-bar",
+        "chip"
+      ],
+      "recorded_seconds": 26.28
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/early-warmup-a-session/v202612211417/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
