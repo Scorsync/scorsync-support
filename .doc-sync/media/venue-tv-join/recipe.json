@@ -1,0 +1,131 @@
+{
+  "slug": "venue-tv-join",
+  "kind": "clip",
+  "title": "Add a venue TV and join it with its code",
+  "page": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+  "anchor": "## Add a display",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Meet Builder' s]"
+    },
+    {
+      "wait": "role=link[name='Command Center' s]"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "pause": 400
+    }
+  ],
+  "steps": [
+    {
+      "click": "role=link[name='Command Center' s]",
+      "zoom": 1.2,
+      "hold": 100,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "hover": "role=link[name='Stations' s]",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=link[name='Stations' s]",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "[data-testid=add-display]",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "stations"
+    },
+    {
+      "click": "[data-testid=add-display]",
+      "zoom": 1.3,
+      "hold": 100
+    },
+    {
+      "wait": "[data-testid^=display-card-]",
+      "zoom": 1.3,
+      "hold": 1500,
+      "checkpoint": "tv-card"
+    },
+    {
+      "click": "role=button[name='Rename']",
+      "zoom": 1.3,
+      "hold": 200
+    },
+    {
+      "type": "role=textbox[name='Display name']",
+      "text": "Trampoline TV",
+      "clear": true,
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Save']",
+      "zoom": 1.3,
+      "hold": 100
+    },
+    {
+      "wait": "[data-testid^=display-card-]:has-text('Trampoline TV')",
+      "zoom": 1.25,
+      "hold": 100,
+      "checkpoint": "renamed"
+    },
+    {
+      "hover": "[data-testid=add-display-card]",
+      "zoom": 1.25,
+      "hold": 1700
+    }
+  ],
+  "mask": [
+    ".sc-access-code__code",
+    ".sc-access-code__qr"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{3} ?\\d{3}\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b",
+    "\\d+ (devices?|stations?) (connected|online)[^\\n]*",
+    "\\d+ min (late|left|ago)",
+    "(Live|Started|Running) [^\\n]*ago",
+    "\\d+(?=\\s*device connected)",
+    "\\d+(?=\\s*devices connected)"
+  ],
+  "end_hold": 300,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} .sc-access-code__code,.sc-access-code__qr{filter:blur(16px) !important}"
+}

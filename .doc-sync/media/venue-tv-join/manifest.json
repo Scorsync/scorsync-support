@@ -1,0 +1,60 @@
+{
+  "slug": "venue-tv-join",
+  "history": [],
+  "kind": "clip",
+  "title": "Add a venue TV and join it with its code",
+  "page": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+  "anchor": "## Add a display",
+  "current": {
+    "version": "v202612211350",
+    "reason": "new",
+    "recorded_at": "2026-12-21T13:52:20Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/venue-tv-join/v202612211350/venue-tv-join.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/venue-tv-join/v202612211350/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 18.186,
+    "bytes": 1234921,
+    "sha256": "fc3d7613b414cd93d58b6bcb7dc8bb1f82d7da0160b536323709ee6400c4814f",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+      "version": "v1.1.43",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "video": "support-venue-tv-join",
+      "render": "2026-12-21T13-51-47-064Z-1280x800.mp4"
+    },
+    "docs_base_sha": "0901ac45798f81c68f8ae2ca542b6cc0cbdcd4e9",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 226,
+      "checkpoints": [
+        "meet-builder",
+        "stations",
+        "tv-card",
+        "renamed"
+      ],
+      "recorded_seconds": 18.92
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/venue-tv-join/v202612211350/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
