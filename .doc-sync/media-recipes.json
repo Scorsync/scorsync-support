@@ -1312,7 +1312,7 @@
     "src/content/docs/host/meet-day-changes/images/approve-requests-inbox.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "Inbox panel lists three requests: a chair's birth date fix, a coach's new athlete and a coach's level change",
+      "description": "Inbox panel in Command Center with three requests",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -1327,18 +1327,19 @@
         "goto /meet-control/run",
         "wait networkidle",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "wait networkidle",
         "screenshot element=[data-testid=inbox-panel]"
       ],
       "crop": null,
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-drawer.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "A chair's birth date fix opened in the Inbox, with Later, Reject and Approve",
+      "description": "Chair's birth date fix opened in the Inbox",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -1353,6 +1354,7 @@
         "goto /meet-control/run",
         "wait networkidle",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "click [data-request-label]:has-text('Sophia')",
@@ -1361,12 +1363,12 @@
         "screenshot element=[data-testid=inbox-panel]"
       ],
       "crop": null,
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-impact.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "Change level sheet after Approve on a level change, with Reason for the log and Approve",
+      "description": "Approve level change sheet with a reason chosen",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -1381,27 +1383,29 @@
         "goto /meet-control/run",
         "wait networkidle",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "click [data-request-label]:has-text('Ava')",
         "click [data-testid=request-review-approve]",
         "wait [role=dialog]:visible",
         "wait networkidle",
-        "wait text=Reason for the log",
+        "click [role=dialog]:visible >> role=button[name='Coach request']",
+        "wait networkidle",
         "screenshot fullPage=false"
       ],
       "crop": {
-        "x": 300,
-        "y": 124,
-        "width": 680,
-        "height": 552
+        "x": 310,
+        "y": 151,
+        "width": 660,
+        "height": 498
       },
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-new-athlete.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "A coach's new athlete opened in the Inbox, with the level and flight to choose",
+      "description": "New athlete request with level and flight pickers",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -1416,6 +1420,7 @@
         "goto /meet-control/run",
         "wait networkidle",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "click [data-request-label]:has-text('Rowan')",
@@ -1424,12 +1429,12 @@
         "screenshot element=[data-testid=inbox-panel]"
       ],
       "crop": null,
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-reject.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "Reject opened: Reason to reject typed, with Cancel and Reject request",
+      "description": "Reject open with reason chips",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -1444,21 +1449,22 @@
         "goto /meet-control/run",
         "wait networkidle",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "click [data-request-label]:has-text('Sophia')",
         "click [data-testid=request-reject-start]",
-        "fill [data-testid=request-reject-field] input value=Birth date matches the USAG card",
+        "click [data-testid=request-reject-chips] >> role=button[name='Call the desk']",
         "wait networkidle",
         "screenshot element=[data-testid=inbox-panel]"
       ],
       "crop": null,
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-closed.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "Inbox after one Later and one reject: 1 waiting for a decision with Show, and Rejected open with Reopen",
+      "description": "Later tab count and one rejected request with Reopen",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -1473,17 +1479,16 @@
         "goto /meet-control/run",
         "wait networkidle",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "click [data-request-label]:has-text('Sophia')",
         "click [data-testid=request-reject-start]",
-        "fill [data-testid=request-reject-field] input value=Birth date matches the USAG card",
-        "click [data-testid=request-reject-guard] button",
-        "click [role=dialog]:visible >> role=button[name='Reject request']",
+        "fill [data-testid=request-reject-field] textarea value=Birth date matches the USAG card",
+        "click [data-testid=request-actions] >> role=button[name='Reject request']",
         "wait networkidle",
         "click [data-request-label]:has-text('Rowan')",
         "click [data-testid=request-dismiss]",
-        "click [role=dialog]:visible >> role=button[name='Later']",
         "wait networkidle",
         "click [data-requests-closed] button",
         "wait text=Reopen",
@@ -1491,7 +1496,7 @@
         "screenshot element=[data-testid=inbox-panel]"
       ],
       "crop": null,
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/scoring-table/images/open-a-station-qr.png": {
       "type": "screenshot",
@@ -1683,7 +1688,7 @@
       "description": "First sign-in with no meets: Welcome, Robin · Your account is ready, New meet, I've done this before, and Your first meet, step by step with a Guide link on each step",
       "generator": "playwright",
       "environment": {
-        "seed": "none (own-db.sh seed). Worktree .env: SCORSYNC_DEPLOYMENT=cloud. php artisan tinker --execute '$u = app(App\\Actions\\Auth\\RegisterHostAction::class)->execute(\"Robin Ashgrove\",\"robin@lakeshore-tt.test\",\"Lakeshore Trampoline & Tumbling\"); $u->forceFill([\"password\"=>bcrypt(\"docs-sync-pass\")])->save();'",
+        "seed": "none (own-db.sh seed). Worktree .env: SCORSYNC_DEPLOYMENT=cloud. php artisan tinker --execute '\\App\\Models\\User::where(\"email\",\"robin@lakeshore-tt.test\")->forceDelete(); $u = app(App\\Actions\\Auth\\RegisterHostAction::class)->execute(\"Robin Ashgrove\",\"robin@lakeshore-tt.test\",\"Lakeshore Trampoline & Tumbling\"); $u->forceFill([\"password\"=>bcrypt(\"docs-sync-pass\")])->save();' (run sign-up-for-scorsync-cloud-sample-meet.png first, or this recipe skips the sample meet itself)",
         "login_role": null,
         "viewport": "1180x820",
         "device_scale_factor": 1,
@@ -1694,13 +1699,15 @@
         "fill input[name=email] value=robin@lakeshore-tt.test",
         "fill input[name=password] value=docs-sync-pass",
         "click button[type=submit]",
+        "clickif [data-testid=sample-meet-skip]",
+        "clickif [data-testid=sample-meet-skip-confirm]",
         "wait [data-testid=meet-picker-welcome-steps]",
         "click [data-testid=meet-picker-welcome-pause]",
         "eval document.activeElement.blur()",
         "screenshot fullPage=true"
       ],
       "crop": null,
-      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/images/getting-started-user-menu-tour.png": {
       "type": "screenshot",
@@ -1716,20 +1723,24 @@
       },
       "steps": [
         "goto /admin/meet-picker",
+        "clickif [data-testid=sample-meet-skip]",
+        "clickif [data-testid=sample-meet-skip-confirm]",
+        "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click role=button[name='User menu']",
-        "wait text=Take the tour",
+        "wait text=Sample meet",
         "screenshot fullPage=false"
       ],
       "crop": {
         "x": 640,
         "y": 0,
         "width": 640,
-        "height": 310
+        "height": 345
       },
-      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/host/before-meet-day/images/go-live-ready-to-start.png": {
       "type": "screenshot",
@@ -2394,7 +2405,7 @@
     "src/content/docs/host/meet-day-changes/images/approve-requests-meet-builder-inbox.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
-      "description": "Meet Builder's top bar with the Inbox open at its right end: the same requests as in Command Center",
+      "description": "Meet Builder with the Inbox open",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
@@ -2408,13 +2419,14 @@
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
         "click [data-testid=requests-count]",
         "wait [data-request-label]",
         "wait networkidle",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
     "src/content/docs/offline-host/images/check-your-network-organization-tools.png": {
       "type": "screenshot",
@@ -2652,6 +2664,265 @@
       ],
       "crop": null,
       "last_updated_commit": "9a001359d4f25edb653818766d2d7e8fe8473f74"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-paper.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Paper request form filled in",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-testid=inbox-more]",
+        "click [data-testid=inbox-paper-request]",
+        "wait [data-testid=paper-request]",
+        "fill [id^=paper-request-search-] value=Dana Bishop",
+        "wait [data-testid=paper-request-match]",
+        "click [data-testid=paper-request-match]",
+        "wait [data-testid=paper-request-athlete]",
+        "click [data-testid=paper-request] >> text=Add event",
+        "wait networkidle",
+        "select [id^=paper-request-event-] index=1",
+        "select [id^=paper-request-level-] index=1",
+        "fill [id^=paper-request-from-] value=Jordan Lee",
+        "fill [id^=paper-request-note-] value=Forgot to enter this event",
+        "wait networkidle",
+        "screenshot element=[data-testid=paper-request]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-paper-added.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Inbox with the new paper request",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\"",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "click [data-testid=requests-count]",
+        "wait [data-request-label]",
+        "click [data-testid=inbox-more]",
+        "click [data-testid=inbox-paper-request]",
+        "wait [data-testid=paper-request]",
+        "fill [id^=paper-request-search-] value=Dana Bishop",
+        "wait [data-testid=paper-request-match]",
+        "click [data-testid=paper-request-match]",
+        "wait [data-testid=paper-request-athlete]",
+        "click [data-testid=paper-request] >> text=Add event",
+        "wait networkidle",
+        "select [id^=paper-request-event-] index=1",
+        "select [id^=paper-request-level-] index=1",
+        "fill [id^=paper-request-from-] value=Jordan Lee",
+        "fill [id^=paper-request-note-] value=Forgot to enter this event",
+        "wait networkidle",
+        "click [data-testid=paper-request-submit]",
+        "waithidden [data-testid=paper-request]",
+        "wait networkidle",
+        "screenshot element=[data-testid=inbox-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-history.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "History filtered to Paper",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute \"$(cat <docs-repo>/.doc-sync/seeds/inbox-requests.php)\" ; then run approve-requests-paper-added.png first (this approves that paper request)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/inbox",
+        "wait networkidle",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "click [data-testid=inbox-page] button:has-text('Dana Bishop')",
+        "wait networkidle",
+        "select role=combobox[name='Flight'] index=1",
+        "wait networkidle",
+        "click [data-testid=request-review-approve]",
+        "wait [role=dialog]:visible",
+        "click [role=dialog]:visible >> role=button[name='Approve']",
+        "wait networkidle",
+        "click [data-testid^=inbox-page-tab-]:has-text('History')",
+        "wait networkidle",
+        "select [data-testid=inbox-page-source] label=Paper",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 72,
+        "y": 120,
+        "width": 1200,
+        "height": 156
+      },
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/images/sign-up-for-scorsync-cloud-sample-meet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/sign-up-for-scorsync-cloud.mdx",
+      "description": "New account lands on Sample meet, step 1, with Skip at the top",
+      "generator": "playwright",
+      "environment": {
+        "seed": "none (own-db.sh seed). Worktree .env: SCORSYNC_DEPLOYMENT=cloud. php artisan tinker --execute '\\App\\Models\\User::where(\"email\",\"robin@lakeshore-tt.test\")->forceDelete(); $u = app(App\\Actions\\Auth\\RegisterHostAction::class)->execute(\"Robin Ashgrove\",\"robin@lakeshore-tt.test\",\"Lakeshore Trampoline & Tumbling\"); $u->forceFill([\"password\"=>bcrypt(\"docs-sync-pass\")])->save();'",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[name=email] value=robin@lakeshore-tt.test",
+        "fill input[name=password] value=docs-sync-pass",
+        "click button[type=submit]",
+        "wait [data-testid=sample-meet-skip]",
+        "wait networkidle",
+        "dump",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/meet-day-changes/images/add-a-late-entry-start-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/add-a-late-entry.mdx",
+      "description": "Start list after Save athlete: one TRA Level 9 division with 1 athlete, event tabs TRA SYN TUM DMT",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run (run the three add-a-late-entry recipes in order: start-list adds Juniper Hale)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='+ Add']",
+        "click text=Add athlete",
+        "wait text=First name",
+        "select role=combobox[name=/^Club/] index=1",
+        "fill role=textbox[name=/^First name/] value=Juniper",
+        "fill role=textbox[name=/^Last name/] value=Hale",
+        "select role=combobox[name=/^Gender/] label=Female",
+        "fill .fi-modal-open input[type=date] value=2012-05-04",
+        "select role=combobox[name=/Trampoline/] label=Level 9",
+        "click role=button[name='Save athlete']",
+        "wait networkidle",
+        "waithidden text=First name",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-tooltip,[popover=hint]{display:none !important}</style>')",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 64,
+        "y": 90,
+        "width": 490,
+        "height": 185
+      },
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/meet-day-changes/images/add-a-late-entry-place-here.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/add-a-late-entry.mdx",
+      "description": "Juniper Hale ticked; Flight A open with Place here under Trampoline",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run (run the three add-a-late-entry recipes in order: start-list adds Juniper Hale)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-tooltip,[popover=hint]{display:none !important}</style>')",
+        "click role=button[name='Show the athletes of TRA Level 9']",
+        "wait text=Juniper Hale",
+        "click role=row[name=/Juniper Hale/] >> role=checkbox",
+        "click role=button[name='Expand all flights']",
+        "wait text=Place here",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 64,
+        "y": 90,
+        "width": 1216,
+        "height": 710
+      },
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/meet-day-changes/images/add-a-late-entry-placed.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/add-a-late-entry.mdx",
+      "description": "Flight A Trampoline now 9/12 with Juniper Hale at the bottom",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run (run the three add-a-late-entry recipes in order: start-list adds Juniper Hale)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-tooltip,[popover=hint]{display:none !important}</style>')",
+        "click role=button[name='Show the athletes of TRA Level 9']",
+        "wait text=Juniper Hale",
+        "click role=row[name=/Juniper Hale/] >> role=checkbox",
+        "click role=button[name='Expand all flights']",
+        "wait text=Place here",
+        "click role=button[name='Place the selected entries on Trampoline, Flight A']",
+        "wait networkidle",
+        "wait role=button[name='Move Juniper Hale to…']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 575,
+        "y": 380,
+        "width": 690,
+        "height": 420
+      },
+      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     }
   }
 }
