@@ -33,7 +33,7 @@
       "click": "role=button[name='Flight B']"
     },
     {
-      "click": "role=button[name='Move Aiden Hayes to\u2026']"
+      "click": "role=button[name='Move Aiden Hayes to…']"
     },
     {
       "click": "text=Back to the start list"
@@ -67,53 +67,75 @@
     },
     {
       "click": "role=button[name='+ Add session']",
+      "zoom": 1.2,
+      "hold": 200
+    },
+    {
+      "wait": "text=Session name >> visible=true >> nth=-1",
       "caption": "The new session opens Divisions & auto-assign.",
-      "zoom": 1,
-      "hold": 2400,
+      "zoom": 1.3,
+      "hold": 2800,
       "checkpoint": "add-session"
     },
     {
       "eval": "const b=[...document.querySelectorAll('[data-test=auto-assign-run]')].pop(); b.scrollIntoView({block:'center',behavior:'instant'})",
-      "caption": "Select Auto-assign athletes to session.",
-      "zoom": 1,
-      "hold": 200
-    },
-    {
-      "hover": "role=button[name='Auto-assign athletes to session'] >> nth=-1",
-      "zoom": 1.3,
-      "hold": 1500
-    },
-    {
-      "click": "role=button[name='Auto-assign athletes to session'] >> nth=-1",
-      "caption": "Choose By division.",
-      "zoom": 1,
-      "hold": 150,
-      "checkpoint": "squads"
-    },
-    {
-      "click": "role=button[name^='By division']",
-      "caption": "The athlete is on Flight A. Everyone has a flight.",
       "zoom": 1,
       "hold": 300
     },
     {
-      "eval": "const r=[...document.querySelectorAll('[role=region]')].filter(e=>(e.getAttribute('aria-label')||'').startsWith('Session 2')).pop(); r.scrollIntoView({block:'center',behavior:'instant'})",
-      "zoom": 1,
+      "hover": "role=button[name='Auto-assign athletes to session'] >> nth=-1",
+      "zoom": 1.6,
+      "hold": 2300,
+      "caption": "Select Auto-assign athletes to session."
+    },
+    {
+      "click": "role=button[name='Auto-assign athletes to session'] >> nth=-1",
+      "zoom": 1.2,
+      "hold": 150
+    },
+    {
+      "wait": "role=button[name^='By division']",
+      "caption": "Choose By division.",
+      "zoom": 1.25,
+      "hold": 300,
+      "checkpoint": "squads"
+    },
+    {
+      "click": "role=button[name^='By division']",
+      "zoom": 1.2,
       "hold": 100
     },
     {
-      "wait": "text=Everyone has a flight.",
+      "waitHidden": "text=How should squads rotate?",
       "zoom": 1,
-      "hold": 3600,
+      "hold": 0
+    },
+    {
+      "eval": "const r=[...document.querySelectorAll('[role=region]')].filter(e=>(e.getAttribute('aria-label')||'').startsWith('Session 2')).pop(); r.scrollIntoView({block:'center',behavior:'instant'})",
+      "zoom": 1,
+      "hold": 100,
+      "caption": "Flight A in Session 2 now holds the athlete."
+    },
+    {
+      "hover": "role=region[name='Session 2' s] >> role=button[name='Flight A']",
+      "zoom": 1.8,
+      "hold": 2600,
       "checkpoint": "assigned"
+    },
+    {
+      "hover": "text=New entries show up here.",
+      "caption": "Everyone has a flight.",
+      "zoom": 1.4,
+      "hold": 1000,
+      "checkpoint": "everyone"
     }
   ],
   "mask": [],
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
     "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\\b",
-    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?\\b",
     "\\d+ (minutes?|hours?|days?) ago"
   ],
-  "end_hold": 600
+  "end_hold": 400
 }
