@@ -2923,6 +2923,151 @@
         "height": 420
       },
       "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/before-meet-day/images/print-start-lists-early-warmup-flight-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+      "description": "Flight lists PDF for Session 2: the session strip reads Early warm-up 2:40 PM · TRA, DMT, TUM before Warm-up and Competition",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build, then the build-your-meet-early-warmup-bar.png recipe (adds Session 2 with a 30 min early warm-up), then php artisan tinker --execute '$f=App\\Models\\Flight::whereHas(\"session\",fn($q)=>$q->where(\"title\",\"Demo Session\"))->orderByDesc(\"id\")->first(); $f->session_id=App\\Models\\Session::where(\"title\",\"like\",\"Session 2%\")->value(\"id\"); $f->save();' (moves Flight L into Session 2)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "eval location.href = document.querySelector(\"a[href*='/reports/flight-lists']\").href",
+        "wait [data-report-download]",
+        "select select[name=covers] label=Session 2",
+        "wait [data-report-download][href*='session']",
+        "pdfshot link=[data-report-download] page=1 width=1210"
+      ],
+      "crop": {
+        "x": 60,
+        "y": 120,
+        "width": 1090,
+        "height": 125
+      },
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/before-meet-day/images/invite-a-co-host-form.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/invite-a-co-host.mdx",
+      "description": "Invite a co-host window over Settings › Co-hosts: Email, Name (For a new login only), Send invite and Cancel",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Co-hosts']",
+        "click role=button[name='Invite co-host']",
+        "wait role=button[name='Send invite']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/before-meet-day/images/invite-a-co-host-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/invite-a-co-host.mdx",
+      "description": "Co-hosts list after Send invite: Jordan Pell, jordan.pell@example.test, Invited by, Added, Remove",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build (MAIL_MAILER=log in the app worktree .env, so the invite email is only logged)",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Co-hosts']",
+        "click role=button[name='Invite co-host']",
+        "fill role=textbox[name='Email'] value=jordan.pell@example.test",
+        "fill role=textbox[name='Name'] value=Jordan Pell",
+        "click role=button[name='Send invite']",
+        "wait text=jordan.pell@example.test",
+        "goto /admin/co-hosts",
+        "wait role=cell[name='jordan.pell@example.test']",
+        "screenshot element=.fi-ta"
+      ],
+      "crop": null,
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-setup.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "TV 1 Setup drawer: Events TRA TUM DMT SYN, Station All stations, Shows (All stations ticked, Score flash, Leaderboard, Slides with up arrows), Seconds per screen 20, Look Dark/Light, Cancel and Save",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=add-display]",
+        "wait [data-testid^=display-code-]",
+        "eval (()=>{const s=document.createElement('style');s.textContent='*,*::before,*::after{animation:none!important;transition:none!important}';document.head.appendChild(s)})()",
+        "click [data-testid^=display-card-] >> role=button[name='Setup']",
+        "wait [data-testid=display-setup-save]",
+        "screenshot element=[data-testid=display-setup-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/images/getting-started-meet-switcher.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Top bar with the meet switcher open: Upcoming, Scorsync Demo Invitational ticked, All meets; Meet Builder and Command Center switch next to it",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click button:has-text('Scorsync Demo Invitational') >> nth=0",
+        "wait text=All meets",
+        "eval document.querySelectorAll('.fi-no').forEach(e => e.remove())",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 320
+      },
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
     }
   }
 }

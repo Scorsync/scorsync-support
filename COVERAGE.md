@@ -23,10 +23,10 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 6 | partly | 1 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
-| `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 3 | partly | 1 |
+| `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 4 | yes | 0 |
 | `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 4 | yes | 1 |
-| `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 4 | partly | 1 |
-| `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | partly | 0 |
+| `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 5 | partly | 1 |
+| `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | yes | 0 |
 | `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 6 | yes | 0 |
 | `/host/before-meet-day/scoring-settings/` | Set how the meet is scored | Host | New (Settings › Scoring; ties 66) | 4 | partly | 1 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
@@ -57,7 +57,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/scoring-table/free-a-stuck-panel/` | Free a stuck panel or nudge a station | Scoring table, host | 76, 77 | 5 | yes | 1 |
 | `/scoring-table/replace-a-judge/` | Replace a judge mid-meet | Scoring table, host, meet referee | 64 | 4 | yes | 0 |
 | `/scoring-table/watch-publishing/` | Watch publishing on the Sync Rail | Host, scoring table | 123 | 3 | partly | 1 |
-| `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 3 | yes | 1 |
+| `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 4 | yes | 1 |
 | `/judges/` | Getting started as a judge | Judges | 57, 58, 91 | 6 | yes | 0 |
 | `/judges/enter-your-marks/` | Enter your marks at each seat | Judges | 57, 58, 91 | 24 | yes | 3 |
 | `/judges/fix-a-score/` | Fix a score you submitted | Judges | 93 | 3 | yes | 0 |
