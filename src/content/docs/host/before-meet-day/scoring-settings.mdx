@@ -1,0 +1,183 @@
+---
+title: "Set how the meet is scored"
+description: "Choose how execution scores are combined and entered, set the meet's scoring options, and confirm the scoring method before the meet starts."
+sidebar:
+  order: 5.5
+  label: "Scoring settings"
+---
+
+**Who it's for:** Host (meet director) · Scorsync Cloud and Scorsync Desktop
+
+The **Scoring** page holds the choices the rulebook leaves to the meet director. Set them before the meet starts. Scorsync asks you to confirm them before you can start the meet.
+
+:::review
+Rules statements on this page. Not yet signed off.
+:::
+
+## Before you start
+
+- You're the host or a co-host of the meet.
+- You know what your meet directives say about scoring. The scoring method must match them.
+
+## Open the Scoring page
+
+<Steps>
+
+1. Select **Meet Builder** at the top.
+
+2. Select **Settings** on the left.
+
+3. Select **Scoring**.
+
+   ![Meet Builder's Scoring page: "Check the scoring method, then Confirm." at the top, then E-score aggregation, E-score granularity, "How will scores be entered?", four switches and Scoring exceptions](./images/scoring-settings-page.png)
+
+</Steps>
+
+Select **Save** after any change on this page.
+
+## How E scores are combined
+
+**E-score aggregation** sets how a panel's execution marks become one E score when a panel has three execution judges.
+
+| You choose | What Scorsync does with three execution judges |
+| -- | -- |
+| **Average** | Averages the three marks, then doubles the result. |
+| **Median** | Takes the middle mark, then doubles it. |
+
+With one execution judge, Scorsync doubles the mark. With two, it adds the two marks. Your choice changes nothing on those panels. A synchronised trampoline panel is always averaged out of 10 and never doubled.
+
+:::rule[What the rulebook says]
+With three execution judges, "the three scores are either averaged or the median used and multiplied times two". With one, the mark is doubled. With two, the marks are added.
+
+**Source:** USA Gymnastics, *Development Program Code of Points: Trampoline* (2025–2029), Section 4, Rules 4.2 to 4.4, page 24. Tumbling: Rules 3.8 to 3.10. Double Mini: Rules 4.2 and 4.3.
+:::
+
+## Total or element-by-element E scores
+
+**E-score granularity** sets what each execution judge enters.
+
+| You choose | What each execution judge enters |
+| -- | -- |
+| **Total E score** | One execution mark for the routine. |
+| **Element by element** | A deduction for each skill. Scorsync works out the mark. |
+
+:::rule[What the rulebook says]
+"For all levels and all competitions, the Meet Director can choose to utilize either the element-by-element or total E score process. This must be declared in the competition directives."
+
+**Source:** USA Gymnastics, *Development Program Code of Points: Trampoline* (2025–2029), Section 4, Rule 2.4, page 23. Tumbling and Double Mini: Rule 2.5.
+:::
+
+Once the meet has a score, **E-score aggregation** and **E-score granularity** are locked ("Locked: the meet has scores."). A division that hasn't started can still get its own method. See [Scoring exceptions](#scoring-exceptions).
+
+## How scores are entered
+
+**How will scores be entered?** sets where the judges' marks go in.
+
+| You choose | What happens |
+| -- | -- |
+| **Judge tablets** | Every panel is set to own devices. Each judge scores on their own tablet or phone. |
+| **Data entry** | Every panel is set to data entry. Judges mark paper, and one person types the scores for the panel. Each station gets a sign-in for that person. |
+| **Per panel** | Nothing changes. You choose for each panel on the **Judges** page. |
+
+![The Scoring page with Data entry selected under "How will scores be entered?"](./images/scoring-settings-entered.png)
+
+On a data entry panel, the E score is always one total mark, whatever **E-score granularity** says.
+
+To change one panel only, see [Print judge sign-in sheets](/host/before-meet-day/print-judge-sign-in-sheets/). To type scores in, see [Key scores](/scoring-table/key-scores/).
+
+## International meet
+
+**International meet** sets whether athletes from another country can take places.
+
+- **Off** (the usual setting): athletes from another country compete and get a score. They get no place and take no spot in finals.
+- **On**: they place and advance like everyone else.
+
+The switch is locked once results are official ("Locked: results are Official.").
+
+## Break ties in non-Elite prelims
+
+**Break ties in non-Elite prelims** sets whether Scorsync applies the rulebook's tie-break steps in preliminaries below Elite.
+
+- **On** (the usual setting): Scorsync breaks ties in Levels 1 to 10. Athletes who are still tied after every step share the place.
+- **Off**: tied athletes share the place.
+
+HUGS ties are never broken. The switch is locked once results are official.
+
+:::rule[What the rulebook says]
+Each Code of Points has a "Tie Breaking System" for qualification. "If there is still a tie, the tie will not be broken." In HUGS, "Ties will not be broken; athletes will be awarded the same place for total scores that are identical."
+
+**Source:** USA Gymnastics, *Development Program Code of Points: Trampoline* (2025–2029), Section 4, Rule 12, page 28. Tumbling: Rule 5. Double Mini: Rule 9. *HUGS Code of Points*, Rule 7.6.1, page 3.
+:::
+
+## Show all chair calls to judges
+
+Judges always see the chair's calls that change their own score.
+
+Turn on **Show all chair calls to judges** to also show every chair action on each judge's screen.
+
+## Mobility levels
+
+Turn on **Mobility levels** to let an athlete compete two levels in one event. The second level is exhibition, shown as **nE**.
+
+You can turn it on at Invitational, Eligibility and Mobility meets only. At another type of meet, select **Set meet type** beside the switch.
+
+:::rule[What the rulebook says]
+"Athletes may compete up to two levels per event at invitational, mobility, and eligibility competitions at the discretion of the Meet Director."
+
+**Source:** USA Gymnastics, *Rules and Policies*, Section V: USAG Development Program, I.D.3, page 1.
+:::
+
+To see how families see an exhibition score, see [What families see](/start-here/what-families-see/).
+
+## Scoring exceptions
+
+Use **Scoring exceptions** when one level, one event or one division scores differently from the settings above.
+
+<Steps>
+
+1. Select **Set exceptions**. A grid opens, with levels down the side and events across the top.
+
+2. Select the cell for the level and event. To select a whole row or column, select the level name or the event name.
+
+   ![Scoring exceptions open with the Level 5 Trampoline cell selected. Under the grid: "Level 5 Trampoline · 2 divisions", Average and Median, Total E and Element, Use meet and Divisions…](./images/scoring-settings-exceptions.png)
+
+3. Under the grid, select **Average** or **Median**, then **Total E** or **Element**. To set one division only, select **Divisions…**.
+
+4. Select **Save**.
+
+</Steps>
+
+To remove an exception, select its cell, then **Use meet**.
+
+A cell is locked once its divisions have scores. Synchronised trampoline follows the level's Trampoline cell.
+
+## Confirm the scoring method
+
+You can't start the meet until the scoring method is confirmed.
+
+<Steps>
+
+1. Check **E-score aggregation**, **E-score granularity** and **Scoring exceptions** against your meet directives.
+
+2. Select **Confirm scoring method**. If you changed something, the button reads **Save and confirm**.
+
+3. Check that the box at the top reads "Scoring method confirmed" with today's date.
+
+   ![The Scoring page with a green box at the top: "Scoring method confirmed" and the date](./images/scoring-settings-confirmed.png)
+
+</Steps>
+
+A later change to the aggregation, the granularity or an exception clears the confirmation. Confirm again.
+
+## If something goes wrong
+
+- **"Confirm the scoring method" on Ready to start?.** Select **Confirm**, then follow [Confirm the scoring method](#confirm-the-scoring-method).
+- **E-score aggregation and E-score granularity are greyed out.** The meet has scores. Use [Scoring exceptions](#scoring-exceptions) for a division that hasn't started.
+- **Mobility levels is greyed out.** The meet type doesn't allow two levels. Select **Set meet type**.
+- **Set exceptions is greyed out.** The meet has no levels yet. Add athletes first. See [Build your meet](/host/before-meet-day/build-your-meet/).
+
+## Related
+
+- [Build your meet](/host/before-meet-day/build-your-meet/)
+- [Print judge sign-in sheets](/host/before-meet-day/print-judge-sign-in-sheets/)
+- [Start the meet](/host/before-meet-day/go-live/)
