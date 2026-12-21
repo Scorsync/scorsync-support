@@ -1,0 +1,62 @@
+{
+  "slug": "csv-import-needs-fixing",
+  "history": [],
+  "kind": "clip",
+  "title": "Add athletes from a CSV file, and fix a row",
+  "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+  "anchor": "## Add your athletes",
+  "current": {
+    "version": "v202612211344",
+    "reason": "new",
+    "recorded_at": "2026-12-21T13:45:55Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/csv-import-needs-fixing/v202612211344/csv-import-needs-fixing.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/csv-import-needs-fixing/v202612211344/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 17.167,
+    "bytes": 1446096,
+    "sha256": "5b1a34b2b62c53f6aecb682818201380fc9c77b3d7eb48c7f396ba7efc0f4127",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+      "version": "v1.1.43",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "video": "support-csv-import-needs-fixing",
+      "render": "2026-12-21T13-45-18-735Z-1280x800.mp4"
+    },
+    "docs_base_sha": "0901ac45798f81c68f8ae2ca542b6cc0cbdcd4e9",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 296,
+      "checkpoints": [
+        "add-menu",
+        "csv-modal",
+        "uploaded",
+        "preview",
+        "apply-grey",
+        "parked"
+      ],
+      "recorded_seconds": 20.36
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/csv-import-needs-fixing/v202612211344/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
