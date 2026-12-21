@@ -1,0 +1,63 @@
+{
+  "slug": "data-entry-confirm-flight-official",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Check the flight and confirm it official at the table",
+  "page": "src/content/docs/scoring-table/run-the-table.mdx",
+  "anchor": "## Check the flight and confirm it official",
+  "current": {
+    "version": "v202612211434",
+    "reason": "new",
+    "recorded_at": "2026-12-21T14:38:46Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-confirm-flight-official/v202612211434/data-entry-confirm-flight-official.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-confirm-flight-official/v202612211434/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-confirm-flight-official/v202612211434/captions.vtt",
+    "width": 1194,
+    "height": 834,
+    "seconds": 39.364,
+    "bytes": 1516716,
+    "sha256": "97fa1763243325f9a698507f7a54562507c7b0ee1a11a6a3d179127f90176f52",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+      "version": "v1.1.43",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "video": "support-data-entry-confirm-flight-official",
+      "render": "2026-12-21T14-37-58-721Z-1194x834.mp4"
+    },
+    "docs_base_sha": "c3562c84f4b7f81ee8144b13819209fb4af4b1c0",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 266,
+      "checkpoints": [
+        "review-scores",
+        "edit-score",
+        "changed",
+        "back-to-review",
+        "checklist",
+        "confirm-dialog",
+        "official"
+      ],
+      "recorded_seconds": 37.78
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/data-entry-confirm-flight-official/v202612211434/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
