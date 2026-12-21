@@ -1,0 +1,124 @@
+{
+  "slug": "approve-a-change-request",
+  "kind": "walkthrough",
+  "title": "Approve a request in the Inbox",
+  "page": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+  "anchor": "## Approve a request",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "[data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important;} [data-testid='meet-clock']{visibility:hidden !important;} .fi-no{display:none !important;} .sc-tooltip,[popover=hint]{display:none !important;}",
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "click": "text=Open Flight"
+    },
+    {
+      "click": "role=button[name='Chair actions for Noah Diaz']"
+    },
+    {
+      "click": "role=menuitem[name^='Request a correction']"
+    },
+    {
+      "eval": "const i=document.querySelector('[data-testid=entry-fix-birthdate]'); i.value='2011-03-09'; i.dispatchEvent(new Event('input',{bubbles:true})); i.dispatchEvent(new Event('change',{bubbles:true}))"
+    },
+    {
+      "pause": 300
+    },
+    {
+      "click": "role=button[name='Send to head table']"
+    },
+    {
+      "pause": 1500
+    },
+    {
+      "eval": "fetch('/logout',{method:'POST',credentials:'same-origin',headers:{'X-XSRF-TOKEN':decodeURIComponent((document.cookie.match(/XSRF-TOKEN=([^;]+)/)||[])[1]||''),'X-CSRF-TOKEN':(window.livewireScriptConfig||{}).csrf||''}}).then(r=>r.status)"
+    },
+    {
+      "pause": 800
+    },
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=button[name^='Inbox']",
+      "caption": "The number on Inbox shows how many requests wait.",
+      "zoom": 1.3,
+      "hold": 2700,
+      "checkpoint": "run"
+    },
+    {
+      "click": "role=button[name^='Inbox']",
+      "zoom": 1.2,
+      "hold": 200
+    },
+    {
+      "wait": "role=button[name^='Noah Diaz Fix details']",
+      "caption": "Select a request.",
+      "zoom": 1.4,
+      "hold": 700,
+      "checkpoint": "inbox"
+    },
+    {
+      "click": "role=button[name^='Noah Diaz Fix details']",
+      "zoom": 1.3,
+      "hold": 200
+    },
+    {
+      "wait": "text=New birth date",
+      "caption": "Check the new value, then select Approve.",
+      "zoom": 1.4,
+      "hold": 1700,
+      "checkpoint": "request"
+    },
+    {
+      "hover": "role=button[name='Approve']",
+      "zoom": 1.4,
+      "hold": 800
+    },
+    {
+      "click": "role=button[name='Approve']",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "text=Nothing waiting",
+      "caption": "The request is gone from the list.",
+      "zoom": 1.5,
+      "hold": 2000,
+      "checkpoint": "done"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,?\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?\\b",
+    "\\b\\d+[mhd]\\b",
+    "\\d+ (minutes?|hours?|days?) ago",
+    "\\d+ left",
+    "on time|\\d+m (ahead|late)",
+    "To award \\d+"
+  ],
+  "end_hold": 300
+}
