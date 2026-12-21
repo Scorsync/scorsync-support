@@ -1,0 +1,115 @@
+{
+  "slug": "open-a-station",
+  "kind": "clip",
+  "title": "Open a station on a tablet",
+  "page": "src/content/docs/scoring-table/open-a-station.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "[data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} .fi-no{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} .sc-access-code__code,.sc-access-code__qr,[data-testid^='station-code-'],[data-testid='sign-in-code']{filter:blur(16px) !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Hide badge for this session']",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=navigation >> role=link[name='Stations']",
+      "zoom": 1.3,
+      "hold": 500,
+      "checkpoint": "run-screen"
+    },
+    {
+      "click": "role=navigation >> role=link[name='Stations']",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "[data-testid=station-row-announcer]",
+      "zoom": 1,
+      "hold": 0,
+      "checkpoint": "stations"
+    },
+    {
+      "hover": "[data-testid=show-qr-announcer]",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "[data-testid=show-qr-announcer]",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "[data-testid=access-modal]",
+      "zoom": 1,
+      "hold": 0,
+      "checkpoint": "qr-panel"
+    },
+    {
+      "hover": "[data-testid=access-modal] [data-testid=sign-in-code-url]",
+      "zoom": 1.25,
+      "hold": 500
+    },
+    {
+      "eval": "(async () => { const sleep = (ms) => new Promise((r) => setTimeout(r, ms)); const until = async (fn, ms = 15000) => { const t = Date.now(); for (;;) { let v; try { v = fn(); } catch (e) { v = null; } if (v) return v; if (Date.now() - t > ms) throw new Error('station tablet: timed out'); await sleep(150); } }; const code = document.querySelector('[data-testid=station-code-announcer]').textContent.replace(/\\D/g, ''); const f = document.createElement('iframe'); f.credentialless = true; f.id = 'station-tablet'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1; f.style.cssText = 'position:fixed;left:-5000px;top:0;width:820px;height:1180px;border:0'; f.src = '/go'; document.body.appendChild(f); const input = await until(() => f.contentDocument && f.contentDocument.readyState === 'complete' && f.contentDocument.querySelector('input[name=code]')); input.value = code; input.form.requestSubmit(); await until(() => f.contentWindow.location.pathname !== '/go' && f.contentDocument.readyState === 'complete'); window.__stationPath = f.contentWindow.location.pathname; })()",
+      "hold": 0
+    },
+    {
+      "click": "[data-testid=close-access-modal]",
+      "zoom": 1.15,
+      "hold": 100
+    },
+    {
+      "wait": "[data-testid=station-state-announcer]:has-text('Active')",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "hover": "[data-testid=station-row-announcer] >> text=Announcer",
+      "zoom": 1.5,
+      "hold": 900,
+      "checkpoint": "announcer-active"
+    }
+  ],
+  "mask": [
+    ".sc-access-code__code",
+    ".sc-access-code__qr",
+    "[data-testid^='station-code-']",
+    "[data-testid='sign-in-code']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Code( \\d){6}",
+    "\\b\\d{3} ?\\d{3}\\b",
+    "\"\\d{3}\"",
+    "Opened .*ago",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,? [A-Z][a-z]{2} \\d{1,2}",
+    "Today|Day \\d+ of \\d+",
+    "\\d+ devices? connected"
+  ],
+  "end_hold": 400
+}
