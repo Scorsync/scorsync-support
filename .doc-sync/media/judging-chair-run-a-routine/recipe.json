@@ -12,78 +12,291 @@
       "goto": "{{state:panels[0].seat_urls.CH}}"
     },
     {
-      "wait": "role=link[name='Start Scoring']"
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Start Scoring']"
+    },
+    {
+      "wait": "text=Judge scores"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.E1}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "role=button[name='Submit Score']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.E2}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "role=button[name='Submit Score']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.HD}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "role=button[name='Submit Score']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.TF}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "click": "role=spinbutton[name='Routine time of flight in seconds']"
+    },
+    {
+      "type": "role=spinbutton[name='Routine time of flight in seconds']",
+      "text": "15.73"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.DD}}"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "click": "role=button[name='Enter total instead']"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> role=button[name='6' s]"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> role=button[name='8' s]"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> role=button[name='Use this total']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "wait": "role=heading[name='Dashboard']"
+    },
+    {
+      "pause": 400
     }
   ],
   "steps": [
     {
-      "hover": "text=On the floor now",
-      "caption": "Your Dashboard shows the athlete on the floor.",
-      "zoom": 1.4,
-      "hold": 2600,
+      "hover": "role=link[name^='Open Flight']",
+      "caption": "On your Dashboard, select Open Flight.",
+      "zoom": 1.3,
+      "hold": 1900,
       "checkpoint": "dashboard"
     },
     {
-      "click": "role=link[name='Start Scoring']",
-      "caption": "Select Start Scoring.",
-      "hold": 1200,
+      "click": "role=link[name^='Open Flight']",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "role=heading[level=1][name^='Flight']",
+      "zoom": 1,
+      "hold": 200,
+      "checkpoint": "flight"
+    },
+    {
+      "hover": "role=complementary >> text=Panel >> nth=0",
+      "caption": "Check the Panel list: every judge on your panel is there.",
+      "zoom": 1.3,
+      "hold": 3600
+    },
+    {
+      "hover": "text=On deck",
+      "caption": "The athlete who is up shows under On the floor.",
+      "zoom": 1.3,
+      "hold": 2900
+    },
+    {
+      "hover": "role=row[selected] >> role=button[name^='Pass 1']",
+      "caption": "Select P1 next to the athlete. The judges' tablets move to scoring.",
+      "zoom": 1.3,
+      "hold": 3300
+    },
+    {
+      "click": "role=row[selected] >> role=button[name^='Pass 1']",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "text=Judge scores",
+      "caption": "Each card shows Submitted when that judge's mark arrives.",
+      "zoom": 1.4,
+      "hold": 3900,
       "checkpoint": "command-center"
     },
     {
-      "hover": "text=Judge scores",
-      "caption": "Each card is one judge. Waiting means no mark yet. The card shows Submitted when the mark arrives.",
-      "zoom": 1,
-      "hold": 4200
-    },
-    {
       "hover": "text=Running score",
-      "caption": "The running score adds the marks as they arrive and shows who you still wait on.",
-      "zoom": 1.5,
-      "hold": 3600,
+      "caption": "The running score adds each mark as it arrives.",
+      "zoom": 1.4,
+      "hold": 3300,
       "checkpoint": "running-score"
     },
     {
-      "click": "role=button[name='More actions for this athlete']",
-      "caption": "Select More for the less common actions.",
-      "zoom": 1,
-      "hold": 1000
+      "eval": "document.head.insertAdjacentHTML('beforeend', '<style id=\"lift-bar\">[data-testid=command-bar]{padding-bottom:110px !important}</style>')"
     },
     {
-      "hover": "role=menuitem[name='Reset scores']",
-      "caption": "Change a level or scratch, ask the host for a correction, score 0, or reset the timer or the scores. Back to flight is the button beside More.",
-      "zoom": 1.8,
-      "hold": 3600,
-      "checkpoint": "more-menu"
-    },
-    {
-      "hover": "role=button[name='Back to flight']",
-      "zoom": 1,
-      "hold": 2200
-    },
-    {
-      "press": "Escape",
-      "caption": "Press Escape to close the menu.",
-      "zoom": 1,
-      "hold": 1400
+      "hover": "role=button[name='Confirm & next athlete']",
+      "caption": "Select Confirm & next athlete.",
+      "zoom": 1.2,
+      "hold": 1500
     },
     {
       "click": "role=button[name='Confirm & next athlete']",
-      "caption": "When every mark is in, select Confirm & next athlete. All tablets move to the next athlete.",
-      "hold": 1200
+      "zoom": 1.2,
+      "hold": 100
     },
     {
-      "wait": "text=Incomplete Submissions",
-      "caption": "If a judge has not submitted, Scorsync tells you who. Wait for them, or enter the mark from paper.",
+      "eval": "document.getElementById('lift-bar')?.remove()"
+    },
+    {
+      "wait": "role=button[name='Enter mark for E1']",
+      "caption": "The next athlete opens. The judges' cards show Waiting again.",
       "zoom": 1.4,
-      "hold": 4000,
-      "checkpoint": "incomplete"
+      "hold": 100,
+      "checkpoint": "next-athlete"
     },
     {
-      "click": "role=button[name='Cancel']",
-      "caption": "Select Cancel to wait.",
-      "zoom": 1,
-      "hold": 1400,
-      "checkpoint": "back"
+      "hover": "text=Judge scores",
+      "zoom": 1.4,
+      "hold": 3700
     }
   ],
   "mask": [],
@@ -93,8 +306,13 @@
     "(E1|E2|DD|HD|TF)(, (E1|E2|DD|HD|TF))*",
     "\\d+ of \\d+ (seats|in)\\b[^\\n]*",
     "[A-Z][a-z]{2} \\d{1,2}\\b",
-    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)"
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "[A-Z][a-z]+ \\d{1,2}, \\d{4}",
+    "Waiting on [A-Z]+"
   ],
-  "end_hold": 800,
-  "style": "#herd-ai-host { display: none !important; }"
+  "end_hold": 400,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}"
 }
