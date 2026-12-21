@@ -7,96 +7,26 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
-  "style": "#herd-ai-host{content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important}",
+  "style": "#herd-ai-host{content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip, [popover=hint]{display:none !important}",
   "setup": [
-    {
-      "goto": "{{state:panels[1].seat_urls.E1}}"
-    },
-    {
-      "click": "role=button[name='Go Now']"
-    },
-    {
-      "wait": "text=Instability"
-    }
+    {"goto": "{{state:panels[1].seat_urls.E1}}"},
+    {"click": "role=button[name='Go Now']"},
+    {"wait": "text=Instability"}
   ],
   "steps": [
-    {
-      "hover": "text='Element 5'",
-      "zoom": 1.4,
-      "caption": "Tumbling execution: up to 8 elements, then Instability.",
-      "hold": 3800,
-      "checkpoint": "tumbling-e1"
-    },
-    {
-      "goto": "{{state:panels[2].seat_urls.E1}}",
-      "zoom": 1,
-      "caption": "Double Mini execution seat.",
-      "hold": 500,
-      "checkpoint": "double-mini-e1-gate"
-    },
-    {
-      "click": "role=button[name='Go Now']",
-      "hold": 400,
-      "checkpoint": "double-mini-e1"
-    },
-    {
-      "hover": "text='Element 2'",
-      "zoom": 1.4,
-      "caption": "2 elements, then Instability.",
-      "hold": 1900
-    },
-    {
-      "goto": "{{state:panels[1].seat_urls.DD}}",
-      "zoom": 1,
-      "caption": "Tumbling difficulty seat.",
-      "hold": 500,
-      "checkpoint": "tumbling-dd-gate"
-    },
-    {
-      "click": "role=button[name='Go Now']",
-      "hold": 400,
-      "checkpoint": "tumbling-dd"
-    },
-    {
-      "hover": "role=button[name='4 double']",
-      "zoom": 1.3,
-      "caption": "A key for each amount of twist, 0 to quad, then the shape.",
-      "hold": 3900
-    },
-    {
-      "goto": "{{state:panels[2].seat_urls.DD}}",
-      "zoom": 1,
-      "caption": "Double Mini difficulty seat.",
-      "hold": 500,
-      "checkpoint": "double-mini-dd-gate"
-    },
-    {
-      "click": "role=button[name='Go Now']",
-      "hold": 400,
-      "checkpoint": "double-mini-dd"
-    },
-    {
-      "hover": "role=button[name^='DD \u00b7']",
-      "zoom": 1.8,
-      "caption": "No HD or time of flight seat: the panel is E1, E2 and DD.",
-      "hold": 3500,
-      "checkpoint": "panel-seats"
-    },
-    {
-      "hover": "text='0/2'",
-      "zoom": 1.75,
-      "caption": "Element 1 has a Mounter chip. Tap it to change it.",
-      "hold": 1400
-    },
-    {
-      "click": "role=button[name=/^Element 1 is the Mounter/]",
-      "hold": 300,
-      "checkpoint": "mounter-changed"
-    },
-    {
-      "hover": "text='0/2'",
-      "hold": 200
-    }
+    {"hover": "text='Element 5'", "zoom": 1.4, "caption": "Tumbling execution: up to 8 elements, then Instability.", "hold": 3200, "checkpoint": "tumbling-e1"},
+    {"eval": "(async () => { const r = await fetch('{{state:panels[2].seat_urls.E1}}', {credentials: 'include'}); const h = await r.text(); const m = h.match(/judge\\W{1,12}score\\W{1,12}(\\d+)/); if (!m) { throw new Error('no pull-in url'); } setTimeout(() => { location.href = '/judge/score/' + m[1]; }, 0); })()", "hold": 0},
+    {"waitHidden": "text='Element 3'", "zoom": 1, "caption": "Double Mini execution: 2 elements, then Instability.", "hold": 0, "checkpoint": "double-mini-e1"},
+    {"hover": "text='Element 2'", "zoom": 1.4, "hold": 2800},
+    {"eval": "(async () => { const r = await fetch('{{state:panels[1].seat_urls.DD}}', {credentials: 'include'}); const h = await r.text(); const m = h.match(/judge\\W{1,12}score\\W{1,12}(\\d+)/); if (!m) { throw new Error('no pull-in url'); } setTimeout(() => { location.href = '/judge/score/' + m[1]; }, 0); })()", "zoom": 1, "hold": 0},
+    {"wait": "role=button[name='4 double']", "zoom": 1, "caption": "Tumbling difficulty: twist keys from 0 to quad, then the shape.", "hold": 0, "checkpoint": "tumbling-dd"},
+    {"hover": "role=button[name='4 double']", "zoom": 1.3, "hold": 3600},
+    {"eval": "(async () => { const r = await fetch('{{state:panels[2].seat_urls.DD}}', {credentials: 'include'}); const h = await r.text(); const m = h.match(/judge\\W{1,12}score\\W{1,12}(\\d+)/); if (!m) { throw new Error('no pull-in url'); } setTimeout(() => { location.href = '/judge/score/' + m[1]; }, 0); })()", "zoom": 1, "hold": 0},
+    {"wait": "role=button[name=/^Element 1 is the Mounter/]", "zoom": 1, "caption": "Double Mini difficulty. No HD or time of flight seats.", "hold": 0, "checkpoint": "double-mini-dd"},
+    {"hover": "text='Panel'", "zoom": 1.8, "hold": 2900, "checkpoint": "panel-seats"},
+    {"hover": "text='0/2'", "zoom": 1.75, "caption": "Element 1 has a Mounter chip. Tap it to change it.", "hold": 1400},
+    {"click": "role=button[name=/^Element 1 is the Mounter/]", "hold": 300, "checkpoint": "mounter-changed"},
+    {"hover": "text='0/2'", "hold": 200}
   ],
   "mask": [],
   "text_mask": [
