@@ -1,0 +1,61 @@
+{
+  "slug": "reject-or-decide-later",
+  "history": [],
+  "kind": "clip",
+  "title": "Reject a request",
+  "page": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+  "anchor": "## Reject a request",
+  "current": {
+    "version": "v202612211028",
+    "reason": "new",
+    "recorded_at": "2026-12-21T10:30:31Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/reject-or-decide-later/v202612211028/reject-or-decide-later.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/reject-or-decide-later/v202612211028/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 15.971,
+    "bytes": 992898,
+    "sha256": "90b710a24ccf8727de00236e93ef72633bb246f5e1da5661357eebd19fcc1cf7",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+      "version": "v1.1.43",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "video": "support-reject-or-decide-later",
+      "render": "2026-12-21T10-30-03-276Z-1280x800.mp4"
+    },
+    "docs_base_sha": "1c36f15c35a6463ab437b9db5e9ff41df3c47434",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 217,
+      "checkpoints": [
+        "run",
+        "inbox",
+        "request",
+        "reject-open",
+        "rejected"
+      ],
+      "recorded_seconds": 16.0
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/reject-or-decide-later/v202612211028/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
