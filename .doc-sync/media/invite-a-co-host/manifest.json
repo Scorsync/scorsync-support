@@ -1,0 +1,61 @@
+{
+  "slug": "invite-a-co-host",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Invite a co-host",
+  "page": "src/content/docs/host/before-meet-day/invite-a-co-host.mdx",
+  "anchor": "## Invite a co-host",
+  "current": {
+    "version": "v202612211402",
+    "reason": "new",
+    "recorded_at": "2026-12-21T14:04:16Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/invite-a-co-host/v202612211402/invite-a-co-host.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/invite-a-co-host/v202612211402/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/invite-a-co-host/v202612211402/captions.vtt",
+    "width": 1440,
+    "height": 900,
+    "seconds": 33.503,
+    "bytes": 1728330,
+    "sha256": "5b3307989ee9e2a9460c4d00550876466afc39c8fdb6d80d149928c4586bef92",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+      "version": "v1.1.43",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "video": "support-invite-a-co-host",
+      "render": "2026-12-21T14-03-30-027Z-1440x900.mp4"
+    },
+    "docs_base_sha": "c3562c84f4b7f81ee8144b13819209fb4af4b1c0",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "scale": 2,
+      "frames": 161,
+      "checkpoints": [
+        "meet-builder",
+        "settings",
+        "co-hosts",
+        "form",
+        "invited"
+      ],
+      "recorded_seconds": 31.52
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/invite-a-co-host/v202612211402/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
