@@ -1,75 +1,46 @@
 {
   "slug": "pause-and-resume-flight",
   "kind": "clip",
-  "title": "Pause and resume a flight",
+  "title": "Pause a flight",
   "page": "src/content/docs/scoring-table/pause-and-resume.mdx",
   "anchor": "## Pause from the Command Center",
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; }",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important}",
   "setup": [
-    {
-      "goto": "/dev-login/admin"
-    },
-    {
-      "goto": "/admin/meet-picker"
-    },
-    {
-      "click": "role=button[name='Scorsync Demo Invitational' s]"
-    },
-    {
-      "goto": "/meet-control/run"
-    },
-    {
-      "click": "role=button[name='Close checklist']",
-      "optional": true
-    },
-    {
-      "click": "role=button[name='Not now']",
-      "optional": true
-    }
+    {"goto": "/dev-login/admin"},
+    {"goto": "/admin/meet-picker"},
+    {"click": "role=button[name='Scorsync Demo Invitational' s]"},
+    {"goto": "/meet-control/run"},
+    {"click": "role=button[name='Close checklist']", "optional": true},
+    {"click": "role=button[name='Not now']", "optional": true},
+    {"click": "role=button[name='Warm-up timers'][expanded=true]", "optional": true},
+    {"pause": 400}
   ],
   "steps": [
-    {
-      "pause": 800,
-      "checkpoint": "schedule"
-    },
-    {
-      "click": "role=button[name='Trampoline A']",
-      "zoom": 1.3,
-      "hold": 900,
-      "checkpoint": "panel-drawer"
-    },
-    {
-      "click": "role=button[name='Pause flight']",
-      "zoom": 1.3,
-      "hold": 1600,
-      "checkpoint": "paused"
-    },
-    {
-      "click": "role=dialog[name='Panel and judges'] >> role=button[name='Close']",
-      "zoom": 1,
-      "hold": 500
-    },
-    {
-      "scroll": "role=button[name='Paused']",
-      "zoom": 1.4,
-      "hold": 300,
-      "checkpoint": "floor-paused"
-    }
+    {"hover": "role=navigation[name='Board views']", "zoom": 1.3, "hold": 500, "checkpoint": "schedule"},
+    {"hover": "role=button[name='Trampoline A']", "zoom": 1.3, "hold": 200},
+    {"click": "role=button[name='Trampoline A']", "zoom": 1.2, "hold": 0},
+    {"wait": "role=button[name='Pause flight']", "zoom": 1.3, "hold": 500, "checkpoint": "panel-drawer"},
+    {"click": "role=button[name='Pause flight']", "zoom": 1.3, "hold": 100},
+    {"wait": "role=button[name='Resume flight']", "zoom": 1.3, "hold": 1200, "checkpoint": "paused"},
+    {"click": "role=dialog[name='Panel and judges'] >> role=button[name='Close']", "zoom": 1.2, "hold": 200},
+    {"scroll": "role=button[name='Paused']", "zoom": 1, "hold": 100},
+    {"hover": "role=rowheader[name^='F ']", "zoom": 1.4, "hold": 300, "checkpoint": "floor-paused"}
   ],
-  "mask": [
-    "[data-testid='meet-clock']"
-  ],
+  "mask": ["[data-testid='meet-clock']"],
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
     "\\b\\d{4,8}\\b",
     "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
     "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
-    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
     "(on time|(\\d+[dhm] )+(ahead|behind))",
-    "\\d+ devices? connected"
+    "\\d+ devices? connected",
+    "On: [^\\n\"]*",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b"
   ],
-  "end_hold": 2200
+  "end_hold": 1500
 }
