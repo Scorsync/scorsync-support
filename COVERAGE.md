@@ -16,16 +16,16 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/start-here/what-families-see/` | Know what families see on scorsync.com | Host, scoring table | 122–126 | 3 | partly | 1 |
 | `/runbook/scorsync-cloud/` | Meet-day runbook: Scorsync Cloud | Host, scoring table | Runbook skeleton | 5 | partly | 0 |
 | `/runbook/scorsync-desktop/` | Meet-day runbook: Scorsync Desktop | Offline host, scoring table | Runbook skeleton | 8 | partly | 0 |
-| `/host/` | Getting started as a host | Host | 56, 71 | 9 | yes | 0 |
+| `/host/` | Getting started as a host | Host | 56, 71 | 10 | yes | 0 |
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 3 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
-| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 16 | partly | 2 |
+| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 17 | partly | 2 |
 | `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 6 | partly | 1 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
 | `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 4 | yes | 0 |
 | `/host/before-meet-day/connect-to-scorsync-com/` | Connect your meet to scorsync.com | Host | 122, 123 | 4 | yes | 1 |
-| `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 5 | partly | 1 |
+| `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 6 | yes | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | yes | 0 |
 | `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 6 | yes | 0 |
 | `/host/before-meet-day/scoring-settings/` | Set how the meet is scored | Host | New (Settings › Scoring; ties 66) | 4 | partly | 1 |
@@ -51,13 +51,14 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 4 | yes | 0 |
 | `/scoring-table/show-or-reset-a-pin/` | Show or reset a judge's PIN | Scoring table, host | 59, 65 | 3 | yes | 0 |
 | `/scoring-table/start-a-session/` | Start a session | Scoring table, chair | 74 | 4 | yes | 0 |
+| `/scoring-table/run-warm-up-timers/` | Run warm-up timers | Host, chair | New (warm-up timers, PR #3797) | 6 | yes | 0 |
 | `/scoring-table/key-scores/` | Key scores as a data-entry judge | Data-entry judge | 63, 107 | 6 | yes | 1 |
 | `/scoring-table/run-the-table/` | Run the table as the data-entry judge | Data-entry judge | 63, 96, 107, 108 | 6 | yes | 1 |
 | `/scoring-table/pause-and-resume/` | Pause and resume a flight | Scoring table, host, chair | 75 | 5 | yes | 0 |
 | `/scoring-table/free-a-stuck-panel/` | Free a stuck panel or nudge a station | Scoring table, host | 76, 77 | 5 | yes | 1 |
 | `/scoring-table/replace-a-judge/` | Replace a judge mid-meet | Scoring table, host, meet referee | 64 | 4 | yes | 0 |
 | `/scoring-table/watch-publishing/` | Watch publishing on the Sync Rail | Host, scoring table | 123 | 3 | partly | 1 |
-| `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 4 | yes | 1 |
+| `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 3 | yes | 1 |
 | `/judges/` | Getting started as a judge | Judges | 57, 58, 91 | 6 | yes | 0 |
 | `/judges/enter-your-marks/` | Enter your marks at each seat | Judges | 57, 58, 91 | 24 | yes | 3 |
 | `/judges/fix-a-score/` | Fix a score you submitted | Judges | 93 | 3 | yes | 0 |
