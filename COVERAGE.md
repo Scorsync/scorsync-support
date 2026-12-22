@@ -28,6 +28,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 4 | partly | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | partly | 0 |
 | `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 6 | yes | 0 |
+| `/host/before-meet-day/scoring-settings/` | Set how the meet is scored | Host | New (Settings › Scoring; ties 66) | 4 | partly | 1 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
 | `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | partly | 1 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 6 | yes | 0 |
@@ -77,7 +78,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/help/faq/` | Frequently asked questions | Everyone | 7, 8, 14, 24, 27–29, 56, 70, 72, 99, 122, 124, 126 | 0 | partly | 0 |
 | `/help/tips/` | Things you might not know | Hosts, scoring table, chairs | 6, 52, 70, 78, 79, 102 | 5 | yes | 0 |
 
-**Totals:** 63 public pages, 224 screenshots, 16 open `:::review` callouts: hardware checks still pending (macOS prompts, Windows install, sleep, installing over an existing install), Desktop error reports wording, connecting from Scorsync Desktop, Scorsync Cloud sign-up on production, and scoring-policy questions from the Nov 21 refresh (host sign-off, keying a mark as host, the E-range override, the data-entry account confirming official, Foreign changes). Not checked in the app at all: 0 pages. Partly checked: 17 pages.
+**Totals:** 64 public pages, 228 screenshots, 17 open `:::review` callouts: hardware checks still pending (macOS prompts, Windows install, sleep, installing over an existing install), Desktop error reports wording, connecting from Scorsync Desktop, Scorsync Cloud sign-up on production, and scoring-policy questions from the Nov 21 refresh (host sign-off, keying a mark as host, the E-range override, the data-entry account confirming official, Foreign changes). Not checked in the app at all: 0 pages. Partly checked: 17 pages.
 
 ## Not documented, and why
 
