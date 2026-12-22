@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; }",
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour'],[data-testid='host-tour-offer'],[data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -37,59 +37,69 @@
   "steps": [
     {
       "pause": 200,
-      "checkpoint": "run-screen",
-      "hold": 300
+      "hold": 200,
+      "checkpoint": "run-screen"
     },
     {
       "press": "ControlOrMeta+k",
-      "hold": 300,
+      "hold": 200,
       "checkpoint": "search-open"
     },
     {
       "type": "role=combobox[name='Search athletes, gyms, judges']",
       "text": "Eli Irwin",
       "zoom": 1.3,
-      "hold": 400
+      "hold": 300
     },
     {
       "click": "role=option[name=/Eli Irwin/]",
-      "zoom": 1,
-      "hold": 500,
+      "zoom": 1.2,
+      "hold": 200,
       "checkpoint": "athlete-page"
     },
     {
       "click": "role=button[name='Meet-day changes']",
-      "zoom": 1,
-      "hold": 600,
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "role=button[name=/^Change (Tumbling|Trampoline|Double Mini|Synchro) level/]",
+      "zoom": 1.3,
+      "hold": 300,
       "checkpoint": "changes-drawer"
     },
     {
       "click": "role=button[name=/^Change (Tumbling|Trampoline|Double Mini|Synchro) level/]",
-      "zoom": 1.3,
-      "hold": 500,
+      "zoom": 1.2,
+      "hold": 300,
       "checkpoint": "change-level-open"
     },
     {
       "select": "role=combobox[name='New Tumbling level']",
       "value": "Level 9",
-      "zoom": 1,
-      "hold": 1300,
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "hover": "role=dialog >> text=New division derived",
+      "zoom": 1.2,
+      "hold": 900,
       "checkpoint": "what-changes"
     },
     {
       "click": "role=dialog >> role=button[name='Coach request']",
       "zoom": 1.2,
-      "hold": 400
+      "hold": 300
     },
     {
       "click": "role=dialog >> role=button[name='Change level']",
-      "zoom": 1,
-      "hold": 200
+      "zoom": 1.15,
+      "hold": 100
     },
     {
       "wait": "role=button[name='Undo']",
       "zoom": 1.15,
-      "hold": 1400,
+      "hold": 1500,
       "checkpoint": "changed"
     }
   ],
@@ -107,7 +117,7 @@
     "\\d+ min (late|early)",
     "DOB [A-Z][a-z]{2} \\d{1,2}"
   ],
-  "end_hold": 400,
+  "end_hold": 300,
   "settle_ignore": [
     "/livewire-[^/]+/update"
   ]
