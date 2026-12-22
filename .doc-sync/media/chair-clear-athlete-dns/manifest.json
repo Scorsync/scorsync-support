@@ -1,0 +1,60 @@
+{
+  "slug": "chair-clear-athlete-dns",
+  "history": [],
+  "kind": "clip",
+  "title": "Bring back an athlete you marked DNS",
+  "page": "src/content/docs/judges/chair/reorder-dns-reinstate.mdx",
+  "anchor": "## Bring back an athlete you marked DNS",
+  "current": {
+    "version": "v202612221107",
+    "reason": "new",
+    "recorded_at": "2026-12-22T11:10:53Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-clear-athlete-dns/v202612221107/chair-clear-athlete-dns.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-clear-athlete-dns/v202612221107/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 13.54,
+    "bytes": 1676276,
+    "sha256": "a829b7483067ffdf2627f8cb1b3fb6dfb88e28be7dfab25aa04236d6dedccbc3",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+      "version": "v1.1.45",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+      "video": "support-chair-clear-athlete-dns",
+      "render": "2026-12-22T11-09-52-304Z-1194x834.mp4"
+    },
+    "docs_base_sha": "a680987f646be12928520223f4fae8982aa3ede0",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 151,
+      "checkpoints": [
+        "dns-row",
+        "row-menu",
+        "confirm",
+        "cleared"
+      ],
+      "recorded_seconds": 14.21
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.13.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/chair-clear-athlete-dns/v202612221107/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

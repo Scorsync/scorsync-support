@@ -1,0 +1,89 @@
+{
+  "slug": "chair-clear-athlete-dns",
+  "kind": "clip",
+  "title": "Bring back an athlete you marked DNS",
+  "page": "src/content/docs/judges/chair/reorder-dns-reinstate.mdx",
+  "anchor": "## Bring back an athlete you marked DNS",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no,.sc-toast{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}",
+  "setup": [
+    {
+      "goto": "{{state:panels[0].seat_urls.CH}}"
+    },
+    {
+      "click": "role=link[name^='Open Flight F']"
+    },
+    {
+      "click": "role=button[name='Chair actions for James Anderson']"
+    },
+    {
+      "click": "role=menuitem[name='Mark DNS']"
+    },
+    {
+      "click": "role=button[name='Mark athlete DNS']"
+    },
+    {
+      "wait": "role=cell[name^='James Anderson DNS']"
+    },
+    {
+      "pause": 800
+    },
+    {
+      "hover": "role=heading[level=1]"
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=cell[name^='James Anderson']",
+      "zoom": 1.4,
+      "hold": 500,
+      "checkpoint": "dns-row"
+    },
+    {
+      "click": "role=button[name='Chair actions for James Anderson']",
+      "zoom": 1.15,
+      "hold": 400,
+      "checkpoint": "row-menu"
+    },
+    {
+      "hover": "role=menuitem[name='Clear DNS']",
+      "zoom": 1.2,
+      "hold": 500
+    },
+    {
+      "click": "role=menuitem[name='Clear DNS']",
+      "zoom": 1.1,
+      "hold": 200,
+      "checkpoint": "confirm"
+    },
+    {
+      "hover": "role=heading[name^='Clear DNS for James Anderson']",
+      "zoom": 1.25,
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Clear athlete DNS']",
+      "zoom": 1.1,
+      "hold": 100
+    },
+    {
+      "waitHidden": "role=cell[name^='James Anderson DNS']",
+      "hold": 0
+    },
+    {
+      "wait": "role=cell[name^='James Anderson']",
+      "zoom": 1.4,
+      "hold": 1800,
+      "checkpoint": "cleared"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b"
+  ],
+  "end_hold": 400
+}
