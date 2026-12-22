@@ -1,0 +1,96 @@
+{
+  "slug": "data-entry-reorder-athletes",
+  "kind": "clip",
+  "title": "Change the run order at the table",
+  "page": "src/content/docs/scoring-table/run-the-table.mdx",
+  "anchor": "## Change the run order",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='reorder-toggle'].sc-btn--busy{-webkit-text-fill-color:currentColor !important} [data-testid='reorder-toggle'].sc-btn--busy > *{visibility:visible !important} [data-testid='reorder-toggle'] [wire\\:loading\\.delay]{display:none !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/data_entry"
+    },
+    {
+      "goto": "{{state:data_entry.start_list_url}}"
+    },
+    {
+      "wait": "role=button[name='Reorder' s]"
+    },
+    {
+      "hover": "role=heading[level=1]"
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=button[name='Reorder' s]",
+      "zoom": 1.3,
+      "hold": 400,
+      "checkpoint": "start-list"
+    },
+    {
+      "click": "role=button[name='Reorder' s]",
+      "zoom": 1.2,
+      "hold": 200
+    },
+    {
+      "wait": "role=button[name='Move Kit Lowe later in the order']",
+      "hold": 100,
+      "checkpoint": "reorder-mode"
+    },
+    {
+      "hover": "role=row[name*='Kit Lowe'] >> role=cell >> nth=1",
+      "zoom": 1.4,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Move Kit Lowe later in the order']",
+      "zoom": 1.4,
+      "hold": 100
+    },
+    {
+      "wait": "text=Moved Kit Lowe in the order.",
+      "hold": 0
+    },
+    {
+      "hover": "role=row[name*='Kit Lowe'] >> role=cell >> nth=0",
+      "zoom": 1.5,
+      "hold": 1000,
+      "checkpoint": "moved"
+    },
+    {
+      "hover": "role=button[name='Undo']",
+      "zoom": 1,
+      "hold": 500
+    },
+    {
+      "hover": "role=button[name='Done reordering']",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Done reordering']",
+      "zoom": 1.2,
+      "hold": 100
+    },
+    {
+      "wait": "role=button[name='Reorder' s]",
+      "hold": 100,
+      "checkpoint": "done"
+    },
+    {
+      "wait": "role=row[name*='Kit Lowe'] >> role=cell >> nth=1",
+      "zoom": 1.5,
+      "hold": 1600
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?",
+    "[A-Z][a-z]{2},? \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 300
+}
