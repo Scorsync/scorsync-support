@@ -2,6 +2,58 @@
   "slug": "pause-and-resume-flight",
   "history": [
     {
+      "version": "v202612121001",
+      "reason": "reshoot: quality 10/20, ended on Resume; now ends on Schedule rows Paused",
+      "recorded_at": "2026-12-12T10:02:46Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/pause-and-resume-flight/v202612121001/pause-and-resume-flight.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/pause-and-resume-flight/v202612121001/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 15.293,
+      "bytes": 915430,
+      "sha256": "e048aa72cddabb2f9f3dd5132cc8f8c933c42f4dd4188fc3872aa2a3a307bf9b",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-pause-and-resume-flight",
+        "render": "2026-12-12T10-02-17-713Z-1280x800.mp4"
+      },
+      "docs_base_sha": "a953d79ebc4ea65aedaec6c89c2c4f9e9c0f73d4",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 296,
+        "checkpoints": [
+          "schedule",
+          "panel-drawer",
+          "paused",
+          "floor-paused"
+        ],
+        "recorded_seconds": 16.05
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/pause-and-resume-flight/v202612121001/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612111235",
       "reason": "drift: baseline seeded near midnight (2-day session picker); now single-day session list",
       "recorded_at": "2026-12-11T12:37:22Z",
@@ -159,37 +211,37 @@
     }
   ],
   "kind": "clip",
-  "title": "Pause and resume a flight",
+  "title": "Pause a flight",
   "page": "src/content/docs/scoring-table/pause-and-resume.mdx",
   "anchor": "## Pause from the Command Center",
   "current": {
-    "version": "v202612121001",
-    "reason": "reshoot: quality 10/20, ended on Resume; now ends on Schedule rows Paused",
-    "recorded_at": "2026-12-12T10:02:46Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/pause-and-resume-flight/v202612121001/pause-and-resume-flight.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/pause-and-resume-flight/v202612121001/poster.jpg",
+    "version": "v202612221350",
+    "reason": "reshoot: Warm-up timers card moved the board; collapse it in setup, drawer zoom per lessons",
+    "recorded_at": "2026-12-22T13:52:44Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/pause-and-resume-flight/v202612221350/pause-and-resume-flight.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/pause-and-resume-flight/v202612221350/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 15.293,
-    "bytes": 915430,
-    "sha256": "e048aa72cddabb2f9f3dd5132cc8f8c933c42f4dd4188fc3872aa2a3a307bf9b",
+    "seconds": 16.896,
+    "bytes": 1356046,
+    "sha256": "7063f6c2ce837bc6852e8b52b927e320e97eadbb9f34246c8675ba4848c331ef",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
-      "version": "v1.1.36",
+      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+      "version": "v1.1.45",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
       "video": "support-pause-and-resume-flight",
-      "render": "2026-12-12T10-02-17-713Z-1280x800.mp4"
+      "render": "2026-12-22T13-52-08-026Z-1280x800.mp4"
     },
-    "docs_base_sha": "a953d79ebc4ea65aedaec6c89c2c4f9e9c0f73d4",
+    "docs_base_sha": "80150a7cc6eebb656a2abc74c4631d33f7c663c9",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -198,20 +250,20 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 296,
+      "frames": 549,
       "checkpoints": [
         "schedule",
         "panel-drawer",
         "paused",
         "floor-paused"
       ],
-      "recorded_seconds": 16.05
+      "recorded_seconds": 17.57
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/pause-and-resume-flight/v202612121001/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/pause-and-resume-flight/v202612221350/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
