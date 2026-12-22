@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1194x834",
   "scale": 2,
-  "style": "#herd-ai-host{display:none !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}",
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no,.sc-toast{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}",
   "setup": [
     {
       "goto": "{{state:panels[0].seat_urls.CH}}"
@@ -20,6 +20,9 @@
     },
     {
       "pause": 800
+    },
+    {
+      "hover": "role=heading[level=1]"
     }
   ],
   "steps": [
@@ -35,17 +38,19 @@
     {
       "click": "role=button[name='Chair actions for James Anderson']",
       "hold": 400,
-      "checkpoint": "row-menu"
+      "checkpoint": "row-menu",
+      "zoom": 1.15
     },
     {
       "hover": "role=menuitem[name='Mark DNS']",
-      "zoom": 1.4,
+      "zoom": 1.2,
       "hold": 500
     },
     {
       "click": "role=menuitem[name='Mark DNS']",
       "hold": 200,
-      "checkpoint": "confirm"
+      "checkpoint": "confirm",
+      "zoom": 1.1
     },
     {
       "hover": "role=heading[name^='Mark James Anderson DNS']",
@@ -54,12 +59,13 @@
     },
     {
       "click": "role=button[name='Mark athlete DNS']",
-      "hold": 200
+      "hold": 100,
+      "zoom": 1.1
     },
     {
       "wait": "role=cell[name^='James Anderson DNS']",
       "zoom": 1.4,
-      "hold": 1500,
+      "hold": 1800,
       "checkpoint": "dns-row"
     }
   ],
@@ -69,5 +75,5 @@
     "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
     "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b"
   ],
-  "end_hold": 600
+  "end_hold": 500
 }
