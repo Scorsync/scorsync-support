@@ -2,6 +2,59 @@
   "slug": "nudge-a-panel",
   "history": [
     {
+      "version": "v202612141308",
+      "reason": "drift: panel drawer 'last score' text and session chip changed",
+      "recorded_at": "2026-12-14T13:10:59Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612141308/nudge-a-panel.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612141308/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 15.054,
+      "bytes": 1142965,
+      "sha256": "a36a0adf278a2598ad242e155ad0ba97bbd3c318ec7ec03ef5ac65b8ae13deb0",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+        "version": "v1.1.37",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-nudge-a-panel",
+        "render": "2026-12-14T13-10-31-106Z-1280x800.mp4"
+      },
+      "docs_base_sha": "fdaa105292420d326f095bf17d0e4fcbeba254b4",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 300,
+        "checkpoints": [
+          "start",
+          "panel-drawer",
+          "nudged",
+          "todo",
+          "nudge-sent"
+        ],
+        "recorded_seconds": 15.0
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/nudge-a-panel/v202612141308/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612131432",
       "reason": "new",
       "recorded_at": "2026-12-13T14:34:28Z",
@@ -60,33 +113,33 @@
   "page": "src/content/docs/scoring-table/free-a-stuck-panel.mdx",
   "anchor": "## Nudge the panel",
   "current": {
-    "version": "v202612141308",
-    "reason": "drift: panel drawer 'last score' text and session chip changed",
-    "recorded_at": "2026-12-14T13:10:59Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612141308/nudge-a-panel.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612141308/poster.jpg",
+    "version": "v202612221409",
+    "reason": "reshoot: Warm-up timers card moved the board; hide busy spinner, larger click zoom",
+    "recorded_at": "2026-12-22T14:11:27Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612221409/nudge-a-panel.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/nudge-a-panel/v202612221409/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 15.054,
-    "bytes": 1142965,
-    "sha256": "a36a0adf278a2598ad242e155ad0ba97bbd3c318ec7ec03ef5ac65b8ae13deb0",
+    "seconds": 16.702,
+    "bytes": 1083753,
+    "sha256": "74bdff478c66daa58aae773707c4a04769337149f53edd308182d5f7f238c39c",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
-      "version": "v1.1.37",
+      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+      "version": "v1.1.45",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
       "video": "support-nudge-a-panel",
-      "render": "2026-12-14T13-10-31-106Z-1280x800.mp4"
+      "render": "2026-12-22T14-10-54-561Z-1280x800.mp4"
     },
-    "docs_base_sha": "fdaa105292420d326f095bf17d0e4fcbeba254b4",
+    "docs_base_sha": "80150a7cc6eebb656a2abc74c4631d33f7c663c9",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -95,21 +148,20 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 300,
+      "frames": 429,
       "checkpoints": [
         "start",
         "panel-drawer",
         "nudged",
-        "todo",
         "nudge-sent"
       ],
-      "recorded_seconds": 15.0
+      "recorded_seconds": 17.35
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/nudge-a-panel/v202612141308/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/nudge-a-panel/v202612221409/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }

@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; } [data-testid='host-tour'], [data-testid='host-tour-offer'], [data-checklist-offer] { display: none !important; }",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} .sc-btn--busy > *{visibility:visible !important} .sc-btn--busy > [wire\\:loading\\.delay],.sc-btn .sc-spinner,.sc-busy__spinner{display:none !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -28,45 +28,63 @@
     {
       "click": "role=button[name='Not now']",
       "optional": true
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
+      "optional": true
+    },
+    {
+      "pause": 400
     }
   ],
   "steps": [
     {
-      "pause": 200,
+      "hover": "role=navigation[name='Board views']",
+      "zoom": 1.3,
+      "hold": 500,
       "checkpoint": "start"
     },
     {
       "hover": "role=button[name='Trampoline A']",
-      "zoom": 1.4,
-      "hold": 250
+      "zoom": 1.3,
+      "hold": 200
     },
     {
       "click": "role=button[name='Trampoline A']",
-      "zoom": 1,
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Nudge station']",
+      "zoom": 1.3,
       "hold": 500,
       "checkpoint": "panel-drawer"
     },
     {
       "click": "role=button[name='Nudge station']",
-      "zoom": 1.4,
-      "hold": 300,
+      "zoom": 1.3,
+      "hold": 600,
       "checkpoint": "nudged"
     },
     {
-      "click": "role=dialog >> role=button[name='Close']",
+      "click": "role=dialog[name='Panel and judges'] >> role=button[name='Close']",
       "zoom": 1.3,
       "hold": 200
     },
     {
-      "click": "role=link[name^='To-Do']",
-      "zoom": 1.3,
-      "hold": 200,
-      "checkpoint": "todo"
+      "hover": "role=link[name^='To-Do']",
+      "zoom": 1.4,
+      "hold": 300
     },
     {
-      "wait": "role=article[name='Trampoline \u00b7 Panel A']",
-      "zoom": 1.6,
-      "hold": 2000,
+      "click": "role=link[name^='To-Do']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": ":is(article,[role=article]):has-text('Trampoline · Panel A'):has-text('Nudge sent')",
+      "zoom": 1.5,
+      "hold": 300,
       "checkpoint": "nudge-sent"
     }
   ],
@@ -78,7 +96,11 @@
     "\\d+ (seconds?|minutes?|hours?) ago",
     "\\d+m\\b",
     "[A-Z][a-z]{2} \\d{1,2}\\b",
-    "\\d+s ago"
+    "\\d+s ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "On: [^\\n\"]*",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b"
   ],
-  "end_hold": 400
+  "end_hold": 1500
 }
