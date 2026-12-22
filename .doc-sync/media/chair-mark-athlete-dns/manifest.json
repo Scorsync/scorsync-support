@@ -1,38 +1,91 @@
 {
   "slug": "chair-mark-athlete-dns",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612140831",
+      "reason": "new",
+      "recorded_at": "2026-12-14T08:33:24Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612140831/chair-mark-athlete-dns.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612140831/poster.jpg",
+      "captions": null,
+      "width": 1194,
+      "height": 834,
+      "seconds": 13.686,
+      "bytes": 973438,
+      "sha256": "b842a185ed354fa142b875f841fb0e1d3e7f75842d17f05a1bf517a021434fe1",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
+        "version": "v1.1.37",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-chair-mark-athlete-dns",
+        "render": "2026-12-14T08-32-54-763Z-1194x834.mp4"
+      },
+      "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 67,
+        "checkpoints": [
+          "flight",
+          "row-menu",
+          "confirm",
+          "dns-row"
+        ],
+        "recorded_seconds": 13.69
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/chair-mark-athlete-dns/v202612140831/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "clip",
   "title": "Mark an athlete DNS",
   "page": "src/content/docs/judges/chair/reorder-dns-reinstate.mdx",
   "anchor": "## Mark an athlete DNS",
   "current": {
-    "version": "v202612140831",
-    "reason": "new",
-    "recorded_at": "2026-12-14T08:33:24Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612140831/chair-mark-athlete-dns.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612140831/poster.jpg",
+    "version": "v202612221422",
+    "reason": "reshoot: chair header gained Warm-up timer button; camera from chair-clear lesson",
+    "recorded_at": "2026-12-22T14:24:25Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612221422/chair-mark-athlete-dns.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-mark-athlete-dns/v202612221422/poster.jpg",
     "captions": null,
     "width": 1194,
     "height": 834,
-    "seconds": 13.686,
-    "bytes": 973438,
-    "sha256": "b842a185ed354fa142b875f841fb0e1d3e7f75842d17f05a1bf517a021434fe1",
+    "seconds": 14.616,
+    "bytes": 1511559,
+    "sha256": "7446ef9f5a8fbeae98df008ea3a14b15b81473ed8f25343c086551a2e1c48864",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "ea8bee587e9e100a967c0f4c00338c57affa39cf",
-      "version": "v1.1.37",
+      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+      "version": "v1.1.45",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
       "video": "support-chair-mark-athlete-dns",
-      "render": "2026-12-14T08-32-54-763Z-1194x834.mp4"
+      "render": "2026-12-22T14-23-50-536Z-1194x834.mp4"
     },
-    "docs_base_sha": "d72e2fb3a485964cd71ba00c137f460e6583d269",
+    "docs_base_sha": "228b2a3822a030ce5700c813bc1fa3b1854301ff",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,20 +94,20 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 67,
+      "frames": 88,
       "checkpoints": [
         "flight",
         "row-menu",
         "confirm",
         "dns-row"
       ],
-      "recorded_seconds": 13.69
+      "recorded_seconds": 14.62
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/chair-mark-athlete-dns/v202612140831/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/chair-mark-athlete-dns/v202612221422/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
