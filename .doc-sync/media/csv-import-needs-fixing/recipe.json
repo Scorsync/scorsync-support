@@ -1,7 +1,7 @@
 {
   "slug": "csv-import-needs-fixing",
   "kind": "clip",
-  "title": "Add athletes from a CSV file, and fix a row",
+  "title": "Add athletes from a CSV file: a row that needs fixing",
   "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
   "anchor": "## Add your athletes",
   "seed_stage": "build",
@@ -73,15 +73,9 @@
     },
     {
       "hover": "role=button[name='Apply changes']",
-      "zoom": 1.15,
-      "hold": 1300,
+      "zoom": 1.2,
+      "hold": 1800,
       "checkpoint": "apply-grey"
-    },
-    {
-      "hover": "text=Tip: Excel Date Conversion",
-      "zoom": 1.15,
-      "hold": 1300,
-      "checkpoint": "parked"
     }
   ],
   "mask": [],
