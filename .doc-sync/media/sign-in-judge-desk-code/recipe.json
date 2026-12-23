@@ -27,12 +27,20 @@
       "checkpoint": "stations"
     },
     {
+      "hover": "role=link[name='Sign in someone']",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
       "click": "role=link[name='Sign in someone']",
+      "zoom": 1.2,
+      "hold": 150,
       "checkpoint": "desk"
     },
     {
       "type": "role=searchbox[name='Judge name, seat code or station']",
       "text": "Sarah",
+      "zoom": 1.3,
       "hold": 400
     },
     {
@@ -42,10 +50,11 @@
       "checkpoint": "code"
     },
     {
-      "hover": "role=dialog >> role=heading >> nth=0"
+      "hover": "[data-testid=sign-in-code-fallback]",
+      "zoom": 1.3
     }
   ],
-  "style": "[data-testid=sign-in-code] { filter: blur(18px); } [data-testid=sign-in-code-qr] svg, [data-testid=sign-in-code-fallback] .sc-text--mono, [data-testid=sign-in-code-url] { filter: blur(14px); } #herd-ai-host { display: none !important; }",
+  "style": "[data-testid=sign-in-code] { filter: blur(18px); } [data-testid=sign-in-code-qr] svg { filter: blur(14px); } #herd-ai-host { display: none !important; } .sc-toast, .fi-no, [data-testid='host-tour'], [data-checklist-offer], .sc-tooltip, [popover=hint] { display: none !important; }",
   "mask": [
     "[data-testid=sign-in-code]",
     "text=/\\d+ devices? connected/",
@@ -59,5 +68,5 @@
     "Code( \\d){6}",
     "\\d+ devices? connected"
   ],
-  "end_hold": 2200
+  "end_hold": 2000
 }
