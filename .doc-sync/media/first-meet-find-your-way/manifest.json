@@ -2,6 +2,59 @@
   "slug": "first-meet-find-your-way",
   "history": [
     {
+      "version": "v202612201412",
+      "reason": "reshoot: audit drift (Events filter chips, status text)",
+      "recorded_at": "2026-12-20T14:14:56Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612201412/first-meet-find-your-way.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612201412/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612201412/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 37.122,
+      "bytes": 1341045,
+      "sha256": "5cd5c4b7209c7d39f1178b97ffd2636b17aa0777cd52695a8a1adc247d82d09e",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+        "version": "v1.1.42",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+        "video": "support-first-meet-find-your-way",
+        "render": "2026-12-20T14-14-06-786Z-1280x800.mp4"
+      },
+      "docs_base_sha": "0e4c54d87dc60258ff22f8fbdeb15f19898957f9",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 95,
+        "checkpoints": [
+          "builder",
+          "start-meet",
+          "command-center",
+          "finalize-button",
+          "finalize"
+        ],
+        "recorded_seconds": 36.59
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/first-meet-find-your-way/v202612201412/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612141332",
       "reason": "reshoot: audit quick drift; flow fitted to 'The three stages'; Finalize clicked for a real result",
       "recorded_at": "2026-12-14T13:34:26Z",
@@ -118,33 +171,33 @@
   "page": "src/content/docs/host/index.mdx",
   "anchor": "## The three stages",
   "current": {
-    "version": "v202612201412",
-    "reason": "reshoot: audit drift (Events filter chips, status text)",
-    "recorded_at": "2026-12-20T14:14:56Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612201412/first-meet-find-your-way.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612201412/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612201412/captions.vtt",
+    "version": "v202612231454",
+    "reason": "reshoot: drift big, Warm-up timers card and Finalize moved; zoom clicks, Finalize cue fixed",
+    "recorded_at": "2026-12-23T14:56:48Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612231454/first-meet-find-your-way.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612231454/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-find-your-way/v202612231454/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 37.122,
-    "bytes": 1341045,
-    "sha256": "5cd5c4b7209c7d39f1178b97ffd2636b17aa0777cd52695a8a1adc247d82d09e",
+    "seconds": 39.324,
+    "bytes": 1557178,
+    "sha256": "7b63e80e6e8155a2a0e497a27d640d5a1843b3accb7e3f2cb84ae3d858cf09fb",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
-      "version": "v1.1.42",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-first-meet-find-your-way",
-      "render": "2026-12-20T14-14-06-786Z-1280x800.mp4"
+      "render": "2026-12-23T14-55-39-642Z-1280x800.mp4"
     },
-    "docs_base_sha": "0e4c54d87dc60258ff22f8fbdeb15f19898957f9",
+    "docs_base_sha": "ba3155e72c6930e8974eb48822ad2a18c6b22d7a",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -153,7 +206,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 95,
+      "frames": 122,
       "checkpoints": [
         "builder",
         "start-meet",
@@ -161,13 +214,13 @@
         "finalize-button",
         "finalize"
       ],
-      "recorded_seconds": 36.59
+      "recorded_seconds": 47.18
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/first-meet-find-your-way/v202612201412/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/first-meet-find-your-way/v202612231454/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
