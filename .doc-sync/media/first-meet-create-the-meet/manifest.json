@@ -1,38 +1,92 @@
 {
   "slug": "first-meet-create-the-meet",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612130830",
+      "reason": "new",
+      "recorded_at": "2026-12-13T08:32:23Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612130830/first-meet-create-the-meet.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612130830/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612130830/captions.vtt",
+      "width": 1278,
+      "height": 800,
+      "seconds": 36.814,
+      "bytes": 1154417,
+      "sha256": "87036ec893e324352f8bc06c83eab63362a6b659491cd0bbf822a9c670b9c649",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-first-meet-create-the-meet",
+        "render": "2026-12-13T08-31-47-393Z-1278x800.mp4"
+      },
+      "docs_base_sha": "9e9e4dd3ec7917e1762708b4b78b1e60a119e49e",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1278,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 188,
+        "checkpoints": [
+          "new-meet",
+          "details",
+          "dates",
+          "options",
+          "builder"
+        ],
+        "recorded_seconds": 34.81
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/first-meet-create-the-meet/v202612130830/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Create your meet",
   "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
   "anchor": "## Create the meet",
   "current": {
-    "version": "v202612130830",
-    "reason": "new",
-    "recorded_at": "2026-12-13T08:32:23Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612130830/first-meet-create-the-meet.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612130830/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612130830/captions.vtt",
+    "version": "v202612231502",
+    "reason": "reshoot: audit quick drift; end date fix",
+    "recorded_at": "2026-12-23T15:04:24Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612231502/first-meet-create-the-meet.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612231502/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-create-the-meet/v202612231502/captions.vtt",
     "width": 1278,
     "height": 800,
-    "seconds": 36.814,
-    "bytes": 1154417,
-    "sha256": "87036ec893e324352f8bc06c83eab63362a6b659491cd0bbf822a9c670b9c649",
+    "seconds": 40.318,
+    "bytes": 1052302,
+    "sha256": "1d33b439f94702585504a7e60f2189bfd2d23e580d1f2166a439efb00314a71a",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
-      "version": "v1.1.36",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-first-meet-create-the-meet",
-      "render": "2026-12-13T08-31-47-393Z-1278x800.mp4"
+      "render": "2026-12-23T15-03-32-679Z-1278x800.mp4"
     },
-    "docs_base_sha": "9e9e4dd3ec7917e1762708b4b78b1e60a119e49e",
+    "docs_base_sha": "68ad45559e9e5937470b94c4216ab6f250a3141a",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,21 +95,22 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 188,
+      "frames": 199,
       "checkpoints": [
         "new-meet",
         "details",
         "dates",
+        "end-date",
         "options",
         "builder"
       ],
-      "recorded_seconds": 34.81
+      "recorded_seconds": 39.78
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/first-meet-create-the-meet/v202612130830/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/first-meet-create-the-meet/v202612231502/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
