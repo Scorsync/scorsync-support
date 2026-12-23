@@ -2,6 +2,64 @@
   "slug": "chair-reopen-official-flight",
   "history": [
     {
+      "version": "v202612201352",
+      "reason": "reshoot: audit quick drift (Not counted replaces 0.00)",
+      "recorded_at": "2026-12-20T13:55:38Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612201352/chair-reopen-official-flight.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612201352/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612201352/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 44.688,
+      "bytes": 4117965,
+      "sha256": "30859250138e51a8a3ae00c42f4d89c5aab5227bbb098c13b4f36691fbd1dd6a",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+        "version": "v1.1.42",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+        "video": "support-chair-reopen-official-flight",
+        "render": "2026-12-20T13-54-30-963Z-1194x834.mp4"
+      },
+      "docs_base_sha": "e775440e070c7329a5fe9566059ec9108ebe7a68",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 313,
+        "checkpoints": [
+          "flight-view",
+          "review",
+          "reopen-sheet",
+          "reopened",
+          "flight-again",
+          "pass",
+          "overridden",
+          "flight-fixed",
+          "review-again",
+          "official"
+        ],
+        "recorded_seconds": 45.2
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/chair-reopen-official-flight/v202612201352/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612121432",
       "reason": "reshoot: false drift from timestamp wrap; mask history line; zoom 1 on screen-change clicks",
       "recorded_at": "2026-12-12T14:36:38Z",
@@ -123,33 +181,33 @@
   "page": "src/content/docs/judges/chair/reopen-official-flight.mdx",
   "anchor": "## Reopen, fix and confirm again",
   "current": {
-    "version": "v202612201352",
-    "reason": "reshoot: audit quick drift (Not counted replaces 0.00)",
-    "recorded_at": "2026-12-20T13:55:38Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612201352/chair-reopen-official-flight.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612201352/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612201352/captions.vtt",
+    "version": "v202612231017",
+    "reason": "reshoot: chair header drift (Warm-up timer button); E1 click zoom",
+    "recorded_at": "2026-12-23T10:24:17Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612231017/chair-reopen-official-flight.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612231017/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-reopen-official-flight/v202612231017/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 44.688,
-    "bytes": 4117965,
-    "sha256": "30859250138e51a8a3ae00c42f4d89c5aab5227bbb098c13b4f36691fbd1dd6a",
+    "seconds": 48.383,
+    "bytes": 3986574,
+    "sha256": "c9723cf5fb3145e0f5485eea5a97759f0afe8476562546a5c3333b1c608fd472",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
-      "version": "v1.1.42",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-chair-reopen-official-flight",
-      "render": "2026-12-20T13-54-30-963Z-1194x834.mp4"
+      "render": "2026-12-23T10-22-36-309Z-1194x834.mp4"
     },
-    "docs_base_sha": "e775440e070c7329a5fe9566059ec9108ebe7a68",
+    "docs_base_sha": "3c48faebe39097d88451a13ba461f282079fb0c6",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -158,7 +216,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 313,
+      "frames": 251,
       "checkpoints": [
         "flight-view",
         "review",
@@ -171,13 +229,13 @@
         "review-again",
         "official"
       ],
-      "recorded_seconds": 45.2
+      "recorded_seconds": 78.91
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/chair-reopen-official-flight/v202612201352/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/chair-reopen-official-flight/v202612231017/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }

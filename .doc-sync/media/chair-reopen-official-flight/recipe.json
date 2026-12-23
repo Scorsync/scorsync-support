@@ -156,7 +156,7 @@
     {
       "click": "role=link[name='Reopen results']",
       "hold": 200,
-      "zoom": 1
+      "zoom": 1.2
     },
     {
       "hover": "role=button[name='Reopen results']",
@@ -187,7 +187,7 @@
     {
       "click": "role=button[name='Yes, reopen']",
       "caption": "Check the card says Flight reopened.",
-      "zoom": 1,
+      "zoom": 1.2,
       "hold": 200
     },
     {
@@ -199,14 +199,14 @@
     {
       "click": "role=link[name='Back to flight']",
       "caption": "Select Back to flight.",
-      "hold": 250,
-      "zoom": 1
+      "hold": 200,
+      "zoom": 1.2
     },
     {
       "click": "role=button[name^='Pass 1 for Ava Carter']",
       "caption": "Tap the pass you need to fix.",
-      "hold": 250,
-      "zoom": 1,
+      "hold": 200,
+      "zoom": 1.2,
       "checkpoint": "flight-again"
     },
     {
@@ -233,8 +233,8 @@
     {
       "click": "role=button[name='Back to flight']",
       "caption": "Go back to the flight view.",
-      "hold": 288,
-      "zoom": 1
+      "hold": 200,
+      "zoom": 1.2
     },
     {
       "hover": "role=link[name='Confirm official']",
@@ -245,7 +245,7 @@
     {
       "click": "role=link[name='Confirm official']",
       "hold": 200,
-      "zoom": 1,
+      "zoom": 1.2,
       "checkpoint": "flight-fixed"
     },
     {
@@ -264,7 +264,7 @@
     {
       "click": "role=button[name='Yes, confirm official']",
       "hold": 200,
-      "zoom": 1
+      "zoom": 1.2
     },
     {
       "wait": "text=Flight is official",
@@ -283,5 +283,5 @@
     "[A-Z][a-z]{2} \\d{1,2}\\b"
   ],
   "end_hold": 1200,
-  "style": "#herd-ai-host{display:none !important;content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} [data-testid=flight-official-history]{min-height:2.75em} .fi-no{display:none !important}"
+  "style": "#herd-ai-host{display:none !important;content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} [data-testid=flight-official-history]{min-height:2.75em} .fi-no{display:none !important} .sc-skeleton{visibility:hidden !important} .sc-toast,[data-testid='host-tour']{display:none !important} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn--busy{-webkit-text-fill-color:currentColor !important}"
 }
