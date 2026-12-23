@@ -24,8 +24,8 @@
     {
       "click": "role=link[name^='Open Flight']",
       "caption": "Select Open Flight.",
-      "zoom": 1.5,
-      "hold": 400,
+      "zoom": 1.2,
+      "hold": 200,
       "checkpoint": "flight"
     },
     {
@@ -67,8 +67,8 @@
     {
       "click": "role=button[name='Approve']",
       "caption": "Select Approve.",
-      "zoom": 1.5,
-      "hold": 500
+      "zoom": 1.2,
+      "hold": 200
     },
     {
       "wait": "[data-testid=seat-row][data-seat-state=signed_in]:has-text('Sarah Chen')",
@@ -78,7 +78,7 @@
       "checkpoint": "signed-in"
     }
   ],
-  "style": "[data-testid=signin-qr], [data-testid=short-code], [data-testid=code-entry-url] { filter: blur(16px) !important; } #herd-ai-host { display: none !important; }",
+  "style": "[data-testid=signin-qr], [data-testid=short-code], [data-testid=code-entry-url] { filter: blur(16px) !important; } #herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn--busy{-webkit-text-fill-color:currentColor !important} .fi-no, .sc-toast, .sc-help-card, [data-testid='host-tour'] { display: none !important; }",
   "mask": [
     "[data-testid=signin-qr]",
     "[data-testid=short-code]",
