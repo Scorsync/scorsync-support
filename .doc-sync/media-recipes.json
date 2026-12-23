@@ -1709,39 +1709,6 @@
       "crop": null,
       "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
     },
-    "src/content/docs/host/images/getting-started-user-menu-tour.png": {
-      "type": "screenshot",
-      "doc_file": "src/content/docs/host/index.mdx",
-      "description": "Meet Builder top right: the user menu open on Account settings, Organization tools, the theme switch, Take the tour, Host guides and Sign out",
-      "generator": "playwright",
-      "environment": {
-        "seed": "php artisan demo:reset --stage=build",
-        "login_role": "admin",
-        "viewport": "1280x800",
-        "device_scale_factor": 1,
-        "color_scheme": "light"
-      },
-      "steps": [
-        "goto /admin/meet-picker",
-        "clickif [data-testid=sample-meet-skip]",
-        "clickif [data-testid=sample-meet-skip-confirm]",
-        "goto /admin/meet-picker",
-        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
-        "goto /admin/meet-builder",
-        "clickif role=button[name='Close checklist']",
-        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
-        "click role=button[name='User menu']",
-        "wait text=Sample meet",
-        "screenshot fullPage=false"
-      ],
-      "crop": {
-        "x": 640,
-        "y": 0,
-        "width": 640,
-        "height": 345
-      },
-      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
-    },
     "src/content/docs/host/before-meet-day/images/go-live-ready-to-start.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
@@ -2923,6 +2890,440 @@
         "height": 420
       },
       "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+    },
+    "src/content/docs/host/before-meet-day/images/print-start-lists-early-warmup-flight-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+      "description": "Flight lists PDF for Session 2: the session strip reads Early warm-up 2:40 PM · TRA, DMT, TUM before Warm-up and Competition",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build, then the build-your-meet-early-warmup-bar.png recipe (adds Session 2 with a 30 min early warm-up), then php artisan tinker --execute '$f=App\\Models\\Flight::whereHas(\"session\",fn($q)=>$q->where(\"title\",\"Demo Session\"))->orderByDesc(\"id\")->first(); $f->session_id=App\\Models\\Session::where(\"title\",\"like\",\"Session 2%\")->value(\"id\"); $f->save();' (moves Flight L into Session 2)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "eval location.href = document.querySelector(\"a[href*='/reports/flight-lists']\").href",
+        "wait [data-report-download]",
+        "select select[name=covers] label=Session 2",
+        "wait [data-report-download][href*='session']",
+        "pdfshot link=[data-report-download] page=1 width=1210"
+      ],
+      "crop": {
+        "x": 60,
+        "y": 120,
+        "width": 1090,
+        "height": 125
+      },
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/before-meet-day/images/invite-a-co-host-form.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/invite-a-co-host.mdx",
+      "description": "Invite a co-host window over Settings › Co-hosts: Email, Name (For a new login only), Send invite and Cancel",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Co-hosts']",
+        "click role=button[name='Invite co-host']",
+        "wait role=button[name='Send invite']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/before-meet-day/images/invite-a-co-host-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/invite-a-co-host.mdx",
+      "description": "Co-hosts list after Send invite: Jordan Pell, jordan.pell@example.test, Invited by, Added, Remove",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build (MAIL_MAILER=log in the app worktree .env, so the invite email is only logged)",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Co-hosts']",
+        "click role=button[name='Invite co-host']",
+        "fill role=textbox[name='Email'] value=jordan.pell@example.test",
+        "fill role=textbox[name='Name'] value=Jordan Pell",
+        "click role=button[name='Send invite']",
+        "wait text=jordan.pell@example.test",
+        "goto /admin/co-hosts",
+        "wait role=cell[name='jordan.pell@example.test']",
+        "screenshot element=.fi-ta"
+      ],
+      "crop": null,
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-setup.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "TV 1 Setup drawer: Events TRA TUM DMT SYN, Station All stations, Shows (All stations ticked, Score flash, Leaderboard, Slides, Warm-up timer with up arrows), Seconds per screen 20, Look Dark/Light, Cancel and Save",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=add-display]",
+        "wait [data-testid^=display-code-]",
+        "eval (()=>{const s=document.createElement('style');s.textContent='*,*::before,*::after{animation:none!important;transition:none!important}';document.head.appendChild(s)})()",
+        "click [data-testid^=display-card-] >> role=button[name='Setup']",
+        "wait [data-testid=display-setup-save]",
+        "screenshot element=[data-testid=display-setup-panel]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/host/images/getting-started-meet-switcher.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Top bar with the meet switcher open: Upcoming, Scorsync Demo Invitational ticked, All meets; Meet Builder and Command Center switch next to it",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click button:has-text('Scorsync Demo Invitational') >> nth=0",
+        "wait text=All meets",
+        "eval document.querySelectorAll('.fi-no').forEach(e => e.remove())",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 320
+      },
+      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+    },
+    "src/content/docs/scoring-table/images/run-warm-up-timers-card.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
+      "description": "Floor: the Warm-up timers card for Demo Session, Open warm-up 45 min and one row per panel (Trampoline · A, Tumbling · A, Double Mini · A, Synchro) with a flight, minutes and Start",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light",
+        "login_role": "admin"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-testid=host-tour-offer],[data-checklist-offer]{display:none !important}</style>')",
+        "wait [data-testid=warmup-list]",
+        "screenshot element=[data-testid=warmup-timers]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/scoring-table/images/run-warm-up-timers-running.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
+      "description": "Warm-up timers card after Start on Tumbling · A: the clock counts down, Flight N · Level 10 · Boys · Held by Meet Control, with Pause, + 1 min, Stop and Undo",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light",
+        "login_role": "admin"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-testid=host-tour-offer],[data-checklist-offer]{display:none !important}</style>')",
+        "wait [data-testid=warmup-list]",
+        "click [data-testid^=warmup-panel-]:has-text('Tumbling') >> role=button[name='Start']",
+        "wait role=button[name='Pause']",
+        "screenshot element=[data-testid=warmup-timers]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/scoring-table/images/run-warm-up-timers-judge-button.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
+      "description": "Chair's flight view header: Flight F · Level 10 · Boys with Pause, Review flight, Warm-up timer and Awards",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light",
+        "login_role": "judge"
+      },
+      "steps": [
+        "goto /judge",
+        "click role=link[name^='Open Flight']",
+        "wait role=link[name='Warm-up timer']",
+        "eval document.getElementById('herd-ai-host')?.remove()",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 16,
+        "y": 114,
+        "width": 1148,
+        "height": 138
+      },
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/scoring-table/images/run-warm-up-timers-judge-page.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
+      "generator": "playwright",
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816",
+      "description": "Tumbling chair's Warm-up timer screen: Back to flight, Minutes 15, Flight N · Level 10 · Boys and Start. Shoot on a fresh run seed before the other judge/take-over recipes",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_note": "Tumbling chair s1.tum.ch@demo-panel.scorsync.com, demo password testing (no dev-login for it)",
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[name=email] value=s1.tum.ch@demo-panel.scorsync.com",
+        "fill input[name=password] value=testing",
+        "click role=button[name='Log in']",
+        "wait networkidle",
+        "goto /judge",
+        "click role=link[name^='Open Flight']",
+        "click role=link[name='Warm-up timer']",
+        "wait [data-testid=warmup-start]",
+        "eval document.getElementById('herd-ai-host')?.remove()",
+        "screenshot fullPage=false"
+      ]
+    },
+    "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-warmup.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+      "description": "The TV showing Open warm-up: the session name and a big countdown",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light",
+        "login_role": "admin"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/stations",
+        "clickif role=button[name='Close checklist']",
+        "click [data-testid=add-display]",
+        "wait [data-testid^=display-code-]",
+        "eval (()=>{const s=document.createElement('style');s.textContent='*,*::before,*::after{animation:none!important;transition:none!important}';document.head.appendChild(s)})()",
+        "click [data-testid^=display-card-] >> role=button[name='Setup']",
+        "wait [data-testid=display-setup-save]",
+        "click [data-testid=display-setup-view-stations]",
+        "click [data-testid=display-setup-view-warmup]",
+        "click [data-testid=display-setup-save]",
+        "waithidden [data-testid=display-setup-save]",
+        "goto /meet-control/run",
+        "wait [data-testid=warmup-list]",
+        "click [data-testid=warmup-open] >> role=button[name='Start']",
+        "wait [data-testid=warmup-open] >> role=button[name='Pause']",
+        "goto /meet-control/stations",
+        "wait [data-testid^=display-code-]",
+        "tvjoin [data-testid^=display-code-]",
+        "wait text=Open warm-up",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/host/images/getting-started-help-menu.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Meet Builder top right: the Help menu (question mark) open on Take the tour, Guide: Build your meet, Host guides, Sample meet and Hide tours and help cards",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "clickif [data-testid=sample-meet-skip]",
+        "clickif [data-testid=sample-meet-skip-confirm]",
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "click [data-test=help-menu-trigger]",
+        "wait #sc-help-menu >> text=Sample meet",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 640,
+        "y": 0,
+        "width": 640,
+        "height": 300
+      },
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-panel-warmup-timer.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Meet Builder: a session's Divisions & auto-assign details, the row with Session name, Default flight length and Panel warm-up timer (15 min)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "clickif [data-testid=sample-meet-skip]",
+        "clickif [data-testid=sample-meet-skip-confirm]",
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "click role=button[name='Divisions & auto-assign'] >> nth=0",
+        "wait [data-test=warmup-timer-minutes] >> visible=true",
+        "screenshot element=[data-test=session-details] > *:has([data-test=warmup-timer-minutes])"
+      ],
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/scoring-table/images/run-warm-up-timers-judge-running.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
+      "generator": "playwright",
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816",
+      "description": "Tumbling chair's Warm-up timer after Start: big countdown, Flight N · Level 10 · Boys · Held by Chair, Pause, + 1 min, Stop and Undo. Run after judge-page on the same seed",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_note": "Tumbling chair s1.tum.ch@demo-panel.scorsync.com, demo password testing (no dev-login for it)",
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[name=email] value=s1.tum.ch@demo-panel.scorsync.com",
+        "fill input[name=password] value=testing",
+        "click role=button[name='Log in']",
+        "wait networkidle",
+        "goto /judge",
+        "click role=link[name^='Open Flight']",
+        "click role=link[name='Warm-up timer']",
+        "wait [data-testid=warmup-start]",
+        "click [data-testid=warmup-start]",
+        "wait [data-testid=warmup-pause]",
+        "screenshot fullPage=false"
+      ]
+    },
+    "src/content/docs/scoring-table/images/run-warm-up-timers-take-over.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
+      "description": "Warm-up timers card while the Tumbling chair holds the Tumbling · A timer: Flight N · Level 10 · Boys · Held by Chair, with Take over. Run after judge-running on the same seed",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light",
+        "login_role": "admin"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/run",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-testid=host-tour-offer],[data-checklist-offer]{display:none !important}</style>')",
+        "wait [data-testid=warmup-list]",
+        "wait [data-testid^=warmup-panel-]:has-text('Held by Chair')",
+        "screenshot element=[data-testid=warmup-timers]"
+      ],
+      "crop": null,
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/host/images/getting-started-help-card.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Settings > Scoring: the help card under Break ties in non-Elite prelims, with its text and the guide icon at the top right",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/settings/scoring",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "hover [data-help-card='break-ties-prelims']",
+        "wait .sc-help-card",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 760,
+        "y": 484,
+        "width": 330,
+        "height": 196
+      },
+      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
     }
   }
 }
