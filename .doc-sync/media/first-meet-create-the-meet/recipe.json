@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1278x800",
   "scale": 2,
-  "style": "[data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'], #herd-ai-host { display: none !important; }",
+  "style": "[data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'], #herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn--busy{-webkit-text-fill-color:currentColor !important} .sc-tooltip, [popover=hint], .sc-help-card{display:none !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -55,11 +55,22 @@
       "hold": 200
     },
     {
+      "click": "role=textbox[name='End date']",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
       "type": "role=textbox[name='End date']",
       "text": "03142027",
       "zoom": 1.3,
-      "hold": 600,
+      "hold": 300,
       "checkpoint": "dates"
+    },
+    {
+      "wait": "role=textbox[name='End date'] >> visible=true",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "end-date"
     },
     {
       "type": "role=textbox[name='Venue']",
@@ -88,7 +99,7 @@
     },
     {
       "click": "role=button[name='Create meet']",
-      "zoom": 1,
+      "zoom": 1.2,
       "hold": 200
     },
     {
