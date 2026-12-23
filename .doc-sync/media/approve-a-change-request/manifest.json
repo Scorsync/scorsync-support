@@ -1,38 +1,91 @@
 {
   "slug": "approve-a-change-request",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612210845",
+      "reason": "new",
+      "recorded_at": "2026-12-21T08:47:00Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612210845/approve-a-change-request.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612210845/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612210845/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 19.694,
+      "bytes": 835814,
+      "sha256": "ea725f6e3ca144bed360f6ff859d6b15229bea86d46e06b10f2bb968abe636d0",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+        "version": "v1.1.43",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+        "video": "support-approve-a-change-request",
+        "render": "2026-12-21T08-46-29-338Z-1280x800.mp4"
+      },
+      "docs_base_sha": "176f43cb08d15fded7011f2872de1a69eefff30a",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 513,
+        "checkpoints": [
+          "run",
+          "inbox",
+          "request",
+          "done"
+        ],
+        "recorded_seconds": 18.35
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/approve-a-change-request/v202612210845/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Approve a request in the Inbox",
   "page": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
   "anchor": "## Approve a request",
   "current": {
-    "version": "v202612210845",
-    "reason": "new",
-    "recorded_at": "2026-12-21T08:47:00Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612210845/approve-a-change-request.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612210845/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612210845/captions.vtt",
+    "version": "v202612231412",
+    "reason": "reshoot: Warm-up timers card moved the board (drift big)",
+    "recorded_at": "2026-12-23T14:19:33Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612231412/approve-a-change-request.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612231412/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/approve-a-change-request/v202612231412/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 19.694,
-    "bytes": 835814,
-    "sha256": "ea725f6e3ca144bed360f6ff859d6b15229bea86d46e06b10f2bb968abe636d0",
+    "seconds": 20.346,
+    "bytes": 840442,
+    "sha256": "ffe6cba9b72ce0f41d2296bcc1eafb8fc7a9a4b71817d4cc8858ea043f9ec683",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
-      "version": "v1.1.43",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-approve-a-change-request",
-      "render": "2026-12-21T08-46-29-338Z-1280x800.mp4"
+      "render": "2026-12-23T14-18-24-663Z-1280x800.mp4"
     },
-    "docs_base_sha": "176f43cb08d15fded7011f2872de1a69eefff30a",
+    "docs_base_sha": "0b98c3d19125d5f68e7dacdf30d29a70995aa2f1",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,20 +94,20 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 513,
+      "frames": 938,
       "checkpoints": [
         "run",
         "inbox",
         "request",
         "done"
       ],
-      "recorded_seconds": 18.35
+      "recorded_seconds": 25.14
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.13.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/approve-a-change-request/v202612210845/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/approve-a-change-request/v202612231412/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }

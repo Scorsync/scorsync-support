@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "[data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important;} [data-testid='meet-clock']{visibility:hidden !important;} .fi-no{display:none !important;} .sc-tooltip,[popover=hint]{display:none !important;}",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important;} [data-testid='meet-clock']{visibility:hidden !important;} .fi-no{display:none !important;} .sc-tooltip,[popover=hint]{display:none !important;} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn,.sc-btn--busy{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important} .sc-toast{display:none !important}",
   "setup": [
     {
       "goto": "{{state:panels[0].seat_urls.CH}}"
@@ -53,6 +53,10 @@
     },
     {
       "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
       "optional": true
     },
     {
