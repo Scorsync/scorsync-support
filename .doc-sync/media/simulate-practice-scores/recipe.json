@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host{display:none !important;content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no { padding-bottom: 150px !important; }",
+  "style": "#herd-ai-host{display:none !important;content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no { padding-bottom: 150px !important; } [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn,.sc-btn--busy{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -98,7 +98,7 @@
     },
     {
       "click": "role=navigation[name='Host mode'] >> role=link[name='Command Center']",
-      "zoom": 1,
+      "zoom": 1.2,
       "hold": 200
     },
     {
@@ -142,9 +142,13 @@
     },
     {
       "click": "role=button[name='Simulate']",
-      "caption": "Check for Simulating and the number of routines.",
-      "zoom": 1,
+      "zoom": 1.2,
       "hold": 100
+    },
+    {
+      "wait": "text=/Simulating \\d+/",
+      "caption": "Check for Simulating and the number of routines.",
+      "hold": 0
     },
     {
       "wait": "text=/Simulating \\d+/",
@@ -160,7 +164,7 @@
     "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
     "Simulating \\d+",
     "\\d+ (routines?|scores?)",
-    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([\u2013-]\\d{1,2})?",
+    "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([–-]\\d{1,2})?",
     "\\bToday\\b"
   ],
   "end_hold": 300
