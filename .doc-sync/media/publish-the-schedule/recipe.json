@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; } [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'] { display: none !important; } .fi-no, .fi-no-notification { display: none !important; }",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'], [data-testid='host-tour'], [data-checklist-offer], .fi-no, .fi-no-notification, .sc-toast, .sc-tooltip, [popover=hint], .sc-help-card { display: none !important; } [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn--busy{-webkit-text-fill-color:currentColor !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -22,61 +22,69 @@
       "goto": "/meet-control/run"
     },
     {
-      "click": "role=button[name='Not now']",
-      "optional": true
-    },
-    {
       "click": "role=button[name='Close checklist']",
       "optional": true
     },
     {
-      "pause": 300
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
+      "optional": true
+    },
+    {
+      "pause": 800
     }
   ],
   "steps": [
     {
       "hover": "role=link[name='Meet Builder' s]",
       "caption": "Select Meet Builder at the top.",
-      "zoom": 1.8,
-      "hold": 900,
+      "zoom": 1.3,
+      "hold": 1200,
       "checkpoint": "start"
     },
     {
       "click": "role=link[name='Meet Builder' s]",
-      "zoom": 1,
-      "hold": 600,
+      "zoom": 1.2,
+      "hold": 200,
       "checkpoint": "meet-builder"
     },
     {
       "click": "role=button[name^='Publish options']",
       "caption": "Select the lock button next to Start meet, then Publish schedule.",
-      "zoom": 1.6,
-      "hold": 2800,
+      "zoom": 1.4,
+      "hold": 2600,
       "checkpoint": "lock-menu"
     },
     {
       "click": "text=Publish schedule",
-      "zoom": 1,
-      "hold": 600,
-      "checkpoint": "confirm"
+      "zoom": 1.3,
+      "hold": 200
     },
     {
-      "hover": "role=dialog[name='Publish schedule?'] >> text=Still open",
+      "wait": "role=dialog[name='Publish schedule?'] >> text=Still open",
       "caption": "Check what locks, what stays open, and what to fix.",
-      "zoom": 1.25,
-      "hold": 3400
+      "zoom": 1.2,
+      "hold": 3700,
+      "checkpoint": "confirm"
     },
     {
       "click": "role=button[name='Yes, publish']",
       "caption": "Select Yes, publish.",
-      "zoom": 1,
-      "hold": 1100
+      "zoom": 1.2,
+      "hold": 100
     },
     {
       "wait": "role=region[name='Schedule'] >> role=status",
       "caption": "The bar says sessions and flights are locked. Athletes can still move.",
       "zoom": 1.4,
-      "hold": 4600,
+      "hold": 5200,
       "checkpoint": "locked"
     }
   ],
@@ -86,7 +94,9 @@
     "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
     "[A-Z][a-z]{2} \\d{1,2}\\b",
     "\\d+ (seconds?|minutes?|hours?) ago",
-    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),",
+    "\\b(Up next|Not started|On deck|In progress)\\b",
+    "\\d+ routines? left"
   ],
   "end_hold": 300
 }
