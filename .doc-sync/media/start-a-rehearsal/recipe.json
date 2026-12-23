@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host, .fi-no, .fi-no-notification { display: none !important; }",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no, .fi-no-notification, .sc-toast, [data-testid='host-tour'], [data-checklist-offer], .sc-tooltip, [popover=hint] { display: none !important; } [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn--busy{-webkit-text-fill-color:currentColor !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -19,7 +19,7 @@
       "click": "role=button[name='Scorsync Demo Invitational' s]"
     },
     {
-      "goto": "/meet-control/build-readiness"
+      "goto": "/meet-control/run"
     },
     {
       "click": "role=button[name='Close checklist']",
@@ -30,10 +30,11 @@
       "optional": true
     },
     {
-      "click": "role=link[name='Command Center']"
+      "click": "role=button[name='Got it']",
+      "optional": true
     },
     {
-      "click": "role=button[name='Got it']",
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
       "optional": true
     },
     {
@@ -42,40 +43,38 @@
   ],
   "steps": [
     {
-      "pause": 1500,
+      "pause": 1000,
       "checkpoint": "command-center"
     },
     {
-      "click": "role=link[name='Start check']",
-      "hold": 700,
+      "click": "role=navigation[name='Command Center'] >> role=link[name='Start check']",
+      "zoom": 1.3,
+      "hold": 300,
       "checkpoint": "ready-to-start"
     },
     {
       "click": "role=button[name='Start rehearsal']",
       "zoom": 1.3,
-      "hold": 800,
+      "hold": 500,
       "checkpoint": "confirm"
     },
     {
       "click": "role=button[name='Start rehearsal']",
-      "hold": 800,
+      "zoom": 1.25,
+      "hold": 200,
       "checkpoint": "rehearsing"
     },
     {
       "click": "role=switch[name='Simulate judges']",
       "zoom": 1.3,
-      "hold": 900,
+      "hold": 600,
       "checkpoint": "simulate-on"
     },
     {
-      "hover": "text=practice scores only",
-      "zoom": 1.4,
-      "hold": 300,
+      "hover": "[data-testid='rehearsal-banner'] svg >> nth=0",
+      "zoom": 1.3,
+      "hold": 1500,
       "checkpoint": "rehearsal-bar"
-    },
-    {
-      "hover": "role=heading[name='Ready to start?']",
-      "hold": 200
     }
   ],
   "mask": [],
@@ -84,11 +83,12 @@
     "\\b\\d{4,8}\\b",
     "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
     "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
-    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
     "\\d+ devices? connected",
     "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{1,2}([–-]\\d{1,2})?",
     "Day \\d+ of \\d+",
-    "\\bToday\\b"
+    "\\bToday\\b",
+    "Up next|Not started"
   ],
-  "end_hold": 2000
+  "end_hold": 800
 }
