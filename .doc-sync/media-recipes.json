@@ -847,7 +847,7 @@
     "src/content/docs/host/images/getting-started-cohost-manage.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/index.mdx",
-      "description": "Meet Builder selected at the top, Settings in the list on the left, and the Settings list: Meet info … Co-hosts, Reset or delete",
+      "description": "Meet Builder Settings list (Meet info open), with Digital cards and Coach requests",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run",
@@ -867,7 +867,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     },
     "src/content/docs/host/images/getting-started-cohost-meet-setup.png": {
       "type": "screenshot",
@@ -1078,7 +1078,7 @@
         "width": 1280,
         "height": 300
       },
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     },
     "src/content/docs/host/before-meet-day/images/lock-the-schedule-unlock-confirm.png": {
       "type": "screenshot",
@@ -1334,7 +1334,7 @@
         "screenshot element=[data-testid=inbox-panel]"
       ],
       "crop": null,
-      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-drawer.png": {
       "type": "screenshot",
@@ -2159,7 +2159,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     },
     "src/content/docs/host/before-meet-day/images/rehearse-awards-locked.png": {
       "type": "screenshot",
@@ -2393,7 +2393,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     },
     "src/content/docs/offline-host/images/check-your-network-organization-tools.png": {
       "type": "screenshot",
@@ -2853,7 +2853,7 @@
         "width": 1216,
         "height": 710
       },
-      "last_updated_commit": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a"
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     },
     "src/content/docs/host/meet-day-changes/images/add-a-late-entry-placed.png": {
       "type": "screenshot",
@@ -3324,6 +3324,58 @@
         "height": 196
       },
       "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-award-all-divisions.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Schedule toolbar in Simple mode with Award all divisions next to + Add session",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "wait role=button[name='Award all divisions']",
+        "wait networkidle",
+        "screenshot element=[data-test=board-toolbar]"
+      ],
+      "crop": null,
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
+    },
+    "src/content/docs/host/meet-day-changes/images/approve-requests-coach-settings.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
+      "description": "Meet Builder Settings with Coach requests selected (demo meet not connected, so Connect shows)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "click role=link[name='Settings']",
+        "click role=link[name='Coach requests']",
+        "wait text=Coaches send start list changes from scorsync.com",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
     }
   }
 }
