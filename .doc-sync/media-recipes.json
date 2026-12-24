@@ -1199,7 +1199,7 @@
         "width": 1280,
         "height": 610
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     },
     "src/content/docs/host/before-meet-day/images/rehearse-simulate-switch.png": {
       "type": "screenshot",
@@ -1231,7 +1231,7 @@
         "width": 1280,
         "height": 590
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     },
     "src/content/docs/host/before-meet-day/images/rehearse-simulate-scores.png": {
       "type": "screenshot",
@@ -1269,7 +1269,7 @@
         "width": 1280,
         "height": 250
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     },
     "src/content/docs/host/before-meet-day/images/rehearse-end-confirm.png": {
       "type": "screenshot",
@@ -1307,7 +1307,7 @@
         "width": 1280,
         "height": 250
       },
-      "last_updated_commit": "f488e46e05723cbd01bdb341d42eb2a132c0b41e"
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-inbox.png": {
       "type": "screenshot",
@@ -2104,7 +2104,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-add-judge.png": {
       "type": "screenshot",
@@ -2184,7 +2184,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     },
     "src/content/docs/host/meet-day-changes/images/add-a-late-entry-same-name.png": {
       "type": "screenshot",
@@ -3376,6 +3376,381 @@
       ],
       "crop": null,
       "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
+    },
+    "src/content/docs/host/before-meet-day/images/scoring-settings-page.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/scoring-settings.mdx",
+      "description": "Scoring page before the method is confirmed: aggregation, granularity, entry choice, the switches and Scoring exceptions",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/settings/scoring",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-help-card{display:none !important}</style>')",
+        "wait role=button[name='Confirm scoring method']",
+        "wait text=Require salute",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/before-meet-day/images/scoring-settings-entered.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/scoring-settings.mdx",
+      "description": "Scoring page with Data entry chosen under How will scores be entered?",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/settings/scoring",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-help-card{display:none !important}</style>')",
+        "wait role=button[name='Confirm scoring method']",
+        "click text=Data entry >> visible=true",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/before-meet-day/images/scoring-settings-exceptions.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/scoring-settings.mdx",
+      "description": "Scoring exceptions grid open with the Level 5 Trampoline cell selected",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/settings/scoring",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-help-card{display:none !important}</style>')",
+        "wait role=button[name='Confirm scoring method']",
+        "click role=button[name='Set exceptions']",
+        "click role=button[name='Level 5 Trampoline: Average']",
+        "wait text=Level 5 Trampoline ·",
+        "eval window.scrollTo(0, document.documentElement.scrollHeight)",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/before-meet-day/images/scoring-settings-confirmed.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/scoring-settings.mdx",
+      "description": "Green Scoring method confirmed box after Confirm scoring method",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/settings/scoring",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer],.sc-help-card{display:none !important}</style>')",
+        "wait role=button[name='Confirm scoring method']",
+        "click role=button[name='Confirm scoring method']",
+        "wait text=Scoring method confirmed",
+        "eval window.scrollTo(0,0)",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-pair-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Meet Builder synchro pair panel: Scratch Ethan Diaz & Aiden Anderson? with Scratch pair",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build (the seed has no synchro pairs: the steps add Ethan Diaz & Aiden Anderson first)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder?view=synchro",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "wait networkidle",
+        "click role=button[name='Add pair']",
+        "wait networkidle",
+        "click text=Aiden Anderson >> visible=true",
+        "wait networkidle",
+        "click text=Ethan Diaz >> visible=true",
+        "wait networkidle",
+        "select select:has(option:text-is(\"Level 8\")) >> visible=true label=Level 8",
+        "click role=button[name='Add pair'] >> nth=-1",
+        "wait networkidle",
+        "clickif text=Aiden Anderson >> visible=true",
+        "wait networkidle",
+        "click role=button[name='Scratch']",
+        "wait role=button[name='Scratch pair']",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-pair-scratched.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Synchro pair panel after the scratch: Scratched chip and Undo scratch",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build (the seed has no synchro pairs: the steps add Ethan Diaz & Aiden Anderson first)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder?view=synchro",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "wait networkidle",
+        "click role=button[name='Add pair']",
+        "wait networkidle",
+        "click text=Aiden Anderson >> visible=true",
+        "wait networkidle",
+        "click text=Ethan Diaz >> visible=true",
+        "wait networkidle",
+        "select select:has(option:text-is(\"Level 8\")) >> visible=true label=Level 8",
+        "click role=button[name='Add pair'] >> nth=-1",
+        "wait networkidle",
+        "clickif text=Aiden Anderson >> visible=true",
+        "wait networkidle",
+        "click role=button[name='Scratch']",
+        "click role=button[name='Scratch pair']",
+        "wait role=button[name='Undo scratch']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/meet-day-changes/images/scratch-an-athlete-pair-drawer.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+      "description": "Command Center confirm sheet: Scratch Ethan Diaz & Aiden Anderson from Synchro, reason No-show, Scratch pair",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run (the seed has no synchro pairs: the steps add Ethan Diaz & Aiden Anderson in Meet Builder first)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder?view=synchro",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "wait networkidle",
+        "click role=button[name='Add pair']",
+        "wait networkidle",
+        "click text=Aiden Anderson >> visible=true",
+        "wait networkidle",
+        "click text=Ethan Diaz >> visible=true",
+        "wait networkidle",
+        "select select:has(option:text-is(\"Level 8\")) >> visible=true label=Level 8",
+        "click role=button[name='Add pair'] >> nth=-1",
+        "wait networkidle",
+        "goto /meet-control/run",
+        "clickif role=button[name='Not now']",
+        "click role=combobox[name='Search athletes, gyms, judges'] >> visible=true",
+        "fill role=combobox[name='Search athletes, gyms, judges'] >> visible=true value=Ethan Diaz",
+        "wait networkidle",
+        "click text=Riverside Bouncers · TRA L8, SY",
+        "click role=button[name='Meet-day changes']",
+        "wait text=Whole athlete",
+        "wait networkidle",
+        "click role=button[name^='Scratch synchro pair']",
+        "wait role=button[name='Scratch pair']",
+        "click role=button[name='No-show']",
+        "wait networkidle",
+        "screenshot element=[data-test=confirm-sheet] >> visible=true"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/judges/chair/images/chair-salute-waiting.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/chair/index.mdx",
+      "description": "Require salute on: Eli Irwin, Waiting for salute, Missed start and the large Start pad",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then php artisan tinker --execute '\\App\\Models\\Meet::query()->update([\"require_salute\"=>true]);' (Require salute on)",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[type=email] value=s1.tum.ch@demo-panel.scorsync.com",
+        "fill input[type=password] value=testing",
+        "press Enter",
+        "wait networkidle",
+        "click role=link[name^='Open Flight M']",
+        "wait networkidle",
+        "click role=button[name^='Pass 1 for Eli Irwin']",
+        "wait networkidle",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-tour-offer]{display:none !important}</style>')",
+        "wait role=button[name='Start']",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/judges/chair/images/chair-salute-running.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/chair/index.mdx",
+      "description": "After Start: the pad reads Stop with the running time",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then php artisan tinker --execute '\\App\\Models\\Meet::query()->update([\"require_salute\"=>true]);' (Require salute on)",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[type=email] value=s1.tum.ch@demo-panel.scorsync.com",
+        "fill input[type=password] value=testing",
+        "press Enter",
+        "wait networkidle",
+        "click role=link[name^='Open Flight M']",
+        "wait networkidle",
+        "click role=button[name^='Pass 1 for Eli Irwin']",
+        "wait networkidle",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-tour-offer]{display:none !important}</style>')",
+        "click role=button[name='Start']",
+        "wait role=button[name^='Stop']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/judges/chair/images/chair-salute-stopped.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/chair/index.mdx",
+      "description": "After Stop: the scoring screen with the stopped time and Resume",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then php artisan tinker --execute '\\App\\Models\\Meet::query()->update([\"require_salute\"=>true]);' (Require salute on)",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[type=email] value=s1.tum.ch@demo-panel.scorsync.com",
+        "fill input[type=password] value=testing",
+        "press Enter",
+        "wait networkidle",
+        "click role=link[name^='Open Flight M']",
+        "wait networkidle",
+        "click role=button[name^='Pass 1 for Eli Irwin']",
+        "wait networkidle",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-tour-offer]{display:none !important}</style>')",
+        "click role=button[name='Start']",
+        "wait role=button[name^='Stop']",
+        "click role=button[name^='Stop']",
+        "wait role=button[name='Resume']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/start-here/images/what-families-see-cloud-results-link.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/start-here/what-families-see.mdx",
+      "description": "Signed-out visitor on a Scorsync Cloud results link: Follow results on scorsync.com, Go to scorsync.com, and the staff Log in card",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run (any seed; SCORSYNC_DEPLOYMENT=cloud)",
+        "login_role": null,
+        "viewport": "390x515",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /results",
+        "wait text=Follow results on scorsync.com",
+        "eval document.getElementById('herd-ai-host')?.remove()",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/judges/chair/images/chair-salute-missed.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/chair/index.mdx",
+      "description": "After Missed start: the Missed chip, No time and Undo above the scoring screen",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then php artisan tinker --execute '\\App\\Models\\Meet::query()->update([\"require_salute\"=>true]);' (Require salute on)",
+        "login_role": null,
+        "viewport": "1180x820",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /login",
+        "fill input[type=email] value=s1.tum.ch@demo-panel.scorsync.com",
+        "fill input[type=password] value=testing",
+        "press Enter",
+        "wait networkidle",
+        "click role=link[name^='Open Flight M']",
+        "wait networkidle",
+        "click role=button[name^='Pass 1 for Eli Irwin']",
+        "wait networkidle",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,.sc-toast,[data-testid=host-tour],[data-tour-offer]{display:none !important}</style>')",
+        "wait role=button[name='Start']",
+        "click role=button[name='Missed start']",
+        "wait role=button[name='Undo']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     }
   }
 }

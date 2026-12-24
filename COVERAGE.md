@@ -28,9 +28,9 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/before-meet-day/set-up-venue-tvs/` | Show scores on the venue TVs | Host | New (venue TV displays, PR #3516) | 6 | yes | 1 |
 | `/host/before-meet-day/invite-a-co-host/` | Invite a co-host | Host | 54 | 3 | yes | 0 |
 | `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 6 | yes | 0 |
-| `/host/before-meet-day/scoring-settings/` | Set how the meet is scored | Host | New (Settings › Scoring; ties 66) | 4 | partly | 1 |
+| `/host/before-meet-day/scoring-settings/` | Set how the meet is scored | Host | New (Settings › Scoring; ties 66) | 4 | partly | 4 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
-| `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 5 | partly | 1 |
+| `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 8 | partly | 1 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 6 | yes | 0 |
 | `/host/meet-day-changes/change-level-or-flight/` | Change an athlete's level or flight | Host | 83 | 3 | yes | 1 |
 | `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 12 | partly | 2 |
@@ -66,7 +66,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/judges/check-your-paper/` | Check your paper after the flight | Judges | 101 | 2 | yes | 0 |
 | `/judges/print-meet-documents/` | Print meet documents | Judges | 51 | 3 | yes | 0 |
 | `/judges/ask-about-rules-and-schedule/` | Ask about the rules or your schedule | Judges, chair | — (new: SCO-3348) | 2 | yes | 1 |
-| `/judges/chair/` | Getting started as the chair | Chair | 62, 90, 94 | 3 | yes | 0 |
+| `/judges/chair/` | Getting started as the chair | Chair | 62, 90, 94 | 7 | partly | 1 |
 | `/judges/chair/sign-in-your-panel/` | Sign in your panel | Chair | 62 | 5 | yes | 0 |
 | `/judges/chair/reorder-dns-reinstate/` | Reorder, mark DNS or reinstate an athlete | Chair | 96 | 6 | yes | 0 |
 | `/judges/chair/move-on-missing-judge/` | Move on when a judge hasn't submitted | Chair | 94 | 2 | yes | 0 |
