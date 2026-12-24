@@ -9,7 +9,7 @@
   "scale": 2,
   "setup": [
     {
-      "goto": "{{state:panels[0].seat_urls.CH}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
     },
     {
       "click": "role=button[name='Go Now']",
@@ -22,7 +22,7 @@
       "wait": "text=Judge scores"
     },
     {
-      "goto": "{{state:panels[0].seat_urls.E1}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/E1"
     },
     {
       "click": "role=button[name='Go Now']"
@@ -67,7 +67,7 @@
       "wait": "role=button[name='Revise score']"
     },
     {
-      "goto": "{{state:panels[0].seat_urls.E2}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/E2"
     },
     {
       "click": "role=button[name='Go Now']"
@@ -112,7 +112,7 @@
       "wait": "role=button[name='Revise score']"
     },
     {
-      "goto": "{{state:panels[0].seat_urls.HD}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/HD"
     },
     {
       "click": "role=button[name='Go Now']"
@@ -157,7 +157,7 @@
       "wait": "role=button[name='Revise score']"
     },
     {
-      "goto": "{{state:panels[0].seat_urls.TF}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/TF"
     },
     {
       "click": "role=button[name='Go Now']"
@@ -176,7 +176,7 @@
       "wait": "role=button[name='Revise score']"
     },
     {
-      "goto": "{{state:panels[0].seat_urls.DD}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/DD"
     },
     {
       "click": "role=button[name='Go Now']"
@@ -200,7 +200,7 @@
       "wait": "role=button[name='Revise score']"
     },
     {
-      "goto": "{{state:panels[0].seat_urls.CH}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
     },
     {
       "click": "role=button[name='Go Now']",
@@ -224,19 +224,19 @@
     {
       "click": "role=link[name^='Open Flight']",
       "zoom": 1.2,
-      "hold": 100
+      "hold": 0
     },
     {
-      "wait": "role=heading[level=1][name^='Flight']",
-      "zoom": 1,
-      "hold": 200,
+      "wait": "role=complementary >> text=Panel >> nth=0",
+      "caption": "Check the Panel list: every judge on your panel is there.",
+      "zoom": 1.3,
+      "hold": 0,
       "checkpoint": "flight"
     },
     {
       "hover": "role=complementary >> text=Panel >> nth=0",
-      "caption": "Check the Panel list: every judge on your panel is there.",
       "zoom": 1.3,
-      "hold": 3600
+      "hold": 3200
     },
     {
       "hover": "text=On deck",
@@ -246,31 +246,31 @@
     },
     {
       "hover": "role=row[selected] >> role=button[name^='Pass 1']",
-      "caption": "Select P1 next to the athlete. The judges' tablets move to scoring.",
+      "caption": "Select P1 next to the athlete.",
       "zoom": 1.3,
-      "hold": 3300
+      "hold": 1500
     },
     {
       "click": "role=row[selected] >> role=button[name^='Pass 1']",
       "zoom": 1.2,
-      "hold": 100
+      "hold": 0
     },
     {
       "wait": "text=Judge scores",
-      "caption": "Each card shows Submitted when that judge's mark arrives.",
+      "caption": "Each judge's card shows Submitted when the mark is in.",
       "zoom": 1.4,
       "hold": 3900,
       "checkpoint": "command-center"
     },
     {
       "hover": "text=Running score",
-      "caption": "The running score adds each mark as it arrives.",
+      "caption": "The running score adds up the marks.",
       "zoom": 1.4,
-      "hold": 3300,
+      "hold": 2600,
       "checkpoint": "running-score"
     },
     {
-      "eval": "document.head.insertAdjacentHTML('beforeend', '<style id=\"lift-bar\">[data-testid=command-bar]{padding-bottom:110px !important}</style>')"
+      "eval": "document.head.insertAdjacentHTML('beforeend', '<style id=\"lift-bar\">[data-testid=command-bar]{padding-bottom:150px !important}</style>')"
     },
     {
       "hover": "role=button[name='Confirm & next athlete']",
@@ -281,10 +281,7 @@
     {
       "click": "role=button[name='Confirm & next athlete']",
       "zoom": 1.2,
-      "hold": 100
-    },
-    {
-      "eval": "document.getElementById('lift-bar')?.remove()"
+      "hold": 0
     },
     {
       "wait": "role=button[name='Enter mark for E1']",
@@ -292,6 +289,9 @@
       "zoom": 1.4,
       "hold": 100,
       "checkpoint": "next-athlete"
+    },
+    {
+      "eval": "document.getElementById('lift-bar')?.remove()"
     },
     {
       "hover": "text=Judge scores",
@@ -314,5 +314,5 @@
     "Waiting on [A-Z]+"
   ],
   "end_hold": 400,
-  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important}"
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}"
 }
