@@ -34,6 +34,14 @@
     {
       "click": "role=link[name='Sign in someone']",
       "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=searchbox[name='Judge name, seat code or station']",
+      "hold": 0
+    },
+    {
+      "waitHidden": ".sc-skeleton >> nth=0",
       "hold": 150,
       "checkpoint": "desk"
     },
@@ -54,7 +62,7 @@
       "zoom": 1.3
     }
   ],
-  "style": "[data-testid=sign-in-code] { filter: blur(18px); } [data-testid=sign-in-code-qr] svg { filter: blur(14px); } #herd-ai-host { display: none !important; } .sc-toast, .fi-no, [data-testid='host-tour'], [data-checklist-offer], .sc-tooltip, [popover=hint] { display: none !important; }",
+  "style": "#herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}.sc-toast, .fi-no, [data-testid='host-tour'], [data-checklist-offer], .sc-tooltip, [popover=hint] { display: none !important; }",
   "mask": [
     "[data-testid=sign-in-code]",
     "text=/\\d+ devices? connected/",
