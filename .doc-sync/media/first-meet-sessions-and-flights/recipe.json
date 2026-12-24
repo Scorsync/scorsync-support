@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host { display: none !important; } [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'] { display: none !important; } .fi-no, .fi-no-notification { display: none !important; } .sc-tooltip, [popover='hint'] { display: none !important; }",
+  "style": "#herd-ai-host { display: none !important; } [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'] { display: none !important; } .fi-no, .fi-no-notification { display: none !important; } .sc-tooltip, [popover='hint'] { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -91,19 +91,14 @@
     {
       "click": "role=button[name='Auto-assign athletes to session'] >> nth=-1",
       "zoom": 1.2,
-      "hold": 150
-    },
-    {
-      "wait": "role=button[name^='By division']",
-      "caption": "Choose By division.",
-      "zoom": 1.25,
-      "hold": 300,
-      "checkpoint": "squads"
+      "hold": 0
     },
     {
       "click": "role=button[name^='By division']",
+      "caption": "Pick By division.",
       "zoom": 1.2,
-      "hold": 100
+      "hold": 200,
+      "checkpoint": "squads"
     },
     {
       "waitHidden": "text=How should squads rotate?",
