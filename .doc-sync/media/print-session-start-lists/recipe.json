@@ -29,7 +29,7 @@
       "click": "role=button[name='Reports']"
     },
     {
-      "click": "text=All printouts\u2026"
+      "click": "text=All printouts…"
     },
     {
       "wait": "role=dialog >> role=link[name='Start lists']"
@@ -45,18 +45,19 @@
       "checkpoint": "print-menu"
     },
     {
-      "hover": "role=dialog >> role=link[name='Start lists']",
+      "hover": "role=dialog >> role=heading[name='By session']",
       "zoom": 1.2,
       "hold": 900,
       "checkpoint": "by-session"
     },
     {
       "click": "role=dialog >> role=link[name='Start lists']",
-      "zoom": 1,
-      "hold": 200
+      "zoom": 1.1,
+      "hold": 0
     },
     {
-      "pause": 1900
+      "pause": 1900,
+      "checkpoint": "pdf"
     }
   ],
   "mask": [],
@@ -65,7 +66,7 @@
     "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
     "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?",
     "(SUN|MON|TUE|WED|THU|FRI|SAT) (JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) \\d{1,2}",
-    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?(, \\d{4})?",
+    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?(, \\d{4})?",
     "\\d+ (seconds?|minutes?|hours?) ago",
     "Next up"
   ],
