@@ -29,7 +29,7 @@ Rules statements on this page. Not yet signed off.
 
 3. Select **Scoring**.
 
-   ![Meet Builder's Scoring page: "Check the scoring method, then Confirm." at the top, then E-score aggregation, E-score granularity, "How will scores be entered?", four switches and Scoring exceptions](./images/scoring-settings-page.png)
+   ![Meet Builder's Scoring page: "Check the scoring method, then Confirm." at the top, then E-score aggregation, E-score granularity, "How will scores be entered?", seven switches and Scoring exceptions](./images/scoring-settings-page.png)
 
 </Steps>
 
@@ -109,11 +109,50 @@ Each Code of Points has a "Tie Breaking System" for qualification. "If there is 
 **Source:** USA Gymnastics, *Development Program Code of Points: Trampoline* (2025–2029), Section 4, Rule 12, page 28. Tumbling: Rule 5. Double Mini: Rule 9. *HUGS Code of Points*, Rule 7.6.1, page 3.
 :::
 
+## Break Elite ties in prelims
+
+**Break Elite ties in prelims** sets whether Scorsync applies the U.S. Elite Code's tie-break steps in Elite qualification.
+
+- **On** (the usual setting on a new meet): Scorsync breaks Elite qualification ties by Rule 6 of the U.S. Elite Code. Athletes who are still tied after every step share the place. If they tie for the last place in the final, all of them advance.
+- **Off**: tied athletes share the place, and all athletes tied for the last place in the final advance.
+
+Elite finals always break ties. An older meet keeps the switch off until you turn it on.
+
+Turning the switch on re-ranks the meet, but it doesn't pick the finalists again. Change it before the final is built. The switch is locked once results are official.
+
+:::rule[What the rulebook says]
+In trampoline qualification, Senior and Intermediate Elite ties break first on the higher sum of the 2 routines, then on the higher T, H and D score. "SR & IE – for tie breakers 2 – 4, use the counting routine." "YE & JR – for tie breakers 2 – 4, apply on the second routine." "If there is still a tie, the tie will not be broken."
+
+**Source:** USA Gymnastics, *U.S. Elite T&T Special Requirements, Code of Points 2025–2029* (August 24, 2026), Rule 6, PDF pages 8–9. Synchro: the SYN rows of the same table.
+:::
+
+:::review
+The Elite tie-break switch comes from scorsync PR #3906. Check the rule text against the Elite Code before this ships.
+:::
+
 ## Show all chair calls to judges
 
 Judges always see the chair's calls that change their own score.
 
 Turn on **Show all chair calls to judges** to also show every chair action on each judge's screen.
+
+## Require salute
+
+Turn on **Require salute** to make the chair start each routine on the chair's tablet.
+
+With it on, the chair's tablet shows a large **Start** button and **Missed start** for each athlete. The chair selects **Start** when the athlete salutes, and **Stop** when the routine ends. Scoring opens after that. With it off (the usual setting), the chair's screen doesn't change. See [Start each routine on the salute](/judges/chair/#start-each-routine-on-the-salute).
+
+:::review
+Require salute comes from scorsync PRs #3816 and #3863 (Dec 2026). The chair's side was walked on the demo meet. Check it against the rulebook's salute rule before this ships.
+:::
+
+## Record video
+
+**Record video** records a short clip of each routine from a camera at each station. The switch is grey until the meet is connected to scorsync.com. Select **Connect** beside it to connect the meet.
+
+:::review
+Record video comes from scorsync PR #3860 (Dec 2026). Clips need scorsync.com to deploy its side first. Check camera pairing and clips on a connected meet before this ships.
+:::
 
 ## Mobility levels
 
