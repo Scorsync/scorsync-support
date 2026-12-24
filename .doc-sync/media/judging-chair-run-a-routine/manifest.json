@@ -2,6 +2,59 @@
   "slug": "judging-chair-run-a-routine",
   "history": [
     {
+      "version": "v202612211330",
+      "reason": "reshoot: quality 8/20: follow page steps, show Submitted marks, end on next athlete, cues <=15 cps",
+      "recorded_at": "2026-12-21T13:33:37Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612211330/judging-chair-run-a-routine.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612211330/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612211330/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 42.561,
+      "bytes": 2961184,
+      "sha256": "8c736ec3b47d5ac14b9c73241ce69ea845e3d2e4aabdfad73c5677102a4a5afd",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
+        "version": "v1.1.43",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+        "video": "support-judging-chair-run-a-routine",
+        "render": "2026-12-21T13-32-33-613Z-1194x834.mp4"
+      },
+      "docs_base_sha": "0901ac45798f81c68f8ae2ca542b6cc0cbdcd4e9",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 350,
+        "checkpoints": [
+          "dashboard",
+          "flight",
+          "command-center",
+          "running-score",
+          "next-athlete"
+        ],
+        "recorded_seconds": 40.81
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-chair-run-a-routine/v202612211330/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612091407",
       "reason": "new",
       "recorded_at": "2026-12-09T14:10:05Z",
@@ -115,33 +168,33 @@
   "page": "src/content/docs/judges/chair/index.mdx",
   "anchor": "## Steps",
   "current": {
-    "version": "v202612211330",
-    "reason": "reshoot: quality 8/20: follow page steps, show Submitted marks, end on next athlete, cues <=15 cps",
-    "recorded_at": "2026-12-21T13:33:37Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612211330/judging-chair-run-a-routine.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612211330/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612211330/captions.vtt",
+    "version": "v202612241018",
+    "reason": "reshoot: Warm-up timer drift; captions match screen (quality 12/20 c8)",
+    "recorded_at": "2026-12-24T10:21:08Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612241018/judging-chair-run-a-routine.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612241018/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-chair-run-a-routine/v202612241018/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 42.561,
-    "bytes": 2961184,
-    "sha256": "8c736ec3b47d5ac14b9c73241ce69ea845e3d2e4aabdfad73c5677102a4a5afd",
+    "seconds": 38.848,
+    "bytes": 2529001,
+    "sha256": "f327311c03e21e214a94204a2ba637e5216ee7b4d1ce3fdc1f20d8c97b41f758",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "824cd8ec11d03834357e8ba26b132b2a73e89283",
-      "version": "v1.1.43",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "3657d0212f073bb0210abd24df9ec3d09bbad736",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-judging-chair-run-a-routine",
-      "render": "2026-12-21T13-32-33-613Z-1194x834.mp4"
+      "render": "2026-12-24T10-20-08-602Z-1194x834.mp4"
     },
-    "docs_base_sha": "0901ac45798f81c68f8ae2ca542b6cc0cbdcd4e9",
+    "docs_base_sha": "bd4861b9be3653ec1e5c98a2ae40b805122667d9",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -150,7 +203,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 350,
+      "frames": 330,
       "checkpoints": [
         "dashboard",
         "flight",
@@ -158,13 +211,13 @@
         "running-score",
         "next-athlete"
       ],
-      "recorded_seconds": 40.81
+      "recorded_seconds": 37.11
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-chair-run-a-routine/v202612211330/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-chair-run-a-routine/v202612241018/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
