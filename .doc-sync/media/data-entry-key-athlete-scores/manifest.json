@@ -2,6 +2,62 @@
   "slug": "data-entry-key-athlete-scores",
   "history": [
     {
+      "version": "v202612130801",
+      "reason": "reshoot: quality c3=0 E1 zoom cut number pad; cue 15.9 cps",
+      "recorded_at": "2026-12-13T08:03:29Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612130801/data-entry-key-athlete-scores.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612130801/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612130801/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 36.792,
+      "bytes": 1434582,
+      "sha256": "352b48c0ed0631c11308e54955442693ed14a83ef65a11f32a3d1f3809ae1ced",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
+        "version": "v1.1.36",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+        "video": "support-data-entry-key-athlete-scores",
+        "render": "2026-12-13T08-02-36-296Z-1194x834.mp4"
+      },
+      "docs_base_sha": "9e9e4dd3ec7917e1762708b4b78b1e60a119e49e",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 201,
+        "checkpoints": [
+          "athlete",
+          "keypad",
+          "typed",
+          "e2",
+          "routine-2",
+          "keyed",
+          "totals",
+          "saved"
+        ],
+        "recorded_seconds": 35.02
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/data-entry-key-athlete-scores/v202612130801/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612120914",
       "reason": "new",
       "recorded_at": "2026-12-12T09:17:11Z",
@@ -63,33 +119,33 @@
   "page": "src/content/docs/scoring-table/key-scores.mdx",
   "anchor": "## Key an athlete's scores",
   "current": {
-    "version": "v202612130801",
-    "reason": "reshoot: quality c3=0 E1 zoom cut number pad; cue 15.9 cps",
-    "recorded_at": "2026-12-13T08:03:29Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612130801/data-entry-key-athlete-scores.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612130801/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612130801/captions.vtt",
+    "version": "v202612241413",
+    "reason": "reshoot: audit big, login used a non-example.com email; framing and cue fixes",
+    "recorded_at": "2026-12-24T14:16:29Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612241413/data-entry-key-athlete-scores.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612241413/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-key-athlete-scores/v202612241413/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 36.792,
-    "bytes": 1434582,
-    "sha256": "352b48c0ed0631c11308e54955442693ed14a83ef65a11f32a3d1f3809ae1ced",
+    "seconds": 40.146,
+    "bytes": 1197851,
+    "sha256": "72b9e82069f46187c8d1dd0d0e02859105331bc1f06e1201747e77ce6120f095",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "09af8356cc086f53b1f3a18c64e03d232761d388",
-      "version": "v1.1.36",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "edeaf99925f4056a0ad0591219761bf78a3af8ae",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-data-entry-key-athlete-scores",
-      "render": "2026-12-13T08-02-36-296Z-1194x834.mp4"
+      "render": "2026-12-24T14-15-42-019Z-1194x834.mp4"
     },
-    "docs_base_sha": "9e9e4dd3ec7917e1762708b4b78b1e60a119e49e",
+    "docs_base_sha": "2ba16140e2f0b237c72a2f378d205b8dba24cb44",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -98,7 +154,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 201,
+      "frames": 218,
       "checkpoints": [
         "athlete",
         "keypad",
@@ -109,13 +165,13 @@
         "totals",
         "saved"
       ],
-      "recorded_seconds": 35.02
+      "recorded_seconds": 38.39
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/data-entry-key-athlete-scores/v202612130801/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/data-entry-key-athlete-scores/v202612241413/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
