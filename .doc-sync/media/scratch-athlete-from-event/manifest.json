@@ -2,6 +2,60 @@
   "slug": "scratch-athlete-from-event",
   "history": [
     {
+      "version": "v202612221428",
+      "reason": "reshoot: Warm-up timers card and Finalize rail item moved the run screen; phone-test zooms",
+      "recorded_at": "2026-12-22T14:30:11Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-athlete-from-event/v202612221428/scratch-athlete-from-event.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-athlete-from-event/v202612221428/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 19.101,
+      "bytes": 1227771,
+      "sha256": "403b8fb331fe14c0915413323193de0f8de06be775f1bf41d3a45d0d7048da12",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+        "version": "v1.1.45",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+        "video": "support-scratch-athlete-from-event",
+        "render": "2026-12-22T14-29-38-685Z-1280x800.mp4"
+      },
+      "docs_base_sha": "228b2a3822a030ce5700c813bc1fa3b1854301ff",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 442,
+        "checkpoints": [
+          "run-screen",
+          "search-open",
+          "athlete-page",
+          "changes-drawer",
+          "scratch-sheet",
+          "scratched"
+        ],
+        "recorded_seconds": 19.54
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/scratch-athlete-from-event/v202612221428/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612201321",
       "reason": "drift: scratch reason label is now 'Reason (for the log)'",
       "recorded_at": "2026-12-20T13:23:28Z",
@@ -331,33 +385,33 @@
   "page": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
   "anchor": "## Scratch from one event",
   "current": {
-    "version": "v202612221428",
-    "reason": "reshoot: Warm-up timers card and Finalize rail item moved the run screen; phone-test zooms",
-    "recorded_at": "2026-12-22T14:30:11Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-athlete-from-event/v202612221428/scratch-athlete-from-event.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-athlete-from-event/v202612221428/poster.jpg",
+    "version": "v202612241330",
+    "reason": "drift: header Help button and panel-switch icon",
+    "recorded_at": "2026-12-24T13:33:06Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-athlete-from-event/v202612241330/scratch-athlete-from-event.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-athlete-from-event/v202612241330/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 19.101,
-    "bytes": 1227771,
-    "sha256": "403b8fb331fe14c0915413323193de0f8de06be775f1bf41d3a45d0d7048da12",
+    "seconds": 22.488,
+    "bytes": 1167875,
+    "sha256": "0a9bd389c15a7806449238ee02355551f6e5284379e1fe20eb2096d0a208c78c",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
-      "version": "v1.1.45",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-scratch-athlete-from-event",
-      "render": "2026-12-22T14-29-38-685Z-1280x800.mp4"
+      "render": "2026-12-24T13-32-31-740Z-1280x800.mp4"
     },
-    "docs_base_sha": "228b2a3822a030ce5700c813bc1fa3b1854301ff",
+    "docs_base_sha": "e8df519ba0d42c523e16b574d4f114e9483bea27",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -366,7 +420,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 442,
+      "frames": 2033,
       "checkpoints": [
         "run-screen",
         "search-open",
@@ -375,13 +429,13 @@
         "scratch-sheet",
         "scratched"
       ],
-      "recorded_seconds": 19.54
+      "recorded_seconds": 51.22
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/scratch-athlete-from-event/v202612221428/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/scratch-athlete-from-event/v202612241330/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
