@@ -39,7 +39,7 @@
   ],
   "steps": [
     {
-      "hover": "role=navigation[name='Board views']",
+      "hover": "[data-testid='run-view-tab-schedule'] > span:first-child",
       "zoom": 1.3,
       "hold": 500,
       "checkpoint": "start"
@@ -69,7 +69,7 @@
     {
       "click": "role=dialog[name='Panel and judges'] >> role=button[name='Close']",
       "zoom": 1.3,
-      "hold": 200
+      "hold": 0
     },
     {
       "hover": "role=link[name^='To-Do']",
