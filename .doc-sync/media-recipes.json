@@ -3751,6 +3751,143 @@
       ],
       "crop": null,
       "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/scoring-table/images/key-scores-open-data-entry.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/key-scores.mdx",
+      "description": "Data-entry Dashboard: Data Entry Open, Open data entry, flight Running 8 of 16",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev-login/data_entry",
+        "click text=Open data entry",
+        "4x: click role=button[name='Score Next'], key E1/E2/HD Routine 1 and E1/E2/DD/HD Routine 2, click Save & Next, back to the start list",
+        "goto /judge",
+        "screenshot clip=0,0,1194,545"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/scoring-table/images/key-scores-flights.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/key-scores.mdx",
+      "description": "Flights - Data Entry Session: one TRA flight, 4/8",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev-login/data_entry",
+        "click text=Open data entry",
+        "4x: click role=button[name='Score Next'], key E1/E2/HD Routine 1 and E1/E2/DD/HD Routine 2, click Save & Next, back to the start list",
+        "goto /judge/data-entry/flights/<session>",
+        "screenshot clip=0,0,1194,455"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/scoring-table/images/key-scores-start-list.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/key-scores.mdx",
+      "description": "Trampoline flight start list, 8/16 routines scored",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev-login/data_entry",
+        "click text=Open data entry",
+        "4x: click role=button[name='Score Next'], key E1/E2/HD Routine 1 and E1/E2/DD/HD Routine 2, click Save & Next, back to the start list",
+        "goto /judge",
+        "click text=Open data entry",
+        "screenshot clip=0,0,1194,834"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/scoring-table/images/key-scores-keypad.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/key-scores.mdx",
+      "description": "E1 · Routine 1 number pad showing 8.6",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev-login/data_entry",
+        "click text=Open data entry",
+        "4x: click role=button[name='Score Next'], key E1/E2/HD Routine 1 and E1/E2/DD/HD Routine 2, click Save & Next, back to the start list",
+        "click role=button[name='Score Next']",
+        "click role=button[name='E1 · Routine 1']",
+        "type 86",
+        "screenshot clip=region Routine 1 x/width, from 412 px above E1 to 24 px below it"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/scoring-table/images/key-scores-filled-in.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/key-scores.mdx",
+      "description": "Max Flynn: Routine 1 and Routine 2 keyed, Totals and Round Score",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev-login/data_entry",
+        "click text=Open data entry",
+        "4x: click role=button[name='Score Next'], key E1/E2/HD Routine 1 and E1/E2/DD/HD Routine 2, click Save & Next, back to the start list",
+        "key E1 8.6, E2 8.4, HD 9.5 (Routine 1); E1 8.5, E2 8.7, DD 6.8, HD 9.2 (Routine 2)",
+        "click h1",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/scoring-table/images/key-scores-saved.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/key-scores.mdx",
+      "description": "Next athlete Nell Moss with Scores saved successfully",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "data_entry",
+        "viewport": "1194x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev-login/data_entry",
+        "click text=Open data entry",
+        "4x: click role=button[name='Score Next'], key E1/E2/HD Routine 1 and E1/E2/DD/HD Routine 2, click Save & Next, back to the start list",
+        "click role=button[name=/^Save & Next/]",
+        "wait text=Scores saved successfully",
+        "screenshot clip=0,0,1194,360"
+      ],
+      "crop": null,
+      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
     }
   }
 }
