@@ -2,6 +2,61 @@
   "slug": "seat-judges-on-panels",
   "history": [
     {
+      "version": "v202612201306",
+      "reason": "drift: Judges panel cards are wider (full event names, Pick on the seat row); new Events filter chips",
+      "recorded_at": "2026-12-20T13:08:35Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612201306/seat-judges-on-panels.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612201306/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612201306/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 43.076,
+      "bytes": 1248686,
+      "sha256": "0472ffc0e7390aa5c32318f46ecf80fcfc45ccd603c2c2c4a7a89df4f335a440",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
+        "version": "v1.1.42",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+        "video": "support-seat-judges-on-panels",
+        "render": "2026-12-20T13-07-35-354Z-1280x800.mp4"
+      },
+      "docs_base_sha": "66ec020a7d0245d07478806bf032c5169a71b7dd",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 345,
+        "checkpoints": [
+          "builder",
+          "judges",
+          "session-tab",
+          "fill",
+          "pick-1",
+          "pick-9",
+          "seated"
+        ],
+        "recorded_seconds": 43.23
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/seat-judges-on-panels/v202612201306/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612121012",
       "reason": "new",
       "recorded_at": "2026-12-12T10:14:24Z",
@@ -62,33 +117,33 @@
   "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
   "anchor": "## Seat your judges",
   "current": {
-    "version": "v202612201306",
-    "reason": "drift: Judges panel cards are wider (full event names, Pick on the seat row); new Events filter chips",
-    "recorded_at": "2026-12-20T13:08:35Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612201306/seat-judges-on-panels.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612201306/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612201306/captions.vtt",
+    "version": "v202612241431",
+    "reason": "reshoot: audit header drift at 66c87139; seats in frame on picks",
+    "recorded_at": "2026-12-24T14:33:38Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612241431/seat-judges-on-panels.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612241431/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/seat-judges-on-panels/v202612241431/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 43.076,
-    "bytes": 1248686,
-    "sha256": "0472ffc0e7390aa5c32318f46ecf80fcfc45ccd603c2c2c4a7a89df4f335a440",
+    "seconds": 40.889,
+    "bytes": 2183218,
+    "sha256": "bc6bee5c41f9a85736f14ef3755e8febb6b72f9cb2cf9484f1230980144f0e0f",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "0887a0dbc1ddd0fcdf376f8eef6529c526b6952a",
-      "version": "v1.1.42",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "c837ac7d68af26a9d39a73c9b4819d88ce3c2185",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-seat-judges-on-panels",
-      "render": "2026-12-20T13-07-35-354Z-1280x800.mp4"
+      "render": "2026-12-24T14-32-36-111Z-1280x800.mp4"
     },
-    "docs_base_sha": "66ec020a7d0245d07478806bf032c5169a71b7dd",
+    "docs_base_sha": "2ba16140e2f0b237c72a2f378d205b8dba24cb44",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -97,7 +152,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 345,
+      "frames": 303,
       "checkpoints": [
         "builder",
         "judges",
@@ -107,13 +162,13 @@
         "pick-9",
         "seated"
       ],
-      "recorded_seconds": 43.23
+      "recorded_seconds": 38.89
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/seat-judges-on-panels/v202612201306/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/seat-judges-on-panels/v202612241431/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
