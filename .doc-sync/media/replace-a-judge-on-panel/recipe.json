@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important}",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -39,7 +39,7 @@
   ],
   "steps": [
     {
-      "hover": "role=navigation[name='Board views']",
+      "hover": "[data-testid='run-view-tab-schedule'] > span:first-child",
       "zoom": 1.3,
       "hold": 500,
       "checkpoint": "schedule"
@@ -96,7 +96,7 @@
     {
       "click": "role=button[name='Replace judge']",
       "zoom": 1.2,
-      "hold": 100
+      "hold": 0
     },
     {
       "wait": "role=region[name='Panel seats'] >> role=listitem >> nth=2 >> text=Tova Lindgren",
