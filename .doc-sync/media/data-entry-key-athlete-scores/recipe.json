@@ -9,18 +9,7 @@
   "scale": 2,
   "setup": [
     {
-      "goto": "/login"
-    },
-    {
-      "type": "role=textbox[name='Email address']",
-      "text": "dataentry@scorsync.com"
-    },
-    {
-      "type": "internal:label=\"Password or PIN\"s",
-      "text": "testing"
-    },
-    {
-      "click": "role=button[name='Log in' s]"
+      "goto": "/dev-login/data_entry"
     },
     {
       "wait": "text=Open data entry"
@@ -37,17 +26,17 @@
   ],
   "steps": [
     {
-      "hover": "role=heading[name='Ivo Reed']",
+      "hover": "role=heading[name='Ivo Reed'][level=2]",
       "caption": "Check the name and number match the paper sheet.",
       "zoom": 1.3,
-      "hold": 2600,
+      "hold": 3000,
       "checkpoint": "athlete"
     },
     {
       "click": "role=button[name='E1 · Routine 1']",
       "caption": "Select the E1 box. A number pad opens.",
-      "zoom": 1,
-      "hold": 1500,
+      "zoom": 1.2,
+      "hold": 1900,
       "checkpoint": "keypad"
     },
     {
@@ -63,14 +52,13 @@
     {
       "press": "Enter",
       "caption": "Press Enter to go to the next box.",
-      "zoom": 1,
       "hold": 1600,
       "checkpoint": "e2"
     },
     {
       "eval": "(async()=>{for(const k of [\"9\", \"0\", \"Enter\", \"9\", \"5\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}})()",
       "caption": "Type each mark, then press Enter.",
-      "hold": 1500
+      "hold": 1700
     },
     {
       "eval": "(async()=>{for(const k of [\"Enter\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}})()",
@@ -79,29 +67,39 @@
       "checkpoint": "routine-2"
     },
     {
-      "eval": "(async()=>{for(const k of [\"8\", \"8\", \"Enter\", \"8\", \"7\", \"Enter\", \"6\", \"8\", \"Enter\", \"9\", \"6\", \"Enter\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}await new Promise(r=>setTimeout(r,300));document.querySelector('h1').dispatchEvent(new MouseEvent('click',{bubbles:true}));})()",
+      "wait": "role=region[name='Routine 2']",
       "caption": "Key Routine 2 the same way.",
+      "zoom": 1.1,
+      "hold": 0
+    },
+    {
+      "eval": "(async()=>{for(const k of [\"8\", \"8\", \"Enter\", \"8\", \"7\", \"Enter\", \"6\", \"8\", \"Enter\", \"9\", \"6\"]){document.activeElement.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}));await new Promise(r=>setTimeout(r,k==='Enter'?350:200));}await new Promise(r=>setTimeout(r,300));document.querySelector('h1').dispatchEvent(new MouseEvent('click',{bubbles:true}));})()",
       "hold": 800,
       "checkpoint": "keyed"
     },
     {
-      "hover": "text=E Total >> nth=0",
+      "hover": "role=region[name='Routine 2'] >> text=E Total",
       "caption": "Check E Total and Total against the paper.",
-      "zoom": 1.3,
-      "hold": 2300,
+      "zoom": 1.1,
+      "hold": 2600,
       "checkpoint": "totals"
     },
     {
-      "click": "role=button[name^='Save & Next']",
+      "hover": "role=button[name^='Save & Next']",
       "caption": "Select Save & Next.",
-      "zoom": 1,
-      "hold": 600
+      "zoom": 1.3,
+      "hold": 700
+    },
+    {
+      "click": "role=button[name^='Save & Next']",
+      "zoom": 1.2,
+      "hold": 0
     },
     {
       "wait": "text=Scores saved successfully",
       "caption": "Check for Scores saved successfully. The next athlete opens.",
       "zoom": 1.3,
-      "hold": 2500,
+      "hold": 3200,
       "checkpoint": "saved"
     }
   ],
