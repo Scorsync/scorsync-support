@@ -2,6 +2,61 @@
   "slug": "change-athlete-level",
   "history": [
     {
+      "version": "v202612221434",
+      "reason": "reshoot: Warm-up timers card moved the run screen; show chosen level, phone-test zooms",
+      "recorded_at": "2026-12-22T14:36:38Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612221434/change-athlete-level.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612221434/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 19.923,
+      "bytes": 1244276,
+      "sha256": "3b40fd61c61a4b8f87a61b5bd4d4a9be68905acc3510ee084cf4fc8733f57eba",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+        "version": "v1.1.45",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+        "video": "support-change-athlete-level",
+        "render": "2026-12-22T14-36-03-637Z-1280x800.mp4"
+      },
+      "docs_base_sha": "228b2a3822a030ce5700c813bc1fa3b1854301ff",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 397,
+        "checkpoints": [
+          "run-screen",
+          "search-open",
+          "athlete-page",
+          "changes-drawer",
+          "change-level-open",
+          "what-changes",
+          "changed"
+        ],
+        "recorded_seconds": 20.32
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/change-athlete-level/v202612221434/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612200831",
       "reason": "new",
       "recorded_at": "2026-12-20T08:33:14Z",
@@ -62,33 +117,33 @@
   "page": "src/content/docs/host/meet-day-changes/change-level-or-flight.mdx",
   "anchor": "## Change the level",
   "current": {
-    "version": "v202612221434",
-    "reason": "reshoot: Warm-up timers card moved the run screen; show chosen level, phone-test zooms",
-    "recorded_at": "2026-12-22T14:36:38Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612221434/change-athlete-level.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612221434/poster.jpg",
+    "version": "v202612241315",
+    "reason": "drift: header Help button and panel-switch icon",
+    "recorded_at": "2026-12-24T13:18:03Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612241315/change-athlete-level.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-athlete-level/v202612241315/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 19.923,
-    "bytes": 1244276,
-    "sha256": "3b40fd61c61a4b8f87a61b5bd4d4a9be68905acc3510ee084cf4fc8733f57eba",
+    "seconds": 20.101,
+    "bytes": 1228183,
+    "sha256": "25db681c3e2422c829ff82fe21c6097b1e8285e0f439fbd35e74b3041d72f3f8",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
-      "version": "v1.1.45",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-change-athlete-level",
-      "render": "2026-12-22T14-36-03-637Z-1280x800.mp4"
+      "render": "2026-12-24T13-17-29-757Z-1280x800.mp4"
     },
-    "docs_base_sha": "228b2a3822a030ce5700c813bc1fa3b1854301ff",
+    "docs_base_sha": "e8df519ba0d42c523e16b574d4f114e9483bea27",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -97,7 +152,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 397,
+      "frames": 384,
       "checkpoints": [
         "run-screen",
         "search-open",
@@ -107,13 +162,13 @@
         "what-changes",
         "changed"
       ],
-      "recorded_seconds": 20.32
+      "recorded_seconds": 20.13
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/change-athlete-level/v202612221434/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/change-athlete-level/v202612241315/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
