@@ -15,58 +15,91 @@
   "steps": [
     {
       "type": "role=textbox[name='Email address']",
-      "text": "dataentry@scorsync.com",
+      "text": "{{state:dev_login.data_entry}}",
       "caption": "Type the username from your data-entry card.",
-      "zoom": 1.5,
-      "hold": 900,
+      "zoom": 1.3,
+      "hold": 800,
       "checkpoint": "login"
     },
     {
       "type": "internal:label=\"Password or PIN\"s",
-      "text": "testing",
+      "text": "{{state:judge_password}}",
       "caption": "Type the password from the card.",
-      "hold": 900,
+      "zoom": 1.3,
+      "hold": 1300,
       "checkpoint": "typed"
     },
     {
-      "click": "role=button[name='Log in' s]",
+      "hover": "role=button[name='Log in' s]",
       "caption": "Select Log in.",
-      "hold": 600
+      "zoom": 1.3,
+      "hold": 700
+    },
+    {
+      "click": "role=button[name='Log in' s]",
+      "zoom": 1.2,
+      "hold": 0
     },
     {
       "wait": "text=Your next panel",
       "caption": "Your Dashboard shows your next panel.",
       "zoom": 1,
-      "hold": 2500,
+      "hold": 0,
       "checkpoint": "dashboard"
     },
     {
-      "click": "text=Open data entry",
+      "hover": "text=Open data entry",
+      "zoom": 1.3,
+      "hold": 1600
+    },
+    {
+      "hover": "text=Open data entry",
       "caption": "Select Open data entry.",
+      "zoom": 1.3,
       "hold": 600
+    },
+    {
+      "click": "text=Open data entry",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "text=routines scored",
+      "zoom": 1,
+      "hold": 0
     },
     {
       "hover": "text=routines scored",
       "caption": "The start list shows how many routines are scored.",
       "zoom": 1.4,
-      "hold": 2500,
+      "hold": 2600,
       "checkpoint": "start-list"
     },
     {
-      "click": "text=Score Next",
+      "hover": "text=Score Next",
       "caption": "Select Score Next. It opens the first athlete with no score.",
-      "hold": 600,
-      "zoom": 1.4
+      "zoom": 1.4,
+      "hold": 2600
+    },
+    {
+      "click": "text=Score Next",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "text=\"Routine 1\"",
+      "zoom": 1,
+      "hold": 0
     },
     {
       "hover": "text=\"Routine 1\"",
-      "caption": "Key the marks from the paper slip into these boxes. Routine 1 has no DD box at this level. The next video shows how.",
-      "zoom": 1.3,
-      "hold": 4000,
+      "caption": "Key the marks from the paper slip into these boxes.",
+      "zoom": 1.4,
+      "hold": 3200,
       "checkpoint": "routine-1"
     }
   ],
-  "style": "#email, #password, input[name=email], input[name=password] { filter: blur(7px); } section[aria-labelledby=dev-quick-login] { display: none !important; } #herd-ai-host { display: none !important; }",
+  "style": "section[aria-labelledby=dev-quick-login] { display: none !important; } #herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}",
   "mask": [],
   "text_mask": [
     "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
@@ -75,5 +108,5 @@
     "\\d+ seconds?",
     "\\d+ (minutes?|hours?|days?) ago"
   ],
-  "end_hold": 800
+  "end_hold": 600
 }

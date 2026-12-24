@@ -1,38 +1,92 @@
 {
   "slug": "judging-data-entry-open-flight",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612101402",
+      "reason": "new",
+      "recorded_at": "2026-12-10T14:04:18Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612101402/judging-data-entry-open-flight.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612101402/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612101402/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 29.59,
+      "bytes": 1039399,
+      "sha256": "7742194d2861b4904eaefe584c53d832f950b16fb6989de2d0048018476cd38f",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "ec6849f25f17a80cfeb3df5fdf5f6c54ac2756fa",
+        "version": "v1.1.28",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+        "video": "support-judging-data-entry-open-flight",
+        "render": "2026-12-10T14-03-41-289Z-1194x834.mp4"
+      },
+      "docs_base_sha": "3ddf1832db4a7be1d5d2c7a89154ad58f9633059",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 155,
+        "checkpoints": [
+          "login",
+          "typed",
+          "dashboard",
+          "start-list",
+          "routine-1"
+        ],
+        "recorded_seconds": 27.09
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/judging-data-entry-open-flight/v202612101402/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Data entry: sign in and open your flight",
   "page": "src/content/docs/scoring-table/key-scores.mdx",
   "anchor": "## Sign in and open your flight",
   "current": {
-    "version": "v202612101402",
-    "reason": "new",
-    "recorded_at": "2026-12-10T14:04:18Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612101402/judging-data-entry-open-flight.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612101402/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612101402/captions.vtt",
+    "version": "v202612241029",
+    "reason": "reshoot: remove email/password blur, type example.com data-entry login",
+    "recorded_at": "2026-12-24T10:31:10Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612241029/judging-data-entry-open-flight.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612241029/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judging-data-entry-open-flight/v202612241029/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 29.59,
-    "bytes": 1039399,
-    "sha256": "7742194d2861b4904eaefe584c53d832f950b16fb6989de2d0048018476cd38f",
+    "seconds": 33.034,
+    "bytes": 1361719,
+    "sha256": "1a45c0954cc26736ee7fc37500f10b4555e9d42e9f01da944a59f480e157e3d1",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "ec6849f25f17a80cfeb3df5fdf5f6c54ac2756fa",
-      "version": "v1.1.28",
+      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+      "version": "v1.1.46",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "b32c1bd0f17d0ea83f922bd18b67f6e664fed3d1",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-judging-data-entry-open-flight",
-      "render": "2026-12-10T14-03-41-289Z-1194x834.mp4"
+      "render": "2026-12-24T10-30-26-903Z-1194x834.mp4"
     },
-    "docs_base_sha": "3ddf1832db4a7be1d5d2c7a89154ad58f9633059",
+    "docs_base_sha": "bd4861b9be3653ec1e5c98a2ae40b805122667d9",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +95,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 155,
+      "frames": 190,
       "checkpoints": [
         "login",
         "typed",
@@ -49,13 +103,13 @@
         "start-list",
         "routine-1"
       ],
-      "recorded_seconds": 27.09
+      "recorded_seconds": 31.03
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/judging-data-entry-open-flight/v202612101402/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/judging-data-entry-open-flight/v202612241029/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
