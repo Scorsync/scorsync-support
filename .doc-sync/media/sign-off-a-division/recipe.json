@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='meet-clock']{visibility:hidden !important} [data-testid='host-tour'],[data-checklist-offer]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} [data-testid='finalize-standings-drawer'] .sc-empty{visibility:hidden !important}",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='meet-clock']{visibility:hidden !important} [data-testid='host-tour'],[data-checklist-offer]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} [data-testid='finalize-standings-drawer'] .sc-empty{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important} [data-testid='host-tour-offer']{display:none !important}",
   "settle_ignore": [
     "/livewire-[^/]+/update"
   ],
@@ -35,6 +35,10 @@
     {
       "click": "role=button[name='Hide badge for this session']",
       "optional": true
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
+      "optional": true
     }
   ],
   "steps": [
@@ -53,13 +57,13 @@
       "hold": 100
     },
     {
-      "hover": "role=row[name=/^Level 8 · Girls · Trampoline/] >> role=button[name='Level 8 · Girls · Trampoline']",
+      "hover": "role=row[name=/^Level 8 \u00b7 Girls \u00b7 Trampoline/] >> role=button[name='Level 8 \u00b7 Girls \u00b7 Trampoline']",
       "zoom": 1.3,
       "hold": 900,
       "checkpoint": "finalize"
     },
     {
-      "click": "role=row[name=/^Level 8 · Girls · Trampoline/] >> role=button[name='View']",
+      "click": "role=row[name=/^Level 8 \u00b7 Girls \u00b7 Trampoline/] >> role=button[name='View']",
       "zoom": 1.2,
       "hold": 100
     },
@@ -70,12 +74,12 @@
       "checkpoint": "view"
     },
     {
-      "click": "role=dialog[name='Level 8 · Girls · Trampoline'] >> role=button[name='Close']",
+      "click": "role=dialog[name='Level 8 \u00b7 Girls \u00b7 Trampoline'] >> role=button[name='Close']",
       "zoom": 1.2,
-      "hold": 200
+      "hold": 0
     },
     {
-      "click": "role=row[name=/^Level 8 · Girls · Trampoline/] >> role=button[name='Sign off as host']",
+      "click": "role=row[name=/^Level 8 \u00b7 Girls \u00b7 Trampoline/] >> role=button[name='Sign off as host']",
       "zoom": 1.15,
       "hold": 100,
       "checkpoint": "confirm"
