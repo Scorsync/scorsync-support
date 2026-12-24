@@ -9,7 +9,7 @@
   "scale": 2,
   "setup": [
     {
-      "goto": "{{state:panels[0].seat_urls.CH}}"
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
     },
     {
       "wait": "role=heading[name='Dashboard']"
@@ -29,22 +29,32 @@
       "checkpoint": "flight"
     },
     {
-      "click": "role=link[name^='Sign in judges']",
+      "hover": "role=link[name^='Sign in judges']",
       "caption": "Tap the QR-code sign-in button at the top.",
       "zoom": 1.4,
-      "hold": 1200,
+      "hold": 1900
+    },
+    {
+      "click": "role=link[name^='Sign in judges']",
+      "zoom": 1.4,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Start panel sign-in']",
+      "caption": "Select Start panel sign-in.",
+      "zoom": 1.4,
+      "hold": 900,
       "checkpoint": "sign-in-idle"
     },
     {
       "click": "role=button[name='Start panel sign-in']",
-      "caption": "Select Start panel sign-in.",
-      "zoom": 1.5,
-      "hold": 800
+      "zoom": 1.4,
+      "hold": 0
     },
     {
-      "hover": "[data-testid=signin-qr]",
+      "hover": "[data-testid=short-code]",
       "caption": "Judges scan the QR code, or type the six-character code below it.",
-      "zoom": 1,
+      "zoom": 1.15,
       "hold": 4200,
       "checkpoint": "qr"
     },
@@ -68,7 +78,7 @@
       "click": "role=button[name='Approve']",
       "caption": "Select Approve.",
       "zoom": 1.2,
-      "hold": 200
+      "hold": 0
     },
     {
       "wait": "[data-testid=seat-row][data-seat-state=signed_in]:has-text('Sarah Chen')",
@@ -78,7 +88,7 @@
       "checkpoint": "signed-in"
     }
   ],
-  "style": "[data-testid=signin-qr], [data-testid=short-code], [data-testid=code-entry-url] { filter: blur(16px) !important; } #herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn--busy{-webkit-text-fill-color:currentColor !important} .fi-no, .sc-toast, .sc-help-card, [data-testid='host-tour'] { display: none !important; }",
+  "style": "#herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important} .fi-no, .sc-toast, .sc-help-card, [data-testid='host-tour'] { display: none !important; }",
   "mask": [
     "[data-testid=signin-qr]",
     "[data-testid=short-code]",
