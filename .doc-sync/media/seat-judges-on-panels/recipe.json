@@ -58,13 +58,20 @@
   ],
   "steps": [
     {
-      "pause": 1000,
+      "hover": "role=link[name='Judges']",
+      "zoom": 1.3,
+      "hold": 2600,
       "caption": "In Meet Builder, select Judges in the list on the left.",
       "checkpoint": "builder"
     },
     {
       "click": "role=link[name='Judges']",
-      "hold": 1100,
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=tab[name^='Demo Session']",
+      "hold": 300,
       "checkpoint": "judges"
     },
     {
@@ -83,49 +90,58 @@
     },
     {
       "click": "role=button[name^='Sarah Chen']",
-      "hold": 600,
-      "zoom": 1,
-      "caption": "Select each judge in seat order. Each judge takes the open seat.",
+      "zoom": 1.1,
+      "hold": 800,
+      "caption": "Select each judge in seat order.",
       "checkpoint": "pick-1"
     },
     {
       "click": "role=button[name^='Dallin Turner']",
-      "hold": 600
+      "zoom": 1.1,
+      "hold": 500
     },
     {
       "click": "role=button[name^='Alma Reyes']",
-      "hold": 600
+      "zoom": 1.1,
+      "hold": 500,
+      "caption": "Each judge takes the open seat."
     },
     {
       "click": "role=button[name^='Bruno Kessel']",
-      "hold": 600
+      "zoom": 1.1,
+      "hold": 500
     },
     {
       "click": "role=button[name^='Cora Lindqvist']",
-      "hold": 600
+      "zoom": 1.1,
+      "hold": 500
     },
     {
       "click": "role=button[name^='Maren Holt']",
-      "hold": 600,
+      "zoom": 1.1,
+      "hold": 500,
       "caption": "The next empty seat opens after each pick."
     },
     {
       "click": "role=button[name^='Tobias Wren']",
-      "hold": 600
+      "zoom": 1.1,
+      "hold": 500
     },
     {
       "click": "role=button[name^='Iris Calloway']",
-      "hold": 600
+      "zoom": 1.1,
+      "hold": 500
     },
     {
       "click": "role=button[name^='Felix Moreau']",
-      "hold": 600,
+      "zoom": 1.1,
+      "hold": 500,
       "checkpoint": "pick-9"
     },
     {
       "scroll": "role=heading[name='Judges'][level=1]",
       "zoom": 1,
-      "hold": 400,
+      "hold": 300,
       "caption": "Check that the session's tab shows a check mark."
     },
     {
@@ -144,5 +160,5 @@
     "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
     "\\d+ devices? connected"
   ],
-  "end_hold": 2300
+  "end_hold": 2000
 }
