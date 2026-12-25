@@ -20,7 +20,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 3 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
 | `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 18 | partly | 3 |
-| `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 6 | partly | 1 |
+| `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 8 | yes | 0 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
 | `/host/before-meet-day/print-start-lists/` | Print start lists and paper backup sheets | Host | 51, 52 | 4 | yes | 0 |
