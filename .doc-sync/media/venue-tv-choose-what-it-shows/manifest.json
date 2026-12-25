@@ -1,0 +1,62 @@
+{
+  "slug": "venue-tv-choose-what-it-shows",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Choose what a venue TV shows",
+  "page": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+  "anchor": "## Choose what the TV shows",
+  "current": {
+    "version": "v202612251825",
+    "reason": "new",
+    "recorded_at": "2026-12-25T18:27:59Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/venue-tv-choose-what-it-shows/v202612251825/venue-tv-choose-what-it-shows.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/venue-tv-choose-what-it-shows/v202612251825/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/venue-tv-choose-what-it-shows/v202612251825/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 29.906,
+    "bytes": 1022139,
+    "sha256": "667659b48b4316600b4b2948555b32ab9e4fc675f0b6cbd3ccc02725c114d423",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
+      "video": "support-venue-tv-choose-what-it-shows",
+      "render": "2026-12-25T18-27-24-706Z-1280x800.mp4"
+    },
+    "docs_base_sha": "94d9492a984dcc5697d248977ad7968d7725aa68",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 96,
+      "checkpoints": [
+        "stations",
+        "drawer",
+        "moved",
+        "filled",
+        "saved",
+        "result"
+      ],
+      "recorded_seconds": 27.91
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/venue-tv-choose-what-it-shows/v202612251825/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

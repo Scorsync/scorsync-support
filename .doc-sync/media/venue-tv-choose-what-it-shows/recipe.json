@@ -1,0 +1,174 @@
+{
+  "slug": "venue-tv-choose-what-it-shows",
+  "kind": "walkthrough",
+  "title": "Choose what a venue TV shows",
+  "page": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
+  "anchor": "## Choose what the TV shows",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important} *,*::before,*::after{animation:none !important;transition:none !important} [data-testid='meet-clock']{visibility:hidden !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "goto": "/meet-control/stations"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "[data-testid=add-display]"
+    },
+    {
+      "wait": "[data-testid^=display-card-]"
+    },
+    {
+      "pause": 400
+    }
+  ],
+  "steps": [
+    {
+      "hover": "[data-testid^=display-card-] >> role=button[name='Setup']",
+      "caption": "On the TV 1 card, select Setup.",
+      "zoom": 1.5,
+      "hold": 500,
+      "checkpoint": "stations"
+    },
+    {
+      "click": "[data-testid^=display-card-] >> role=button[name='Setup']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=checkbox[name='TRA']",
+      "zoom": 1.4,
+      "hold": 0,
+      "checkpoint": "drawer"
+    },
+    {
+      "click": "role=checkbox[name='TRA']",
+      "caption": "Under Events, tick TRA.",
+      "zoom": 1.4,
+      "hold": 700
+    },
+    {
+      "select": "role=combobox[name='Station']",
+      "value": "A",
+      "caption": "Under Station, choose a station.",
+      "zoom": 1.4,
+      "hold": 500
+    },
+    {
+      "hover": "role=combobox[name='Station']",
+      "zoom": 1.4,
+      "hold": 500
+    },
+    {
+      "click": "role=checkbox[name='Leaderboard']",
+      "caption": "Under Shows, tick Leaderboard.",
+      "zoom": 1.4,
+      "hold": 1200
+    },
+    {
+      "click": "role=button[name='Move Leaderboard up']",
+      "caption": "Select the up arrow to move it up the list.",
+      "zoom": 1.4,
+      "hold": 2200,
+      "checkpoint": "moved"
+    },
+    {
+      "type": "role=spinbutton[name='Seconds per screen']",
+      "text": "10",
+      "clear": true,
+      "caption": "Type the seconds per screen.",
+      "zoom": 1.4,
+      "hold": 1000
+    },
+    {
+      "click": "text=\"Light\" >> visible=true",
+      "caption": "Under Look, select Light.",
+      "zoom": 1.4,
+      "hold": 1000,
+      "checkpoint": "filled"
+    },
+    {
+      "hover": "role=button[name='Save']",
+      "caption": "Select Save.",
+      "zoom": 1.3,
+      "hold": 200
+    },
+    {
+      "click": "role=button[name='Save']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "waitHidden": "role=checkbox[name='TRA']",
+      "hold": 0,
+      "checkpoint": "saved"
+    },
+    {
+      "hover": "[data-testid^=display-card-] >> role=button[name='Setup']",
+      "caption": "Open Setup again: TV 1 keeps your choices.",
+      "zoom": 1.5,
+      "hold": 300
+    },
+    {
+      "click": "[data-testid^=display-card-] >> role=button[name='Setup']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=checkbox[name='TRA']",
+      "hold": 0
+    },
+    {
+      "wait": "role=group[name='Shows']",
+      "zoom": 1.2,
+      "hold": 2200,
+      "checkpoint": "result"
+    }
+  ],
+  "mask": [
+    ".sc-access-code__code",
+    ".sc-access-code__qr"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{3} ?\\d{3}\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b",
+    "\\d+ (devices?|stations?) (connected|online)[^\\n]*",
+    "\\d+ min (late|left|ago)",
+    "(Live|Started|Running) [^\\n]*ago",
+    "\\d+(?=\\s*device connected)",
+    "\\d+(?=\\s*devices connected)"
+  ],
+  "end_hold": 500
+}
