@@ -2,6 +2,59 @@
   "slug": "first-meet-sessions-and-flights",
   "history": [
     {
+      "version": "v202612240826",
+      "reason": "reshoot: drift, add-session form has Panel warm-up timer field",
+      "recorded_at": "2026-12-24T08:28:28Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612240826/first-meet-sessions-and-flights.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612240826/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612240826/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 27.505,
+      "bytes": 1528513,
+      "sha256": "cbbb4fdcbea95e82082981360abc1e7583ce02dfa06b7a11541bd8db269e55ec",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+        "version": "v1.1.46",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4015665cce6d598923c16aef23ce13341506a232",
+        "video": "support-first-meet-sessions-and-flights",
+        "render": "2026-12-24T08-27-44-640Z-1280x800.mp4"
+      },
+      "docs_base_sha": "71c4e469c18647174a3b677fce33c0ea25145ab8",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 295,
+        "checkpoints": [
+          "schedule",
+          "add-session",
+          "squads",
+          "assigned",
+          "everyone"
+        ],
+        "recorded_seconds": 25.5
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.24.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/first-meet-sessions-and-flights/v202612240826/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612210811",
       "reason": "reshoot: quality 13/20 - result zoom, cue timing",
       "recorded_at": "2026-12-21T08:12:57Z",
@@ -219,22 +272,22 @@
   "page": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
   "anchor": "## Add sessions and fill the flights",
   "current": {
-    "version": "v202612240826",
-    "reason": "reshoot: drift, add-session form has Panel warm-up timer field",
-    "recorded_at": "2026-12-24T08:28:28Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612240826/first-meet-sessions-and-flights.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612240826/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612240826/captions.vtt",
+    "version": "v202612251316",
+    "reason": "drift: Meet Builder day bar shows + in place of + Add day; + Add session moved up into the day bar row",
+    "recorded_at": "2026-12-25T13:17:52Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612251316/first-meet-sessions-and-flights.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612251316/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/first-meet-sessions-and-flights/v202612251316/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 27.505,
-    "bytes": 1528513,
-    "sha256": "cbbb4fdcbea95e82082981360abc1e7583ce02dfa06b7a11541bd8db269e55ec",
+    "seconds": 27.626,
+    "bytes": 1496411,
+    "sha256": "3a9cd46ee74894e45f89f4c92bc9f053e54d45bcfce5dbd414781345585fa96f",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
-      "version": "v1.1.46",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -243,9 +296,9 @@
       "repo": "Scorsync/reel",
       "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-first-meet-sessions-and-flights",
-      "render": "2026-12-24T08-27-44-640Z-1280x800.mp4"
+      "render": "2026-12-25T13-17-09-301Z-1280x800.mp4"
     },
-    "docs_base_sha": "71c4e469c18647174a3b677fce33c0ea25145ab8",
+    "docs_base_sha": "f58f8c2d941196cec7472d7fb62a910a367b7a0f",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -254,7 +307,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 295,
+      "frames": 302,
       "checkpoints": [
         "schedule",
         "add-session",
@@ -262,13 +315,13 @@
         "assigned",
         "everyone"
       ],
-      "recorded_seconds": 25.5
+      "recorded_seconds": 25.66
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/first-meet-sessions-and-flights/v202612240826/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/first-meet-sessions-and-flights/v202612251316/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
