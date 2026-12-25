@@ -1,0 +1,89 @@
+{
+  "slug": "judge-ask-a-question",
+  "kind": "clip",
+  "title": "Ask about the rules or your schedule",
+  "page": "src/content/docs/judges/ask-about-rules-and-schedule.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "features": [
+    "App\\Features\\JudgeAgent"
+  ],
+  "workers": [
+    "ai"
+  ],
+  "viewport": "1180x820",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no,.sc-toast{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/E1"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "wait": "role=button[name='Ask' s]"
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "hover": "text=Scorsync Demo Invitational >> nth=0",
+      "zoom": 1.5,
+      "hold": 600,
+      "checkpoint": "judge"
+    },
+    {
+      "click": "role=button[name='Ask' s]",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "[placeholder='Ask a question']",
+      "hold": 0
+    },
+    {
+      "type": "[placeholder='Ask a question']",
+      "text": "Who is up next in my flight?",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "asked"
+    },
+    {
+      "click": "[data-chat-send]",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "[data-judge-agent-running]",
+      "hold": 0,
+      "optional": true
+    },
+    {
+      "waitHidden": "[data-judge-agent-running]",
+      "hold": 0
+    },
+    {
+      "wait": "[data-chat-message]:not([data-chat-role='user'])",
+      "hold": 0
+    },
+    {
+      "wait": "[data-chat-message]:not([data-chat-role='user'])",
+      "zoom": 1.8,
+      "hold": 2000,
+      "checkpoint": "answer"
+    }
+  ],
+  "mask": [
+    "[data-chat-transcript]"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "just now",
+    "\\d+ (seconds?|minutes?|min|hours?|days?)( ago)?"
+  ],
+  "end_hold": 300
+}
