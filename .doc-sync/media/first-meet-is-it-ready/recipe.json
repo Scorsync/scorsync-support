@@ -63,7 +63,11 @@
     {
       "click": "role=link[name='Open start check']",
       "zoom": 1.2,
-      "hold": 200
+      "hold": 0
+    },
+    {
+      "wait": "role=main >> text=Sessions & flights set up",
+      "hold": 0
     },
     {
       "hover": "role=main >> text=Sessions & flights set up",
