@@ -1,38 +1,94 @@
 {
   "slug": "add-a-paper-request",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612221047",
+      "reason": "new",
+      "recorded_at": "2026-12-22T10:58:08Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612221047/add-a-paper-request.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612221047/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612221047/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 44.812,
+      "bytes": 1700797,
+      "sha256": "c93706b2052bb8e11fc5c3326d22f910d667e3758ff024a4b90982a78c7e2436",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
+        "version": "v1.1.45",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+        "video": "support-add-a-paper-request",
+        "render": "2026-12-22T10-55-48-623Z-1280x800.mp4"
+      },
+      "docs_base_sha": "a680987f646be12928520223f4fae8982aa3ede0",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 2229,
+        "checkpoints": [
+          "run",
+          "inbox",
+          "dialog",
+          "add-event",
+          "event-level",
+          "filled",
+          "added"
+        ],
+        "recorded_seconds": 57.75
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.13.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/add-a-paper-request/v202612221047/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Add a paper request to the Inbox",
   "page": "src/content/docs/host/meet-day-changes/approve-requests.mdx",
   "anchor": "## Add a paper request",
   "current": {
-    "version": "v202612221047",
-    "reason": "new",
-    "recorded_at": "2026-12-22T10:58:08Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612221047/add-a-paper-request.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612221047/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612221047/captions.vtt",
+    "version": "v202612251412",
+    "reason": "reshoot: Inbox Connect banner + header Help button; frame whole dialog; start in open Inbox",
+    "recorded_at": "2026-12-25T14:15:16Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612251412/add-a-paper-request.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612251412/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/add-a-paper-request/v202612251412/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 44.812,
-    "bytes": 1700797,
-    "sha256": "c93706b2052bb8e11fc5c3326d22f910d667e3758ff024a4b90982a78c7e2436",
+    "seconds": 33.505,
+    "bytes": 1404010,
+    "sha256": "fad206d80cabd92f350e0a6ee0cb0a5f777358132eff31720d68fc45452ba47d",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "9a6c4956e8be019cc292b6bf3b86c51ae4cd1cb2",
-      "version": "v1.1.45",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "5824f8e2c9301755fb15d40088df6d9ed694a1c9",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-add-a-paper-request",
-      "render": "2026-12-22T10-55-48-623Z-1280x800.mp4"
+      "render": "2026-12-25T14-14-22-922Z-1280x800.mp4"
     },
-    "docs_base_sha": "a680987f646be12928520223f4fae8982aa3ede0",
+    "docs_base_sha": "b223f6b61c554721ad65d24d6236210ff68a391f",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,9 +97,8 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 2229,
+      "frames": 1062,
       "checkpoints": [
-        "run",
         "inbox",
         "dialog",
         "add-event",
@@ -51,13 +106,13 @@
         "filled",
         "added"
       ],
-      "recorded_seconds": 57.75
+      "recorded_seconds": 31.5
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v24.13.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/add-a-paper-request/v202612221047/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/add-a-paper-request/v202612251412/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }

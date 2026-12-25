@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important;} [data-testid='meet-clock']{visibility:hidden !important;} .fi-no,.sc-toast{display:none !important;} .sc-tooltip,[popover=hint]{display:none !important;} [data-testid='paper-request-submit'].sc-btn--busy{-webkit-text-fill-color:currentColor !important} [data-testid='paper-request-submit'].sc-btn--busy > *{visibility:visible !important} [data-testid='paper-request-submit'] [wire\\:loading\\.delay]{display:none !important}",
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important;} [data-testid='meet-clock']{visibility:hidden !important;} .fi-no,.sc-toast{display:none !important;} .sc-tooltip,[popover=hint]{display:none !important;} [data-testid='paper-request-submit'].sc-btn--busy{-webkit-text-fill-color:currentColor !important} [data-testid='paper-request-submit'].sc-btn--busy > *{visibility:visible !important} [data-testid='paper-request-submit'] [wire\\:loading\\.delay]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -33,33 +33,22 @@
       "pause": 800
     },
     {
-      "hover": "role=heading[name='Warm-up timers']"
+      "click": "role=button[name='Inbox' s]"
+    },
+    {
+      "wait": "role=button[name='More' s]"
+    },
+    {
+      "pause": 500
     }
   ],
   "steps": [
     {
-      "hover": "role=button[name^='Inbox']",
-      "caption": "Select Inbox at the top right.",
-      "zoom": 1.3,
-      "hold": 1000,
-      "checkpoint": "run"
-    },
-    {
-      "click": "role=button[name^='Inbox']",
-      "zoom": 1.2,
-      "hold": 200
-    },
-    {
-      "wait": "role=button[name='More' s]",
-      "caption": "Select More at the top of the Inbox, then Paper request.",
-      "zoom": 1.4,
-      "hold": 400,
+      "hover": "role=heading[name='Inbox'][level=2]",
+      "caption": "In the Inbox, select ⋯ at the top, then Paper request.",
+      "zoom": 1.5,
+      "hold": 900,
       "checkpoint": "inbox"
-    },
-    {
-      "hover": "role=button[name='More' s]",
-      "zoom": 1.4,
-      "hold": 500
     },
     {
       "click": "role=button[name='More' s]",
@@ -69,10 +58,14 @@
     {
       "click": "text=Paper request",
       "zoom": 1.2,
-      "hold": 200
+      "hold": 0
     },
     {
       "wait": "role=dialog[name='Paper request'] >> role=searchbox",
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=paper-request]",
       "caption": "Under Athlete, type the name, then select the athlete.",
       "zoom": 1.2,
       "hold": 300,
@@ -81,18 +74,15 @@
     {
       "type": "role=dialog[name='Paper request'] >> role=searchbox",
       "text": "Dana Bishop",
-      "zoom": 1.2,
       "hold": 300
     },
     {
       "click": "[data-testid=paper-request-matches] >> text=Dana Bishop",
-      "zoom": 1.2,
       "hold": 300
     },
     {
       "click": "role=dialog[name='Paper request'] >> text=Add event",
-      "caption": "Under Change, select Add event.",
-      "zoom": 1.2,
+      "caption": "Select Add event.",
       "hold": 1100,
       "checkpoint": "add-event"
     },
@@ -100,51 +90,47 @@
       "select": "role=combobox[name='Event']",
       "value": "Trampoline",
       "caption": "Choose the event and the level.",
-      "zoom": 1.2,
       "hold": 100
     },
     {
       "hover": "role=combobox[name='Event']",
-      "zoom": 1.3,
       "hold": 500
     },
     {
       "select": "role=combobox[name='Level']",
       "value": "Level 5",
-      "zoom": 1.2,
       "hold": 100
     },
     {
       "hover": "role=combobox[name='Level']",
-      "zoom": 1.3,
       "hold": 500,
       "checkpoint": "event-level"
     },
     {
       "type": "role=textbox[name='From']",
       "text": "Jordan Lee",
-      "caption": "Under From, type the coach name from the paper.",
-      "zoom": 1.2,
-      "hold": 900
+      "caption": "Under From, type the coach's name.",
+      "hold": 700
     },
     {
       "type": "role=textbox[name^='Note']",
       "text": "Forgot to enter this event",
       "caption": "Under Note, type what the paper says.",
-      "zoom": 1.2,
       "hold": 500,
       "checkpoint": "filled"
     },
     {
       "hover": "role=button[name='Add to Inbox']",
       "caption": "Select Add to Inbox.",
-      "zoom": 1.25,
       "hold": 500
     },
     {
       "click": "role=button[name='Add to Inbox']",
-      "zoom": 1.2,
-      "hold": 100
+      "hold": 0
+    },
+    {
+      "wait": "text=Paper · entered by host >> visible=true",
+      "hold": 0
     },
     {
       "wait": "text=Paper · entered by host >> visible=true",
