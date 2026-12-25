@@ -1,0 +1,113 @@
+{
+  "slug": "chair-request-a-correction",
+  "kind": "walkthrough",
+  "title": "Ask the host to fix an athlete's details",
+  "page": "src/content/docs/judges/chair/ask-host-to-fix-details.mdx",
+  "anchor": "## Steps",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important;} [data-testid='meet-clock']{visibility:hidden !important;}  .sc-tooltip,[popover=hint]{display:none !important;} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator{visibility:hidden !important} .sc-btn,.sc-btn--busy{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
+    },
+    {
+      "click": "text=Open Flight"
+    },
+    {
+      "click": "role=button[name^='Open pass']"
+    },
+    {
+      "pause": 1500
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=button[name='More actions for this athlete']",
+      "caption": "With the athlete open, select More.",
+      "zoom": 1.5,
+      "hold": 500,
+      "checkpoint": "athlete"
+    },
+    {
+      "click": "role=button[name='More actions for this athlete']",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "menu"
+    },
+    {
+      "hover": "role=menuitem[name='Request a correction']",
+      "caption": "Select Request a correction.",
+      "zoom": 1.4,
+      "hold": 300
+    },
+    {
+      "click": "role=menuitem[name='Request a correction']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=heading[name='Request a correction']",
+      "zoom": 1.25,
+      "hold": 0,
+      "checkpoint": "form"
+    },
+    {
+      "hover": "role=textbox[name='Date of birth']",
+      "caption": "Change what is wrong, for example the date of birth.",
+      "zoom": 1.25,
+      "hold": 1500
+    },
+    {
+      "eval": "const i=document.querySelector('[data-testid=entry-fix-birthdate]')||[...document.querySelectorAll('input[type=date]')].pop(); i.value='2011-03-14'; i.dispatchEvent(new Event('input',{bubbles:true})); i.dispatchEvent(new Event('change',{bubbles:true}))",
+      "zoom": 1.25,
+      "hold": 1600
+    },
+    {
+      "type": "role=textbox[name^='Note for the head table']",
+      "text": "Coach says the birth date is wrong",
+      "caption": "Optional: add a note for the head table.",
+      "zoom": 1.25,
+      "hold": 500,
+      "checkpoint": "filled"
+    },
+    {
+      "hover": "role=button[name='Send to head table']",
+      "caption": "Select Send to head table.",
+      "zoom": 1.25,
+      "hold": 500
+    },
+    {
+      "click": "role=button[name='Send to head table']",
+      "zoom": 1.25,
+      "hold": 0
+    },
+    {
+      "wait": "text=Correction pending >> visible=true",
+      "caption": "Check for the sent message. The athlete now shows Correction pending.",
+      "hold": 0
+    },
+    {
+      "wait": "text=Correction pending >> visible=true",
+      "zoom": 1.5,
+      "hold": 4300,
+      "checkpoint": "result"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,?\\b",
+    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?\\b",
+    "\\b\\d+[mhd]\\b",
+    "\\d+ (minutes?|hours?|days?) ago",
+    "\\d+ left",
+    "on time|\\d+m (ahead|late)",
+    "To award \\d+",
+    "Correction for [A-Z][a-z]+ [A-Z][a-z]+",
+    "#\\d+ [A-Z][a-z]+ [A-Z][a-z]+",
+    "Dashboard › Flight [A-Z] › [^\\n]+"
+  ],
+  "end_hold": 400
+}
