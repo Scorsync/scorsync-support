@@ -2,6 +2,62 @@
   "slug": "go-live-walkthrough",
   "history": [
     {
+      "version": "v202612230823",
+      "reason": "reshoot: drift big (Warm-up timers card, Finalize rail item)",
+      "recorded_at": "2026-12-23T08:26:11Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612230823/go-live-walkthrough.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612230823/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612230823/captions.vtt",
+      "width": 1280,
+      "height": 800,
+      "seconds": 44.765,
+      "bytes": 1854388,
+      "sha256": "cb691df5c207ba51cd72854d0c0b9ba9c5ec26164a1c67da111ebc0be7ae9317",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+        "version": "v1.1.46",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4015665cce6d598923c16aef23ce13341506a232",
+        "video": "support-go-live-walkthrough",
+        "render": "2026-12-23T08-24-52-841Z-1280x800.mp4"
+      },
+      "docs_base_sha": "04f5de601dce3452cb242795f89a8270be202717",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 1382,
+        "checkpoints": [
+          "command-center",
+          "ready-to-start",
+          "scoring",
+          "confirmed",
+          "ready",
+          "start-confirm",
+          "live",
+          "no-session"
+        ],
+        "recorded_seconds": 59.04
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v25.6.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/go-live-walkthrough/v202612230823/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612201310",
       "reason": "drift: new Digital cards link in the Settings sidebar; layout shift",
       "recorded_at": "2026-12-20T13:13:07Z",
@@ -402,22 +458,22 @@
   "page": "src/content/docs/host/before-meet-day/go-live.mdx",
   "anchor": "## Start the meet",
   "current": {
-    "version": "v202612230823",
-    "reason": "reshoot: drift big (Warm-up timers card, Finalize rail item)",
-    "recorded_at": "2026-12-23T08:26:11Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612230823/go-live-walkthrough.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612230823/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612230823/captions.vtt",
+    "version": "v202612251340",
+    "reason": "reshoot: drift big at 621cad23 (warm-up card collapsed); add Command Center step, end on Live",
+    "recorded_at": "2026-12-25T13:42:38Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612251340/go-live-walkthrough.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612251340/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/go-live-walkthrough/v202612251340/captions.vtt",
     "width": 1280,
     "height": 800,
-    "seconds": 44.765,
-    "bytes": 1854388,
-    "sha256": "cb691df5c207ba51cd72854d0c0b9ba9c5ec26164a1c67da111ebc0be7ae9317",
+    "seconds": 41.25,
+    "bytes": 2741336,
+    "sha256": "33d0c36689eceb2f572e78549645605f61562783c4c2534e30d2f8fd6b39d4d8",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
-      "version": "v1.1.46",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -426,9 +482,9 @@
       "repo": "Scorsync/reel",
       "sha": "4015665cce6d598923c16aef23ce13341506a232",
       "video": "support-go-live-walkthrough",
-      "render": "2026-12-23T08-24-52-841Z-1280x800.mp4"
+      "render": "2026-12-25T13-41-37-189Z-1280x800.mp4"
     },
-    "docs_base_sha": "04f5de601dce3452cb242795f89a8270be202717",
+    "docs_base_sha": "72855c3cd60e017dfc119d2d3272fd6ce5835de3",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -437,8 +493,9 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 1382,
+      "frames": 733,
       "checkpoints": [
+        "meet-builder",
         "command-center",
         "ready-to-start",
         "scoring",
@@ -448,13 +505,13 @@
         "live",
         "no-session"
       ],
-      "recorded_seconds": 59.04
+      "recorded_seconds": 40.22
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
-      "node": "v25.6.0",
+      "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/go-live-walkthrough/v202612230823/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/go-live-walkthrough/v202612251340/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
