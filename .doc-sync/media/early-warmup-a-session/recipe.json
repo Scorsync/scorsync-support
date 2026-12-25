@@ -7,7 +7,7 @@
   "seed_stage": "build",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'] { display: none !important; } .fi-no, .fi-no-notification { display: none !important; } .sc-tooltip, [popover=hint] { display: none !important; }",
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer], [data-testid='host-tour-offer'], [data-testid='host-tour'], .sc-help-card { display: none !important; } .fi-no, .fi-no-notification, .sc-toast { display: none !important; } .sc-tooltip, [popover=hint] { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -54,7 +54,7 @@
     {
       "click": "role=region[name='Session 2'] >> role=button[name^='Warm-up 3:10']",
       "zoom": 1.2,
-      "hold": 200,
+      "hold": 0,
       "checkpoint": "warm-up-editor"
     },
     {
@@ -91,13 +91,13 @@
     {
       "scroll": "text=Session 2 warm-up from 2:40 PM · TRA in use >> nth=0",
       "zoom": 1,
-      "hold": 300
+      "hold": 300,
+      "caption": "A flight that uses a picked apparatus then shows a warning chip."
     },
     {
       "wait": "text=Session 2 warm-up from 2:40 PM · TRA in use >> nth=0",
-      "caption": "A flight that uses a picked apparatus then shows a warning chip.",
       "zoom": 1.6,
-      "hold": 3600,
+      "hold": 3000,
       "checkpoint": "chip"
     }
   ],
