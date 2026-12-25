@@ -1,0 +1,44 @@
+{
+  "slug": "check-network-from-laptop",
+  "kind": "clip",
+  "title": "Open Network diagnostics on Scorsync Desktop",
+  "page": "src/content/docs/offline-host/check-your-network.mdx",
+  "anchor": "## Check from the laptop",
+  "seed_stage": "build",
+  "serve": {"host": "localhost", "env": {"SCORSYNC_DEPLOYMENT": "venue"}},
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important} .fi-no,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {"goto": "/dev-login/admin"},
+    {"goto": "/admin/meet-picker"},
+    {"click": "role=button[name='Scorsync Demo Invitational' s]"},
+    {"goto": "/admin/meet-builder"},
+    {"click": "role=button[name='Not now']", "optional": true},
+    {"click": "role=button[name='Close checklist']", "optional": true},
+    {"wait": ".fi-user-menu-trigger"},
+    {"pause": 600}
+  ],
+  "steps": [
+    {"hover": ".fi-user-menu-trigger", "zoom": 1.3, "hold": 500, "checkpoint": "builder"},
+    {"click": ".fi-user-menu-trigger", "zoom": 1.3, "hold": 300},
+    {"wait": "[data-testid=organization-tools-toggle]", "zoom": 1.3, "hold": 300, "checkpoint": "menu"},
+    {"click": "[data-testid=organization-tools-toggle]", "zoom": 1.3, "hold": 300},
+    {"wait": "[data-testid=organization-tool-network-diagnostics]", "hold": 0},
+    {"hover": "[data-testid=organization-tool-network-diagnostics]", "zoom": 1.3, "hold": 600, "checkpoint": "tools"},
+    {"click": "[data-testid=organization-tool-network-diagnostics]", "zoom": 1.2, "hold": 0},
+    {"wait": "[data-setup-diagnostics]", "hold": 0},
+    {"waitHidden": "text=Checking from this device…", "hold": 0},
+    {"wait": "[data-setup-diagnostics]", "zoom": 1.3, "hold": 2200, "checkpoint": "diagnostics"}
+  ],
+  "mask": ["[data-diagnostics-tablet] svg", "[data-check-value]"],
+  "text_mask": [
+    "\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}(:\\d+)?",
+    "localhost(:\\d+)?",
+    "\\d+(\\.\\d+)? ?(Mbps|ms|KB|MB|s)\\b",
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "just now",
+    "\\d+ (seconds?|minutes?|min|hours?|days?)( ago)?"
+  ],
+  "end_hold": 300
+}
