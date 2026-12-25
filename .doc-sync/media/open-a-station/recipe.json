@@ -7,7 +7,7 @@
   "seed_stage": "run",
   "viewport": "1280x800",
   "scale": 2,
-  "style": "[data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} .fi-no{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} .sc-access-code__code,.sc-access-code__qr,[data-testid^='station-code-'],[data-testid='sign-in-code']{filter:blur(16px) !important}",
+  "style": "[data-testid='host-tour-offer'],[data-testid='host-tour'],[data-checklist-offer]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} .fi-no{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} #herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
   "setup": [
     {
       "goto": "/dev-login/admin"
@@ -32,6 +32,10 @@
     {
       "click": "role=button[name='Hide badge for this session']",
       "optional": true
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
+      "optional": true
     }
   ],
   "steps": [
@@ -44,7 +48,7 @@
     {
       "click": "role=navigation >> role=link[name='Stations']",
       "zoom": 1.2,
-      "hold": 100
+      "hold": 0
     },
     {
       "wait": "[data-testid=station-row-announcer]",
@@ -60,7 +64,7 @@
     {
       "click": "[data-testid=show-qr-announcer]",
       "zoom": 1.2,
-      "hold": 100
+      "hold": 0
     },
     {
       "wait": "[data-testid=access-modal]",
@@ -80,7 +84,7 @@
     {
       "click": "[data-testid=close-access-modal]",
       "zoom": 1.15,
-      "hold": 100
+      "hold": 0
     },
     {
       "wait": "[data-testid=station-state-announcer]:has-text('Active')",
