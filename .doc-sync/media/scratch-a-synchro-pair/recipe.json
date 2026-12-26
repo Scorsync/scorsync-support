@@ -1,0 +1,155 @@
+{
+  "slug": "scratch-a-synchro-pair",
+  "kind": "clip",
+  "title": "Scratch a synchro pair",
+  "page": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+  "anchor": "## Scratch a synchro pair",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour'],.sc-help-card{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder?view=synchro"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "[data-test=synchro-add]"
+    },
+    {
+      "click": "text=Aiden Anderson >> visible=true"
+    },
+    {
+      "click": "text=Ethan Diaz >> visible=true"
+    },
+    {
+      "select": "select:has(option:text-is(\"Level 8\")) >> visible=true",
+      "value": "Level 8"
+    },
+    {
+      "click": "[data-test=synchro-create]"
+    },
+    {
+      "wait": "[data-test=synchro-scratch]"
+    },
+    {
+      "click": "[data-test=synchro-close]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "pause": 600
+    }
+  ],
+  "steps": [
+    {
+      "wait": "role=navigation[name='Meet Builder'] >> role=link[name='Athletes']",
+      "zoom": 1.4,
+      "hold": 500,
+      "checkpoint": "schedule"
+    },
+    {
+      "click": "role=navigation[name='Meet Builder'] >> role=link[name='Athletes']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "[data-test=athletes-tabs]",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "click": "[data-test=athletes-tabs] >> text=Synchro",
+      "zoom": 1.4,
+      "hold": 0,
+      "checkpoint": "athletes"
+    },
+    {
+      "wait": "[data-test=synchro-open] >> nth=0",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "click": "[data-test=synchro-open] >> nth=0",
+      "zoom": 1.3,
+      "hold": 0,
+      "checkpoint": "synchro-list"
+    },
+    {
+      "wait": "[data-test=synchro-scratch]",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "click": "[data-test=synchro-scratch]",
+      "zoom": 1.3,
+      "hold": 0,
+      "checkpoint": "pair-drawer"
+    },
+    {
+      "wait": "[data-testid=action-confirm-submit]",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=action-confirm-dialog] >> [data-testid=action-confirm-message]",
+      "zoom": 1.25,
+      "hold": 600,
+      "checkpoint": "scratch-confirm"
+    },
+    {
+      "click": "[data-testid=action-confirm-submit]",
+      "hold": 0
+    },
+    {
+      "waitHidden": "[data-testid=action-confirm-dialog]",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "wait": "[data-test=synchro-unscratch]",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "hover": "[data-test=synchro-card] .sc-text--caption >> nth=-1",
+      "hold": 0
+    },
+    {
+      "wait": "[data-test=synchro-card]",
+      "zoom": 1.6,
+      "hold": 1800,
+      "checkpoint": "scratched"
+    }
+  ],
+  "mask": [
+    "[data-testid='meet-clock']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "Today|Day \\d+ of \\d+",
+    "\\d+ left",
+    "\\d+ devices? connected",
+    "\\b[A-Z][a-z]{2} \\d{1,2}(–(\\w{3} )?\\d{1,2})?, \\d{4}"
+  ],
+  "end_hold": 400
+}
