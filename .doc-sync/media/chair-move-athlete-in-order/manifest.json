@@ -1,0 +1,60 @@
+{
+  "slug": "chair-move-athlete-in-order",
+  "history": [],
+  "kind": "clip",
+  "title": "Move an athlete in the run order",
+  "page": "src/content/docs/judges/chair/reorder-dns-reinstate.mdx",
+  "anchor": "## Move an athlete in the order",
+  "current": {
+    "version": "v202612260902",
+    "reason": "new",
+    "recorded_at": "2026-12-26T09:22:56Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-move-athlete-in-order/v202612260902/chair-move-athlete-in-order.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-move-athlete-in-order/v202612260902/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 15.136,
+    "bytes": 1095162,
+    "sha256": "74e5dbc6111b2655aa45dbe3b038cca0f5d252774b4593ce92fa7d1f9473726f",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
+      "video": "support-chair-move-athlete-in-order",
+      "render": "2026-12-26T09-20-52-317Z-1194x834.mp4"
+    },
+    "docs_base_sha": "076974ed468e751f6ff8579a0528918b50eb358d",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 91,
+      "checkpoints": [
+        "flight",
+        "reorder-on",
+        "undo-bar",
+        "new-order"
+      ],
+      "recorded_seconds": 16.82
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/chair-move-athlete-in-order/v202612260902/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
