@@ -1,0 +1,62 @@
+{
+  "slug": "scratch-a-synchro-pair",
+  "history": [],
+  "kind": "clip",
+  "title": "Scratch a synchro pair",
+  "page": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+  "anchor": "## Scratch a synchro pair",
+  "current": {
+    "version": "v202612261530",
+    "reason": "new",
+    "recorded_at": "2026-12-26T15:38:46Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-a-synchro-pair/v202612261530/scratch-a-synchro-pair.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-a-synchro-pair/v202612261530/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 15.23,
+    "bytes": 892989,
+    "sha256": "c1b0dca0eee2f83e7c0109eb58f9a181492693391354abb1bc730ee5221c0ce8",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-scratch-a-synchro-pair",
+      "render": "2026-12-26T15-38-11-336Z-1280x800.mp4"
+    },
+    "docs_base_sha": "de8f4bdcb7fc0a285584585c2c6dbf2f886d0731",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 61,
+      "checkpoints": [
+        "schedule",
+        "athletes",
+        "synchro-list",
+        "pair-drawer",
+        "scratch-confirm",
+        "scratched"
+      ],
+      "recorded_seconds": 15.69
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/scratch-a-synchro-pair/v202612261530/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
