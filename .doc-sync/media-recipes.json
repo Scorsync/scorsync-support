@@ -248,10 +248,10 @@
       "crop": {
         "x": 96,
         "y": 325,
-        "width": 510,
+        "width": 660,
         "height": 345
       },
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/print-start-lists-print-menu.png": {
       "type": "screenshot",
@@ -276,7 +276,7 @@
         "screenshot element=section.sc-printouts >> visible=true"
       ],
       "crop": null,
-      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/help/images/tips-paper-backup.png": {
       "type": "screenshot",
@@ -449,7 +449,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-fill-the-next.png": {
       "type": "screenshot",
@@ -474,7 +474,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-judge-assignments.png": {
       "type": "screenshot",
@@ -499,7 +499,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-done.png": {
       "type": "screenshot",
@@ -524,7 +524,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-session-tab.png": {
       "type": "screenshot",
@@ -549,7 +549,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-panel-input.png": {
       "type": "screenshot",
@@ -575,12 +575,12 @@
         "screenshot fullPage=false"
       ],
       "crop": {
-        "x": 400,
+        "x": 555,
         "y": 330,
-        "width": 310,
-        "height": 400
+        "width": 465,
+        "height": 405
       },
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-judges-menu.png": {
       "type": "screenshot",
@@ -1766,7 +1766,7 @@
         "width": 1280,
         "height": 590
       },
-      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/go-live-run-floor-idle.png": {
       "type": "screenshot",
@@ -2026,7 +2026,7 @@
         "wait role=button[name='Scratch event']",
         "click role=button[name='No-show']",
         "click role=button[name='Scratch event']",
-        "wait text=Scratched from Tumbling · undo",
+        "wait text=Scratched from Tumbling",
         "screenshot fullPage=false"
       ],
       "crop": {
@@ -2035,7 +2035,7 @@
         "width": 830,
         "height": 800
       },
-      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-create-a-meet.png": {
       "type": "screenshot",
@@ -2130,7 +2130,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-create-meet-builder.png": {
       "type": "screenshot",
@@ -3084,7 +3084,7 @@
         "screenshot element=[data-testid=warmup-timers]"
       ],
       "crop": null,
-      "last_updated_commit": "0f8eab3802e03089142eedfac7de02001e895816"
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     },
     "src/content/docs/scoring-table/images/run-warm-up-timers-judge-button.png": {
       "type": "screenshot",
@@ -3920,6 +3920,112 @@
         "height": 610
       },
       "last_updated_commit": "621cad23e8828e820ba965256e894a0d92f65ea8"
+    },
+    "src/content/docs/scoring-table/images/mark-divisions-official-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/mark-divisions-official.mdx",
+      "description": "Sign off Level 8 · Girls · Trampoline as host? confirm on Finalize",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/finalize",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-testid=host-tour-offer],[data-checklist-offer]{display:none !important}</style>')",
+        "click tr:has-text('Level 8') >> role=button[name='Sign off as host']",
+        "wait role=button[name='Yes, sign off']",
+        "screenshot element=.fi-modal-window:visible"
+      ],
+      "crop": null,
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
+    },
+    "src/content/docs/scoring-table/images/mark-divisions-official-reopen.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/mark-divisions-official.mdx",
+      "description": "Reopen Level 8 · Girls · Trampoline? confirm on Finalize, with a Reason",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/finalize",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-testid=host-tour-offer],[data-checklist-offer]{display:none !important}</style>')",
+        "clickif tr:has-text('Level 8'):has-text('Girls') >> role=button[name='Sign off as host']",
+        "clickif role=button[name='Yes, sign off']",
+        "wait tr:has-text('Level 8'):has-text('Girls') >> role=button[name='Reopen']",
+        "click tr:has-text('Level 8'):has-text('Girls') >> role=button[name='Reopen']",
+        "wait role=button[name='Yes, reopen']",
+        "fill .fi-modal-window:visible textarea value=Late entry to add",
+        "screenshot element=.fi-modal-window:visible"
+      ],
+      "crop": null,
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
+    },
+    "src/content/docs/offline-host/images/setup-step-5-scorsync-com.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/offline-host/first-run-setup.mdx",
+      "description": "Setup step 5 of 6, scorsync.com (optional), Connected",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build; worktree .env SCORSYNC_DEPLOYMENT=venue plus SCORSYNC_DESKTOP_VERSION=1.0.0 and SCORSYNC_DESKTOP_PLATFORM=darwin (Desktop wording), then swt up; put .env back after",
+        "login_role": "admin",
+        "viewport": "1440x900",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /setup/online",
+        "wait text=Connection to scorsync.com",
+        "eval document.querySelectorAll('main *').forEach(e=>{if(e.children.length===0&&e.textContent.includes('scorsync-online.test'))e.textContent=e.textContent.replace('scorsync-online.test','scorsync.com')})",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
+    },
+    "src/content/docs/host/before-meet-day/images/build-your-meet-edit-awards-block.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
+      "description": "Edit awards block: Who gets awards on the left, When on the right",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "fill [data-test=start-time] input value=9:00 AM",
+        "press Enter",
+        "wait networkidle",
+        "click role=button[name='Award all divisions']",
+        "wait networkidle",
+        "click [data-test=awards-block-open] >> nth=0",
+        "wait text=Who gets awards",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
     }
   }
 }

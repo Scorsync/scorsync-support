@@ -100,11 +100,9 @@ On Scorsync Desktop, **Sync from USAG** needs the internet and a linked computer
 
 </Steps>
 
-To change an awards block, select it on the schedule. It opens with **Who gets awards** on the left and **When** on the right.
+To change an awards block, select its name on the schedule. **Edit awards block** opens with **Who gets awards** on the left and **When** on the right. Make your change, then select **Save changes**.
 
-:::review
-The **Award all divisions** message and the awards block editor come from scorsync PRs #3836 and #3831, not from walking the app: on the demo meet the button places nothing (its session has no start time saved). Check them on a meet you built yourself.
-:::
+![Edit awards block for Session 1: Who gets awards with L5 · F picked under Trampoline, and When with Show after Flight A and Start when Flight A ends ticked, then Save changes](./images/build-your-meet-edit-awards-block.png)
 
 ### Let a session warm up early
 
@@ -203,8 +201,11 @@ A session's panel appears only once the session has athletes in that event.
 ## If something goes wrong
 
 - **"Birthdate is required for a new athlete" in the CSV preview.** A new athlete in your file has no birthdate. Add it in a date like 2012-05-15, then select **Replace file**. An athlete already in the meet can keep a blank birthdate.
+- **"Gender is required for a new athlete" in the CSV preview.** A new athlete in your file has a blank **Sex** column. Fill it in, then select **Replace file**. Nothing is added until every row is fixed. An athlete already in the meet can keep a blank Sex.
 - **"Birthdate not recognized" in the CSV preview.** Write the date like 2012-05-15, 05/15/2012 or 05/15/12, then select **Replace file**.
 - **"AthleteID is required" in the CSV preview.** A row in your file has no AthleteID. The preview names the line. Give that athlete an AthleteID (a guest without a USA Gymnastics number can use GUEST-01), then add the file again. Nothing is added until every row has one.
+- **"Give the sessions a start time before awards."** No session has a start time saved yet, even if its box shows one. Type the start time in the box next to the session's name, such as 9:00 AM, and press Enter. Then select **Award all divisions** again.
+- **"… sessions have no start time, so they were skipped."** Awards were placed only in sessions with a start time. Type a start time for the others, then select **Award all divisions** again.
 - **"Schedule is locked"**. The schedule is locked. See [Lock the schedule](/host/before-meet-day/lock-the-schedule/#unlock-it), or for meet-day changes, [Meet-day changes](/host/meet-day-changes/).
 - **"Save your changes?" when you leave a Settings page.** You changed something on the page and didn't save it. Select **Save** to keep the change, **Discard** to drop it, or **Stay** to keep editing.
 
