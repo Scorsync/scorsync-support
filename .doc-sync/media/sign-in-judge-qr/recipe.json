@@ -1,0 +1,93 @@
+{
+  "slug": "sign-in-judge-qr",
+  "kind": "clip",
+  "title": "Sign a judge in with a QR code",
+  "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+  "anchor": "## A sign-in QR",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/stations"
+    }
+  ],
+  "steps": [
+    {
+      "pause": 600,
+      "checkpoint": "stations"
+    },
+    {
+      "hover": "role=link[name='Sign in someone']",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=link[name='Sign in someone']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=searchbox[name='Judge name, seat code or station']",
+      "hold": 0
+    },
+    {
+      "waitHidden": ".sc-skeleton >> nth=0",
+      "hold": 150,
+      "checkpoint": "desk"
+    },
+    {
+      "type": "role=searchbox[name='Judge name, seat code or station']",
+      "text": "Sarah",
+      "zoom": 1.3,
+      "hold": 400
+    },
+    {
+      "click": "role=dialog >> text=Sarah Chen",
+      "zoom": 1.3,
+      "hold": 300,
+      "checkpoint": "code"
+    },
+    {
+      "hover": "[data-testid=sign-in-code-show]",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "[data-testid=sign-in-code-show]",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=sign-in-code-present]",
+      "zoom": 1,
+      "hold": 0,
+      "checkpoint": "present"
+    }
+  ],
+  "style": "#herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}.sc-toast, .fi-no, [data-testid='host-tour'], [data-checklist-offer], .sc-tooltip, [popover=hint] { display: none !important; }",
+  "mask": [
+    "[data-testid=sign-in-code]",
+    "text=/\\d+ devices? connected/",
+    "[data-testid=sign-in-code-qr]",
+    "[data-testid=sign-in-code-fallback]",
+    "[data-testid=sign-in-code-present] svg"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\d{3} ?\\d{3}",
+    "\\b\\d{5}\\b",
+    "Code( \\d){6}",
+    "\\d+ devices? connected"
+  ],
+  "end_hold": 2200
+}
