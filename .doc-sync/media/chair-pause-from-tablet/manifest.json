@@ -1,0 +1,60 @@
+{
+  "slug": "chair-pause-from-tablet",
+  "history": [],
+  "kind": "clip",
+  "title": "Pause and resume from the chair's tablet",
+  "page": "src/content/docs/scoring-table/pause-and-resume.mdx",
+  "anchor": "## Pause or resume from the chair's tablet",
+  "current": {
+    "version": "v202612261017",
+    "reason": "new",
+    "recorded_at": "2026-12-26T10:19:24Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-pause-from-tablet/v202612261017/chair-pause-from-tablet.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-pause-from-tablet/v202612261017/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 14.055,
+    "bytes": 1227061,
+    "sha256": "d8b1b3b53ba48755f9068ac219db3498bba9e44a1ea73446dfad5ab3c945faf0",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
+      "video": "support-chair-pause-from-tablet",
+      "render": "2026-12-26T10-18-53-147Z-1194x834.mp4"
+    },
+    "docs_base_sha": "09d56659ffa897b12f72860609f028cf708527fd",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 533,
+      "checkpoints": [
+        "chair-home",
+        "flight",
+        "paused",
+        "resumed"
+      ],
+      "recorded_seconds": 14.06
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v25.6.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/chair-pause-from-tablet/v202612261017/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
