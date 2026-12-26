@@ -3348,7 +3348,7 @@
         "screenshot element=[data-test=board-toolbar]"
       ],
       "crop": null,
-      "last_updated_commit": "b70ecfa0c701b097dee0b6469176e66a60971b25"
+      "last_updated_commit": "621cad23e8828e820ba965256e894a0d92f65ea8"
     },
     "src/content/docs/host/meet-day-changes/images/approve-requests-coach-settings.png": {
       "type": "screenshot",
@@ -3888,6 +3888,38 @@
       ],
       "crop": null,
       "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+    },
+    "src/content/docs/host/before-meet-day/images/rehearse-delete-scores-confirm.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
+      "description": "Ready to start? on a Build meet that holds scores: 'Delete … scores and rehearse?' with Cancel and Delete and rehearse",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute '$m=App\\Models\\Meet::where(\"title\",\"like\",\"%Demo Invitational%\")->first(); App\\Models\\Meet::query()->whereKey($m->id)->update([\"stage\"=>\"build\"]); App\\Models\\AwardPresentation::whereIn(\"award_ceremony_id\",App\\Models\\AwardCeremony::where(\"meet_id\",$m->id)->pluck(\"id\"))->update([\"status\"=>\"pending\",\"called_at\"=>null]);' && php artisan cache:clear",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "eval document.head.insertAdjacentHTML('beforeend','<style>#herd-ai-host,.fi-no,[data-testid=host-tour],[data-checklist-offer]{display:none !important}</style>')",
+        "click role=button[name='Start rehearsal']",
+        "wait text=and rehearse?",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 610
+      },
+      "last_updated_commit": "621cad23e8828e820ba965256e894a0d92f65ea8"
     }
   }
 }
