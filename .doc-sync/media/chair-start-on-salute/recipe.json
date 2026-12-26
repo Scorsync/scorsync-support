@@ -1,0 +1,104 @@
+{
+  "slug": "chair-start-on-salute",
+  "kind": "clip",
+  "title": "Start each routine on the salute",
+  "page": "src/content/docs/judges/chair/index.mdx",
+  "anchor": "## Start each routine on the salute",
+  "seed_stage": "run",
+  "viewport": "1180x820",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour']{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/settings/scoring"
+    },
+    {
+      "click": "role=switch[name='Require salute']"
+    },
+    {
+      "click": "role=button[name='Save'] >> visible=true >> nth=0"
+    },
+    {
+      "pause": 1500
+    },
+    {
+      "eval": "(async()=>{const t=decodeURIComponent((document.cookie.match(/XSRF-TOKEN=([^;]+)/)||[])[1]||'');await fetch('/logout',{method:'POST',credentials:'include',headers:{'X-XSRF-TOKEN':t,'Accept':'text/html'}});})()"
+    },
+    {
+      "pause": 1500
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[1].panel_id}}/CH"
+    },
+    {
+      "pause": 1000
+    },
+    {
+      "eval": "location.href = '{{state:panels[1].next_entry_score_url}}'.replace('/judge/score/', '/judge/command/')"
+    },
+    {
+      "wait": "[data-testid=salute-waiting]"
+    },
+    {
+      "pause": 600
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=heading[level=2] >> nth=0",
+      "zoom": 1.4,
+      "hold": 600,
+      "checkpoint": "waiting"
+    },
+    {
+      "hover": "[data-testid=salute-waiting]",
+      "zoom": 1.4,
+      "hold": 700
+    },
+    {
+      "hover": "role=button[name='Start' s]",
+      "zoom": 1.2,
+      "hold": 200
+    },
+    {
+      "click": "role=button[name='Start' s]",
+      "zoom": 1.2,
+      "hold": 1800,
+      "checkpoint": "running"
+    },
+    {
+      "click": "role=button[name^='Stop ']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Resume']",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "wait": "text=/^\\d{2}:\\d{2}\\.\\d{2}$/ >> visible=true",
+      "zoom": 1.5,
+      "hold": 1500,
+      "checkpoint": "stopped"
+    }
+  ],
+  "mask": [
+    "text=/\\d{2}:\\d{2}\\.\\d{2}/"
+  ],
+  "text_mask": [
+    "\\d{2}:\\d{2}\\.\\d{2}",
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "Eli Irwin|[A-Z][a-z]+ [A-Z][a-z]+(?= Riverside)"
+  ],
+  "end_hold": 500
+}

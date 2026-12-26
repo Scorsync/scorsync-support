@@ -1,0 +1,59 @@
+{
+  "slug": "chair-start-on-salute",
+  "history": [],
+  "kind": "clip",
+  "title": "Start each routine on the salute",
+  "page": "src/content/docs/judges/chair/index.mdx",
+  "anchor": "## Start each routine on the salute",
+  "current": {
+    "version": "v202612261441",
+    "reason": "new",
+    "recorded_at": "2026-12-26T14:43:52Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-start-on-salute/v202612261441/chair-start-on-salute.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-start-on-salute/v202612261441/poster.jpg",
+    "captions": null,
+    "width": 1180,
+    "height": 820,
+    "seconds": 13.474,
+    "bytes": 513985,
+    "sha256": "a27e285d55e010423485fa67b1fbd12bafcb778e1ed3f9e4c09f14dc5425fcbc",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-chair-start-on-salute",
+      "render": "2026-12-26T14-42-59-811Z-1180x820.mp4"
+    },
+    "docs_base_sha": "894c4600da9f3793e06422dd1a84b9ce1aafbfb5",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1180,
+        "height": 820
+      },
+      "scale": 2,
+      "frames": 435,
+      "checkpoints": [
+        "waiting",
+        "running",
+        "stopped"
+      ],
+      "recorded_seconds": 17.76
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/chair-start-on-salute/v202612261441/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
