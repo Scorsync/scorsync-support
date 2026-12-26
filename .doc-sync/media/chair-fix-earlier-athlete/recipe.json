@@ -1,0 +1,148 @@
+{
+  "slug": "chair-fix-earlier-athlete",
+  "kind": "walkthrough",
+  "title": "Fix an athlete you've already moved past",
+  "page": "src/content/docs/judges/chair/override-and-penalties.mdx",
+  "anchor": "## Fix an athlete you've already moved past",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no,.sc-toast{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important} [data-testid=command-bar]{padding-bottom:110px !important}",
+  "setup": [
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Start Scoring']"
+    },
+    {
+      "wait": "text=Judge scores"
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=button[name='Back to flight']",
+      "caption": "Select Back to flight in the bottom bar.",
+      "zoom": 1.3,
+      "hold": 900,
+      "checkpoint": "command-center"
+    },
+    {
+      "click": "role=button[name='Back to flight']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name^='Pass 1 for Noah Diaz']",
+      "caption": "In the run order, tap the earlier athlete's P1.",
+      "hold": 0,
+      "checkpoint": "flight"
+    },
+    {
+      "hover": "role=button[name^='Pass 1 for Noah Diaz']",
+      "zoom": 1.4,
+      "hold": 1400
+    },
+    {
+      "click": "role=button[name^='Pass 1 for Noah Diaz']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Override mark for E1']",
+      "caption": "The scoring screen opens for that athlete.",
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=athlete-rail] h2",
+      "zoom": 1.3,
+      "hold": 2700,
+      "checkpoint": "earlier-athlete"
+    },
+    {
+      "hover": "role=button[name='Override mark for E1']",
+      "caption": "Select Override on the E1 card.",
+      "zoom": 1.4,
+      "hold": 400
+    },
+    {
+      "click": "role=button[name='Override mark for E1']",
+      "zoom": 1.4,
+      "hold": 200
+    },
+    {
+      "type": "role=textbox[name='Mark for E1']",
+      "text": "9.0",
+      "caption": "Type the new mark, then select the check mark.",
+      "zoom": 1.4,
+      "hold": 1600
+    },
+    {
+      "click": "role=button[name='Confirm mark for E1']",
+      "zoom": 1.4,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Override mark for E1']",
+      "caption": "The card shows the new mark.",
+      "zoom": 1.4,
+      "hold": 2000,
+      "checkpoint": "overridden"
+    },
+    {
+      "hover": "role=button[name='Back to flight']",
+      "caption": "Select Back to flight.",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Back to flight']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name$='not scored, open to score'] >> nth=0",
+      "caption": "Tap the current athlete's pass. The judges' tablets go back to that athlete.",
+      "hold": 0,
+      "checkpoint": "flight-again"
+    },
+    {
+      "hover": "role=button[name$='not scored, open to score'] >> nth=0",
+      "zoom": 1.4,
+      "hold": 3500
+    },
+    {
+      "click": "role=button[name$='not scored, open to score'] >> nth=0",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Enter mark for E1']",
+      "caption": "The scoring screen opens for the current athlete.",
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=athlete-rail] h2",
+      "zoom": 1.3,
+      "hold": 3300,
+      "checkpoint": "current-athlete"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?(\\.\\d{2})?( ?[AP]M)?",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "On deck #\\d+ [A-Z][a-z]+ [A-Z][a-z]+",
+    "\\d+ of \\d+ (passes|seats|in)\\b[^\\n]*",
+    "Waiting on [A-Z0-9, ]+"
+  ],
+  "end_hold": 400
+}
