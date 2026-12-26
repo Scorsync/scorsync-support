@@ -1,0 +1,60 @@
+{
+  "slug": "chair-out-of-range-flag",
+  "history": [],
+  "kind": "clip",
+  "title": "Deal with an out-of-range flag",
+  "page": "src/content/docs/judges/chair/out-of-range-flag.mdx",
+  "anchor": "## Deal with the flag",
+  "current": {
+    "version": "v202612261023",
+    "reason": "new",
+    "recorded_at": "2026-12-26T10:28:06Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-out-of-range-flag/v202612261023/chair-out-of-range-flag.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/chair-out-of-range-flag/v202612261023/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 15.95,
+    "bytes": 1017745,
+    "sha256": "0d9e8ccc0e218e0b61f60b32e6587a38217795b283d37f351d822e98161e1a16",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+      "version": "v1.1.49",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "4015665cce6d598923c16aef23ce13341506a232",
+      "video": "support-chair-out-of-range-flag",
+      "render": "2026-12-26T10-27-28-483Z-1194x834.mp4"
+    },
+    "docs_base_sha": "09d56659ffa897b12f72860609f028cf708527fd",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 82,
+      "checkpoints": [
+        "flagged",
+        "typed",
+        "flag-gone",
+        "next-athlete"
+      ],
+      "recorded_seconds": 16.13
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v25.6.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/chair-out-of-range-flag/v202612261023/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

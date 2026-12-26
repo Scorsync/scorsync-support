@@ -1,0 +1,290 @@
+{
+  "slug": "chair-out-of-range-flag",
+  "kind": "clip",
+  "title": "Deal with an out-of-range flag",
+  "page": "src/content/docs/judges/chair/out-of-range-flag.mdx",
+  "anchor": "## Deal with the flag",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no,.sc-toast{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Start Scoring']"
+    },
+    {
+      "wait": "text=Judge scores"
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/E1"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "role=button[name='Submit Score']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.5 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/E2"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "role=button[name='Submit Score']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.2 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/HD"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "wait": "role=button[name='Submit Score']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.1 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Deduct 0.0 on the active element']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/TF"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "click": "role=spinbutton[name='Routine time of flight in seconds']"
+    },
+    {
+      "type": "role=spinbutton[name='Routine time of flight in seconds']",
+      "text": "15.73"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/DD"
+    },
+    {
+      "click": "role=button[name='Go Now']"
+    },
+    {
+      "click": "role=button[name='Enter total instead']"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> role=button[name='6' s]"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> role=button[name='8' s]"
+    },
+    {
+      "click": "role=dialog[name='Enter the routine total'] >> role=button[name='Use this total']"
+    },
+    {
+      "click": "role=button[name='Submit Score']"
+    },
+    {
+      "wait": "role=button[name='Revise score']"
+    },
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "click": "role=link[name='Start Scoring']"
+    },
+    {
+      "wait": "[data-testid=e-range-alarm]"
+    },
+    {
+      "pause": 600
+    }
+  ],
+  "steps": [
+    {
+      "wait": "[data-testid=e-range-alarm]",
+      "zoom": 1.3,
+      "hold": 1300,
+      "checkpoint": "flagged"
+    },
+    {
+      "hover": "role=button[name='Override mark for E1']",
+      "zoom": 1.4,
+      "hold": 500
+    },
+    {
+      "click": "role=button[name='Override mark for E1']",
+      "zoom": 1.4,
+      "hold": 200
+    },
+    {
+      "type": "role=textbox[name='Mark for E1']",
+      "text": "8.7",
+      "zoom": 1.4,
+      "hold": 500,
+      "checkpoint": "typed"
+    },
+    {
+      "click": "role=button[name='Confirm mark for E1']",
+      "zoom": 1.4,
+      "hold": 0
+    },
+    {
+      "waitHidden": "[data-testid=e-range-alarm]",
+      "hold": 0
+    },
+    {
+      "hover": "text=Judge scores",
+      "zoom": 1.3,
+      "hold": 1200,
+      "checkpoint": "flag-gone"
+    },
+    {
+      "hover": "role=button[name='Confirm & next athlete']",
+      "zoom": 1.2,
+      "hold": 400
+    },
+    {
+      "click": "role=button[name='Confirm & next athlete']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Enter mark for E1']",
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Enter mark for E1']",
+      "zoom": 1.4,
+      "hold": 1500,
+      "checkpoint": "next-athlete"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?(\\.\\d{2})?( ?[AP]M)?",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "On deck #\\d+ [A-Z][a-z]+ [A-Z][a-z]+",
+    "\\d+ of \\d+ (passes|seats|in)\\b[^\\n]*",
+    "Waiting on [A-Z0-9, ]+"
+  ],
+  "end_hold": 400
+}
