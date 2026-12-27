@@ -44,7 +44,7 @@
   ],
   "steps": [
     {
-      "hover": "role=navigation >> role=link[name='Floor']",
+      "hover": "role=navigation >> role=link[name='Floor'] >> svg >> nth=0",
       "zoom": 1.5,
       "hold": 400,
       "caption": "Select Floor on the left.",
@@ -76,36 +76,36 @@
     {
       "hover": "[data-testid^=warmup-panel-]:has-text('Tumbling · A') >> [data-testid^=warmup-flight-]",
       "zoom": 1.15,
-      "hold": 1400,
+      "hold": 1600,
       "caption": "Check the flight on Tumbling · A."
     },
     {
       "hover": "[data-testid^=warmup-panel-]:has-text('Tumbling · A') >> [data-testid^=warmup-minutes-]",
-      "zoom": 1.4,
+      "zoom": 1.15,
       "hold": 900,
       "caption": "Check the minutes: 15."
     },
     {
       "hover": "[data-testid^=warmup-panel-]:has-text('Tumbling · A') >> [data-testid^=warmup-start-]",
-      "zoom": 1.4,
+      "zoom": 1.15,
       "hold": 500,
       "caption": "Select Start."
     },
     {
       "click": "[data-testid^=warmup-panel-]:has-text('Tumbling · A') >> [data-testid^=warmup-start-]",
-      "zoom": 1.3,
+      "zoom": 1.2,
       "hold": 0
     },
     {
-      "wait": "[data-testid^=warmup-panel-]:has-text('Held by Meet Control')",
+      "wait": "[data-testid^=warmup-panel-]:has-text('Held by Command Center')",
       "zoom": 1,
       "hold": 0
     },
     {
       "wait": "[data-testid^=warmup-panel-]:has-text('Tumbling · A') >> [data-testid^=warmup-clock-]",
       "zoom": 1.6,
-      "hold": 4100,
-      "caption": "The clock counts down. The row says Held by Meet Control.",
+      "hold": 4500,
+      "caption": "The clock counts down. The row says Held by Command Center.",
       "checkpoint": "timer-running"
     }
   ],
