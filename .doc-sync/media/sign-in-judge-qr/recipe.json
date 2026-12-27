@@ -54,17 +54,17 @@
     {
       "click": "role=dialog >> text=Sarah Chen",
       "zoom": 1.3,
-      "hold": 300,
+      "hold": 0,
       "checkpoint": "code"
     },
     {
       "hover": "[data-testid=sign-in-code-show]",
-      "zoom": 1.3,
-      "hold": 300
+      "zoom": 1.15,
+      "hold": 200
     },
     {
       "click": "[data-testid=sign-in-code-show]",
-      "zoom": 1.2,
+      "zoom": 1.1,
       "hold": 0
     },
     {
@@ -72,6 +72,11 @@
       "zoom": 1,
       "hold": 0,
       "checkpoint": "present"
+    },
+    {
+      "wait": "[data-testid=sign-in-code-present] svg >> nth=0",
+      "zoom": 1.15,
+      "hold": 0
     }
   ],
   "style": "#herd-ai-host { display: none !important; } [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}.sc-toast, .fi-no, [data-testid='host-tour'], [data-checklist-offer], .sc-tooltip, [popover=hint] { display: none !important; }",
@@ -89,5 +94,5 @@
     "Code( \\d){6}",
     "\\d+ devices? connected"
   ],
-  "end_hold": 2200
+  "end_hold": 1900
 }
