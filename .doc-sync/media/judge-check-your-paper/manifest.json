@@ -1,0 +1,58 @@
+{
+  "slug": "judge-check-your-paper",
+  "history": [],
+  "kind": "clip",
+  "title": "Check your scores against your paper",
+  "page": "src/content/docs/judges/check-your-paper.mdx",
+  "anchor": "## Steps",
+  "current": {
+    "version": "v202612270824",
+    "reason": "new: attempt 2, park cursor on Back to flight (h1 hover panned off the result)",
+    "recorded_at": "2026-12-27T08:26:43Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-check-your-paper/v202612270824/judge-check-your-paper.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/judge-check-your-paper/v202612270824/poster.jpg",
+    "captions": null,
+    "width": 1194,
+    "height": 834,
+    "seconds": 9.21,
+    "bytes": 503483,
+    "sha256": "776bd7635871d100c3638a24365e5f178295da51500a939240a368b7b24263e0",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-judge-check-your-paper",
+      "render": "2026-12-27T08-26-20-979Z-1194x834.mp4"
+    },
+    "docs_base_sha": "8a55776dd1f4289479380ca7bcf06e1cbc1708b7",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 32,
+      "checkpoints": [
+        "flight-review",
+        "checked"
+      ],
+      "recorded_seconds": 9.21
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/judge-check-your-paper/v202612270824/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
