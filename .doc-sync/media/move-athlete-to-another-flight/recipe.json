@@ -1,0 +1,125 @@
+{
+  "slug": "move-athlete-to-another-flight",
+  "kind": "clip",
+  "title": "Move an athlete to another flight",
+  "page": "src/content/docs/host/meet-day-changes/change-level-or-flight.mdx",
+  "anchor": "## Move to another flight",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour'],[data-testid='host-tour-offer'],[data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important}",
+  "settle_ignore": [
+    "/livewire-[^/]+/update"
+  ],
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Hide badge for this session']",
+      "optional": true
+    },
+    {
+      "press": "ControlOrMeta+k"
+    },
+    {
+      "type": "role=combobox[name='Search athletes, gyms, judges']",
+      "text": "James Anderson"
+    },
+    {
+      "click": "role=option[name=/James Anderson/]"
+    },
+    {
+      "wait": "role=button[name='Meet-day changes']"
+    }
+  ],
+  "steps": [
+    {
+      "pause": 300,
+      "checkpoint": "athlete"
+    },
+    {
+      "hover": "role=button[name='Meet-day changes']",
+      "zoom": 1.3,
+      "hold": 400
+    },
+    {
+      "click": "role=button[name='Meet-day changes']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=region[name='Trampoline'] >> [data-testid^=athlete-drawer-move-]",
+      "hold": 0
+    },
+    {
+      "hover": "role=region[name='Trampoline'] >> text=/Flight F/",
+      "zoom": 1.3,
+      "hold": 600,
+      "checkpoint": "drawer"
+    },
+    {
+      "click": "role=region[name='Trampoline'] >> [data-testid^=athlete-drawer-move-]",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Flight P Data Entry Session']",
+      "zoom": 1.3,
+      "hold": 600,
+      "checkpoint": "targets"
+    },
+    {
+      "click": "role=button[name='Flight P Data Entry Session']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Undo']",
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Undo']",
+      "zoom": 1.3,
+      "hold": 900
+    },
+    {
+      "hover": "role=region[name='Trampoline'] >> text=Level 10 · Boys",
+      "zoom": 1.3,
+      "hold": 1500,
+      "checkpoint": "moved"
+    }
+  ],
+  "mask": [
+    "[data-testid='meet-clock']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(on time|(\\d+[dhm] )+(ahead|behind))",
+    "\\d+ devices? connected",
+    "\\d+ min (late|early)",
+    "DOB [A-Z][a-z]{2} \\d{1,2}"
+  ],
+  "end_hold": 400
+}
