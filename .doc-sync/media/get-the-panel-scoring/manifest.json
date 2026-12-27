@@ -1,0 +1,61 @@
+{
+  "slug": "get-the-panel-scoring",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Get the panel scoring",
+  "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+  "anchor": "## Get the panel scoring",
+  "current": {
+    "version": "v202612271041",
+    "reason": "new",
+    "recorded_at": "2026-12-27T10:52:50Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/get-the-panel-scoring/v202612271041/get-the-panel-scoring.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/get-the-panel-scoring/v202612271041/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/get-the-panel-scoring/v202612271041/captions.vtt",
+    "width": 1194,
+    "height": 834,
+    "seconds": 29.315,
+    "bytes": 1471145,
+    "sha256": "50af6f7634decb60aa0aab4d4550cbe34a3f7d0a157452cfea585da32088a87c",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-get-the-panel-scoring",
+      "render": "2026-12-27T10-51-32-186Z-1194x834.mp4"
+    },
+    "docs_base_sha": "401e281333903a220ba32bc0010576170f58f218",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1194,
+        "height": 834
+      },
+      "scale": 2,
+      "frames": 1137,
+      "checkpoints": [
+        "dashboard",
+        "flight",
+        "command",
+        "judge",
+        "sent"
+      ],
+      "recorded_seconds": 43.85
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/get-the-panel-scoring/v202612271041/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

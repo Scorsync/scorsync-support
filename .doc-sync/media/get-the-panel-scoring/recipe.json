@@ -1,0 +1,127 @@
+{
+  "slug": "get-the-panel-scoring",
+  "kind": "walkthrough",
+  "title": "Get the panel scoring",
+  "page": "src/content/docs/scoring-table/get-judges-signed-in.mdx",
+  "anchor": "## Get the panel scoring",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 2,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important} .sc-workzone--fit{padding-bottom:130px !important;box-sizing:border-box !important}",
+  "setup": [
+    {
+      "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
+    },
+    {
+      "click": "role=button[name='Go Now']",
+      "optional": true
+    },
+    {
+      "wait": "role=heading[name='Dashboard']"
+    },
+    {
+      "pause": 400
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=link[name^='Open Flight']",
+      "caption": "On the chair's tablet, select Open Flight.",
+      "zoom": 1.3,
+      "hold": 1500,
+      "checkpoint": "dashboard"
+    },
+    {
+      "click": "role=link[name^='Open Flight']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=row[selected] >> role=button[name^='Pass 1']",
+      "hold": 0
+    },
+    {
+      "hover": "role=row[selected] >> role=button[name^='Pass 1']",
+      "caption": "Next to the athlete who is up, select P1 Score.",
+      "zoom": 1.3,
+      "hold": 1500,
+      "checkpoint": "flight"
+    },
+    {
+      "click": "role=row[selected] >> role=button[name^='Pass 1']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "text=Judge scores",
+      "hold": 0
+    },
+    {
+      "wait": "text=Judge scores",
+      "caption": "The athlete opens. Every judge shows Waiting.",
+      "zoom": 1.2,
+      "hold": 2800,
+      "checkpoint": "command"
+    },
+    {
+      "eval": "(async()=>{await fetch('/dev/seat/{{state:panels[0].panel_id}}/E1',{credentials:'include'});location.href='{{state:panels[0].next_entry_score_url}}'.replace(/^https?:\\/\\/[^/]+/,'');})()",
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Submit Score']",
+      "hold": 0
+    },
+    {
+      "wait": "text=Submit Score",
+      "hold": 800,
+      "checkpoint": "judge",
+      "caption": "Each judge's tablet opens the athlete. They enter their marks."
+    },
+    {
+      "hover": "text=Mark every performed element",
+      "zoom": 1.2,
+      "hold": 300
+    },
+    {
+      "eval": "(async()=>{const b=document.querySelector(\"button[aria-label='Deduct 0.1 on the active element']\");for(let i=0;i<10;i++){b.click();await new Promise(r=>setTimeout(r,200));}})()",
+      "hold": 300
+    },
+    {
+      "hover": "role=button[name='Submit Score']",
+      "caption": "Each judge selects Submit Score.",
+      "zoom": 1.2,
+      "hold": 900
+    },
+    {
+      "click": "role=button[name='Submit Score']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=judge-sent-to-chair]",
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=judge-sent-to-chair]",
+      "caption": "The tablet shows the score sent to the chair.",
+      "zoom": 1.4,
+      "hold": 3000,
+      "checkpoint": "sent"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?(\\.\\d{2})?( ?[AP]M)?",
+    "Waiting on [A-Z0-9, ]+",
+    "(E1|E2|DD|HD|TF)(, (E1|E2|DD|HD|TF))*",
+    "\\d+ of \\d+ (seats|in)\\b[^\\n]*",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "Day \\d+ of \\d+",
+    "\\bToday\\b",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2} \\d{1,2}\\b",
+    "[A-Z][a-z]+ \\d{1,2}, \\d{4}",
+    "Waiting on [A-Z]+"
+  ],
+  "end_hold": 400
+}
