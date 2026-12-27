@@ -146,7 +146,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
     },
     "src/content/docs/judges/images/fix-a-score-resent.png": {
       "type": "screenshot",
@@ -371,7 +371,7 @@
         "width": 1194,
         "height": 734
       },
-      "last_updated_commit": "5b4c4f2b14ea1f48f11f9f8f4b51c561bbdfc6e7"
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
     },
     "src/content/docs/host/before-meet-day/images/go-live-cant-return-to-build.png": {
       "type": "screenshot",
@@ -651,7 +651,7 @@
     "src/content/docs/scoring-table/images/getting-started-run-labelled.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/scoring-table/index.mdx",
-      "description": "Command Center Floor › Schedule with 8 numbered labels: meet name, Meet Builder/Command Center, clock, left list, Schedule/To-Do + search, panel name, ⋯ menu, latest scores strip",
+      "description": "Command Center Floor › Schedule (Warm-up timers collapsed): day heading, session panel; 8 numbered labels: meet name, Meet Builder/Command Center, clock, left list, Schedule/To-Do + search, panel name, ⋯ menu, latest scores strip",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run",
@@ -667,11 +667,13 @@
         "clickif role=button[name='Not now']",
         "wait role=button[name='Trampoline A']",
         "wait networkidle",
+        "clickif role=button[name='Warm-up timers'][expanded=true]",
+        "wait networkidle",
         "eval const F=(t,sel='a,button')=>[...document.querySelectorAll(sel)].find(e=>e.offsetParent!==null&&((e.getAttribute('aria-label')||'').startsWith(t)||e.innerText.trim().startsWith(t)));const B=(e,n,dx=0,dy=0,side='right')=>{const r=e.getBoundingClientRect();const b=document.createElement('div');b.textContent=n;Object.assign(b.style,{position:'fixed',left:((side==='left'?r.left:r.right)+dx-11)+'px',top:(r.top+dy-11)+'px',width:'22px',height:'22px',borderRadius:'50%',background:'#d4111e',color:'#fff',font:'700 13px/22px system-ui,sans-serif',textAlign:'center',zIndex:99999,boxShadow:'0 0 0 2px #fff'});document.body.appendChild(b);};B(F('LIVE'),1,2,4);B(F('Command Center','a'),2,12,4);B([...document.querySelectorAll('button')].find(e=>/\\d:\\d\\d:\\d\\d/.test(e.innerText)),3,6,4);B(F('Floor','a'),4,-4,6);B(F('To-Do','a'),5,12,4);B(F('Trampoline A','button'),6,118,4,'left');B(F('More','button'),7,2,4);B(F('Pause latest scores','button'),8,-222,2,'left');",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "0968d6491f358f221ff0844bece5cb9c3db00b83"
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
     },
     "src/content/docs/help/images/tips-run-triage-view.png": {
       "type": "screenshot",
@@ -4026,6 +4028,401 @@
       ],
       "crop": null,
       "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
+    },
+    "src/content/docs/judges/images/execution-entering-element-1.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Execution pad: Entering Element 1, ten elements, Instability, keys 0 to .5",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "wait text=Entering Element 1",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/execution-next-element.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Element 1 marked -0.1, Element 2 highlighted",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "wait text=Entering Element 2",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/execution-zero.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Elements 1 to 3 marked, 0.0 on Element 3",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "wait text=Entering Element 4",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/execution-blank.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Element 4 left blank, outlined red; submit says Element 4 blank",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click text=\"Element 5\"",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "wait text=Element 4 blank",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/execution-instability.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "All ten elements and Instability marked, score 8.7, .4/.5 greyed for Instability",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Instability']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "wait text=8.7",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/hd-pad.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "HD pad: elements on the left, keys 0, .1, .3, .5",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/HD",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "wait text=Entering Element 1",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/hd-marks.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "All ten HD elements marked and the HD score",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/2/HD",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.3 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "wait text=9.4",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/synchro-pad.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Synchro pad: elements on the left, keys 0 to .5",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/5/SY1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "wait text=Entering Element 1",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/synchro-marks.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "All ten synchro elements marked and the synchro score",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/5/SY1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.0 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.1 on the active element']",
+        "click role=button[name='Deduct 0.2 on the active element']",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/scoring-table/images/start-a-session-floor-running.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/start-a-session.mdx",
+      "description": "Schedule (Block) scrolled to the flight on the floor: Flight F on Trampoline A shows Now · Pass 1 of 2, routines left, P1/P2 bars and the athlete on (seed-age \"No score in Nm\" stall flag removed by eval)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control",
+        "clickif role=button[name='Not now']",
+        "wait role=button[name='Trampoline A']",
+        "wait networkidle",
+        "clickif role=button[name='Warm-up timers'][expanded=true]",
+        "wait networkidle",
+        "eval [...document.querySelectorAll('*')].find(e=>e.children.length===0&&/^Now · Pass/.test(e.textContent.trim()))?.scrollIntoView({block:'center'})",
+        "wait networkidle",
+        "eval document.querySelectorAll('.sc-run-schedule [data-severity=\"2\"]').forEach(e=>e.matches('.sc-run-schedule__problem')?e.remove():e.removeAttribute('data-severity'))",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 560
+      },
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/scoring-table/images/pause-and-resume-floor-paused.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/pause-and-resume.mdx",
+      "description": "Schedule after Pause flight on Trampoline A: the flight's cell on its row says Paused",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run (pauses Trampoline A's flight: shoot after start-a-session-floor-running.png)",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control",
+        "clickif role=button[name='Not now']",
+        "wait role=button[name='Trampoline A']",
+        "wait networkidle",
+        "clickif role=button[name='Warm-up timers'][expanded=true]",
+        "wait networkidle",
+        "click role=button[name='Trampoline A']",
+        "wait role=button[name=/^(Pause|Resume) flight$/]",
+        "clickif role=button[name='Pause flight']",
+        "wait role=button[name='Resume flight']",
+        "press Escape",
+        "waithidden role=button[name='Resume flight']",
+        "eval [...document.querySelectorAll('*')].find(e=>e.children.length===0&&/^Paused/.test(e.textContent.trim()))?.scrollIntoView({block:'center'})",
+        "wait networkidle",
+        "hover role=link[name='Floor']",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 440
+      },
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/tumbling-execution.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Tumbling E1 pad: eight elements and Instability, keys 0 to .5",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/3/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "wait text=Entering Element 1",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/judges/images/double-mini-execution.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/judges/enter-your-marks.mdx",
+      "description": "Double Mini E1 pad: two elements and Instability, keys 0 to .5",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "dark"
+      },
+      "steps": [
+        "goto /dev/seat/4/E1",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait role=button[name='Submit Score']",
+        "wait text=Entering Element 1",
+        "screenshot fullPage=false"
+      ],
+      "crop": null,
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/scoring-table/images/pause-and-resume-judge-paused.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/scoring-table/pause-and-resume.mdx",
+      "description": "Trampoline E2 scoring screen with the Scoring paused. Your entry stays on this device. banner (top of the screen)",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=run, then pause-and-resume-floor-paused.png (pauses Trampoline A's flight)",
+        "login_role": null,
+        "viewport": "1194x834",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /dev/seat/2/E2",
+        "goto /judge",
+        "clickif role=button[name='Go Now']",
+        "wait text=Scoring paused",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1194,
+        "height": 220
+      },
+      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
     }
   }
 }

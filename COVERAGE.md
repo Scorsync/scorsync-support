@@ -19,7 +19,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/` | Getting started as a host | Host | 56, 71 | 10 | yes | 0 |
 | `/host/sign-up-for-scorsync-cloud/` | Sign up for Scorsync Cloud | Host | 56 | 3 | partly | 1 |
 | `/host/before-meet-day/` | Before meet day | Host | Hub | 0 | yes | 0 |
-| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 19 | partly | 2 |
+| `/host/before-meet-day/build-your-meet/` | Build your meet in Meet Builder | Host | 31–45 (summary; full guide is Later) | 19 | partly | 3 |
 | `/host/before-meet-day/rehearse/` | Rehearse your meet | Host | 70 | 8 | yes | 0 |
 | `/host/before-meet-day/print-judge-sign-in-sheets/` | Print judge sign-in sheets and data-entry cards | Host | 46, 47 | 4 | yes | 0 |
 | `/host/before-meet-day/lock-the-schedule/` | Lock the schedule | Host | 49, 124 | 4 | yes | 0 |
@@ -30,7 +30,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/host/before-meet-day/go-live/` | Start the meet | Host | 71, 72 | 6 | yes | 0 |
 | `/host/before-meet-day/scoring-settings/` | Set how the meet is scored | Host | New (Settings › Scoring; ties 66) | 4 | partly | 4 |
 | `/host/meet-day-changes/` | Meet-day changes | Host | Hub | 0 | yes | 0 |
-| `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 8 | partly | 1 |
+| `/host/meet-day-changes/scratch-an-athlete/` | Scratch an athlete | Host | 80 | 8 | partly | 2 |
 | `/host/meet-day-changes/add-a-late-entry/` | Add a late entry | Host | 82 | 6 | yes | 0 |
 | `/host/meet-day-changes/change-level-or-flight/` | Change an athlete's level or flight | Host | 83 | 3 | yes | 1 |
 | `/host/meet-day-changes/approve-requests/` | Approve or reject requests | Host | 86, 98 | 12 | partly | 2 |
@@ -48,7 +48,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/offline-host/score-without-internet/` | Score with no internet | Offline host | 28, 122, 123 | 2 | yes | 0 |
 | `/scoring-table/` | Getting started at the scoring table | Scoring table | 78, 79 | 4 | yes | 0 |
 | `/scoring-table/get-judges-signed-in/` | Get judges signed in and scoring | Scoring table, host | 59–62 | 14 | yes | 1 |
-| `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 4 | yes | 0 |
+| `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 4 | partly | 1 |
 | `/scoring-table/show-or-reset-a-pin/` | Show or reset a judge's PIN | Scoring table, host | 59, 65 | 3 | yes | 0 |
 | `/scoring-table/start-a-session/` | Start a session | Scoring table, chair | 74 | 4 | yes | 0 |
 | `/scoring-table/run-warm-up-timers/` | Run warm-up timers | Host, chair | New (warm-up timers, PR #3797) | 6 | yes | 0 |
