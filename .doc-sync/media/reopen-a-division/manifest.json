@@ -1,0 +1,60 @@
+{
+  "slug": "reopen-a-division",
+  "history": [],
+  "kind": "clip",
+  "title": "Reopen a division on Finalize",
+  "page": "src/content/docs/scoring-table/mark-divisions-official.mdx",
+  "anchor": "## Reopen a division",
+  "current": {
+    "version": "v202612271020",
+    "reason": "new",
+    "recorded_at": "2026-12-27T10:28:42Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/reopen-a-division/v202612271020/reopen-a-division.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/reopen-a-division/v202612271020/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 16.598,
+    "bytes": 1255808,
+    "sha256": "b826bf39d32ea54029667c826d1ccca04fedd8a147c889ecccd8580def3224cc",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-reopen-a-division",
+      "render": "2026-12-27T10-27-53-263Z-1280x800.mp4"
+    },
+    "docs_base_sha": "401e281333903a220ba32bc0010576170f58f218",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 461,
+      "checkpoints": [
+        "finalize",
+        "dialog",
+        "reopened",
+        "waiting"
+      ],
+      "recorded_seconds": 16.6
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/reopen-a-division/v202612271020/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
