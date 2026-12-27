@@ -1,27 +1,82 @@
 {
   "slug": "warm-up-timer-pause-stop",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612261458",
+      "reason": "new",
+      "recorded_at": "2026-12-26T15:09:04Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/warm-up-timer-pause-stop/v202612261458/warm-up-timer-pause-stop.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/warm-up-timer-pause-stop/v202612261458/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 18.724,
+      "bytes": 1002051,
+      "sha256": "04c9a87fa2278b69308ddbb79effe4b9049218001a653dd8e29434adc513b462",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
+        "version": "v1.1.49",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+        "video": "support-warm-up-timer-pause-stop",
+        "render": "2026-12-26T15-07-41-155Z-1280x800.mp4"
+      },
+      "docs_base_sha": "de8f4bdcb7fc0a285584585c2c6dbf2f886d0731",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 454,
+        "checkpoints": [
+          "timer-running",
+          "paused",
+          "added-minute",
+          "stop-confirm",
+          "stopped",
+          "undone"
+        ],
+        "recorded_seconds": 24.41
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.24.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/warm-up-timer-pause-stop/v202612261458/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "clip",
   "title": "Pause, stop and undo a warm-up timer",
   "page": "src/content/docs/scoring-table/run-warm-up-timers.mdx",
   "anchor": "## Pause, add a minute or stop",
   "current": {
-    "version": "v202612261458",
-    "reason": "new",
-    "recorded_at": "2026-12-26T15:09:04Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/warm-up-timer-pause-stop/v202612261458/warm-up-timer-pause-stop.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/warm-up-timer-pause-stop/v202612261458/poster.jpg",
+    "version": "v202612271328",
+    "reason": "drift: run row now says Held by Command Center (was Meet Control)",
+    "recorded_at": "2026-12-27T13:42:04Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/warm-up-timer-pause-stop/v202612271328/warm-up-timer-pause-stop.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/warm-up-timer-pause-stop/v202612271328/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 18.724,
-    "bytes": 1002051,
-    "sha256": "04c9a87fa2278b69308ddbb79effe4b9049218001a653dd8e29434adc513b462",
+    "seconds": 20.575,
+    "bytes": 1031788,
+    "sha256": "c94affcb0b0a332d7ce01675bf57042900d576f2e5d288ad0c0b3005a3bf01ca",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "621cad23e8828e820ba965256e894a0d92f65ea8",
-      "version": "v1.1.49",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
@@ -30,9 +85,9 @@
       "repo": "Scorsync/reel",
       "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
       "video": "support-warm-up-timer-pause-stop",
-      "render": "2026-12-26T15-07-41-155Z-1280x800.mp4"
+      "render": "2026-12-27T13-39-53-676Z-1280x800.mp4"
     },
-    "docs_base_sha": "de8f4bdcb7fc0a285584585c2c6dbf2f886d0731",
+    "docs_base_sha": "4a1c5230fcdbe271ad9803f27139fc1c3a280b62",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +96,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 454,
+      "frames": 1292,
       "checkpoints": [
         "timer-running",
         "paused",
@@ -50,13 +105,13 @@
         "stopped",
         "undone"
       ],
-      "recorded_seconds": 24.41
+      "recorded_seconds": 39.18
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/warm-up-timer-pause-stop/v202612261458/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/warm-up-timer-pause-stop/v202612271328/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
