@@ -50,9 +50,15 @@ The code stays the same all meet. Keep it at the table. If it may have been seen
 
 - **"This station was signed out. Type its code to open it again."** Select **Type the code**, and type the station's code.
 - **The card says Ready, not Active.** The code was shown, but no tablet has used it yet. Check the tablet and the code.
-- **"That code didn't work. Check the digits, or ask the meet host for a new one."** Check the code on the station's card.
+- **"That code or link is not active. Check it with the host and try again."** Check the code on the station's card.
+- **"Too many wrong codes. Scan the station QR, or ask the host."** Ten wrong codes on one phone or tablet lock that device only. The others go on. On **Stations**, the banner says "A phone is locked after 10 wrong codes" (or "Codes are locked at this meet" after many wrong codes). Select **Open codes again**. A locked TV says "Too many wrong codes. Ask the host to open codes again."
+- **"This meet is over"** on a station, a TV or a coach's link. Codes and coach links stop at the end of the day after the meet's last day. The page has one button, to the results.
 - **The card says "Old code hidden · New code".** The station was set up before 6-digit codes. Its old link still works. For a code, select **New code**, then **New code** again to confirm.
 - **A station must stop working.** Select **Revoke** on its card, then **Revoke station access**. The code, link and QR stop working and can't be restored.
+
+:::review
+The "This meet is over" line comes from scorsync PR #3977 (SCO-3761), not from walking the app: the demo meet is always today. Check it the day after a meet.
+:::
 
 ## Related
 
