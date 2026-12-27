@@ -1,0 +1,62 @@
+{
+  "slug": "change-level-and-flight-in-meet-builder",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Change level and flight together in Meet Builder",
+  "page": "src/content/docs/host/meet-day-changes/change-level-or-flight.mdx",
+  "anchor": "## Change level and flight together in Meet Builder",
+  "current": {
+    "version": "v202612271443",
+    "reason": "new",
+    "recorded_at": "2026-12-27T14:45:36Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-level-and-flight-in-meet-builder/v202612271443/change-level-and-flight-in-meet-builder.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-level-and-flight-in-meet-builder/v202612271443/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/change-level-and-flight-in-meet-builder/v202612271443/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 28.49,
+    "bytes": 1586400,
+    "sha256": "b5f0850fca235ff5816f5048249dc1b13d58a684ba7e06a37a3e6814d4fd8360",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-change-level-and-flight-in-meet-builder",
+      "render": "2026-12-27T14-44-35-335Z-1280x800.mp4"
+    },
+    "docs_base_sha": "5f07df11ad5629790c6fa2811136faa9da86c72f",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 301,
+      "checkpoints": [
+        "command-center",
+        "meet-builder",
+        "record",
+        "level",
+        "flight",
+        "applied"
+      ],
+      "recorded_seconds": 27.22
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/change-level-and-flight-in-meet-builder/v202612271443/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

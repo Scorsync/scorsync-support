@@ -1,0 +1,151 @@
+{
+  "slug": "change-level-and-flight-in-meet-builder",
+  "kind": "walkthrough",
+  "title": "Change level and flight together in Meet Builder",
+  "page": "src/content/docs/host/meet-day-changes/change-level-or-flight.mdx",
+  "anchor": "## Change level and flight together in Meet Builder",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour'],.sc-help-card{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important} [data-testid=athlete-search-results]{display:none !important} .sc-toast-region{translate:0 -120px !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "eval": "document.querySelector('[data-testid=host-tour-offer]')?.querySelectorAll('button').forEach(b => { if (b.textContent.trim() === 'Not now') b.click(); })"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
+      "optional": true
+    },
+    {
+      "pause": 400
+    }
+  ],
+  "steps": [
+    {
+      "hover": "role=link[name='Meet Builder']",
+      "zoom": 1.3,
+      "hold": 600,
+      "caption": "Select Meet Builder at the top.",
+      "checkpoint": "command-center"
+    },
+    {
+      "click": "role=link[name='Meet Builder']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "[placeholder='Find athlete']",
+      "zoom": 1,
+      "hold": 0,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "type": "[placeholder='Find athlete']",
+      "text": "Hope Jensen",
+      "zoom": 1.3,
+      "hold": 1800,
+      "caption": "Type the athlete's name in Find athlete and press Enter."
+    },
+    {
+      "press": "Enter",
+      "hold": 0
+    },
+    {
+      "wait": "[data-test=athlete-record]",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "wait": "[data-test=record-event][aria-label='Tumbling']",
+      "zoom": 1.3,
+      "hold": 1200,
+      "caption": "On the Tumbling card, choose the new Level.",
+      "checkpoint": "record"
+    },
+    {
+      "hover": "role=combobox[name='Tumbling level']",
+      "zoom": 1.3,
+      "hold": 600
+    },
+    {
+      "select": "role=combobox[name='Tumbling level']",
+      "value": "L10",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "hover": "role=combobox[name='Tumbling flight']",
+      "zoom": 1.3,
+      "hold": 800,
+      "caption": "Under Flight, choose the flight.",
+      "checkpoint": "level"
+    },
+    {
+      "select": "role=combobox[name='Tumbling flight']",
+      "value": "15",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "hover": "[data-test=record-event][aria-label='Tumbling'] >> text=Flight",
+      "zoom": 1.3,
+      "hold": 800,
+      "checkpoint": "flight"
+    },
+    {
+      "hover": "[data-test=record-save]",
+      "zoom": 1.3,
+      "hold": 500,
+      "caption": "Select Apply."
+    },
+    {
+      "click": "[data-test=record-save]",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "waitHidden": "[data-test=athlete-record]",
+      "zoom": 1,
+      "hold": 0,
+      "caption": "Check the message. It says what changed and has Undo."
+    },
+    {
+      "wait": ".sc-toast:has-text('Undo') >> visible=true",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "wait": ".sc-toast:has-text('Undo') >> visible=true",
+      "zoom": 1.6,
+      "hold": 3800,
+      "checkpoint": "applied"
+    }
+  ],
+  "mask": [
+    "[data-testid='meet-clock']"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "Today|Day \\d+ of \\d+",
+    "\\d+ devices? connected"
+  ],
+  "end_hold": 400
+}
