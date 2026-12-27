@@ -1,0 +1,196 @@
+{
+ "slug": "judge-check-your-paper",
+ "kind": "clip",
+ "title": "Check your scores against your paper",
+ "page": "src/content/docs/judges/check-your-paper.mdx",
+ "anchor": "## Steps",
+ "seed_stage": "run",
+ "viewport": "1194x834",
+ "scale": 2,
+ "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .sc-toast,.fi-no{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+ "setup": [
+  {
+   "goto": "/dev/seat/{{state:panels[0].panel_id}}/CH"
+  },
+  {
+   "click": "role=link[name^='Flight tra L10 F']"
+  },
+  {
+   "click": "role=link[name='Back to flight']"
+  },
+  {
+   "click": "role=button[name^='Pass 1 for Ava Carter']"
+  },
+  {
+   "eval": "window.confirm = () => true"
+  },
+  {
+   "click": "role=button[name='Put the panel on Ava Carter']"
+  },
+  {
+   "wait": "role=button[name='Confirm & next athlete']"
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Start Routine 2']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "click": "role=button[name='Confirm & next athlete']",
+   "hold": 1000,
+   "optional": true
+  },
+  {
+   "wait": "role=button[name='Review and release']"
+  },
+  {
+   "click": "role=button[name='Review and release']"
+  },
+  {
+   "wait": "text=Before this flight is official"
+  },
+  {
+   "eval": "localStorage.setItem('reviewPath', location.pathname)"
+  },
+  {
+   "goto": "/dev/seat/{{state:panels[0].panel_id}}/E1"
+  },
+  {
+   "eval": "location.href = localStorage.getItem('reviewPath')"
+  },
+  {
+   "wait": "role=button[name='Checked against my paper']"
+  },
+  {
+   "pause": 300
+  }
+ ],
+ "steps": [
+  {
+   "wait": "[data-testid=review-acknowledge]",
+   "hold": 1000,
+   "checkpoint": "flight-review"
+  },
+  {
+   "hover": "[data-testid=own-seat-heading] >> nth=1",
+   "zoom": 1.3,
+   "hold": 1300
+  },
+  {
+   "hover": "[data-testid=review-acknowledge]",
+   "zoom": 1.3,
+   "hold": 500
+  },
+  {
+   "click": "[data-testid=review-acknowledge]",
+   "zoom": 1.2,
+   "hold": 0
+  },
+  {
+   "wait": "[data-testid=review-acknowledged]",
+   "hold": 0
+  },
+  {
+   "wait": "[data-testid=review-acknowledged]",
+   "zoom": 1.5,
+   "hold": 0,
+   "checkpoint": "checked"
+  },
+  {
+   "hover": "[data-testid=review-back]",
+   "hold": 1500
+  }
+ ],
+ "mask": [],
+ "text_mask": [
+  "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+  "\\d+ min left",
+  "[A-Z][a-z]{2} \\d{1,2}\\b"
+ ],
+ "end_hold": 600
+}
