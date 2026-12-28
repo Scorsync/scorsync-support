@@ -1,6 +1,6 @@
 ---
 title: "Show scores on the venue TVs"
-description: "Add a display in Command Center, type its code on the TV, and choose what the TV shows."
+description: "Add a TV in Command Center, type its code on the TV, and choose what the TV shows."
 sidebar:
   order: 8
 ---
@@ -16,7 +16,7 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 - You're signed in to Command Center as the host.
 - The TV has a web browser and is on the internet (Scorsync Cloud) or on the venue network (Scorsync Desktop).
 
-## Add a display
+## Add a TV
 
 <SupportVideo slug="venue-tv-join" version="v202612251023" kind="clip" title="Add a venue TV and give it a name" width={1280} height={800} />
 
@@ -24,11 +24,9 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 
 1. Select **Command Center** at the top, then **Stations** in the list on the left.
 
-2. Under **Displays**, select **Add display**. A card for **TV 1** opens, with an address, a 6-digit code and a QR code.
+2. Under **TVs**, select **Add a TV**. A window for **TV 1** opens, with a QR code, the address to open on the TV and a 6-digit code. Keep it open.
 
-   ![The TV 1 card under Displays: Not joined, the address ending in /tv, a 6-digit code with Copy, a QR code, and Setup, Rename, New code and Remove](./images/set-up-venue-tvs-add-display.png)
-
-3. To give it a name the crew knows, for example "Trampoline TV", select **Rename**, type the name, then select **Save**.
+   ![The TV 1 code window: a QR code, "or type this at" the address ending in /tv, and a 6-digit code](./images/set-up-venue-tvs-add-display.png)
 
 </Steps>
 
@@ -36,7 +34,7 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 
 <Steps>
 
-1. On the TV, open the web browser and go to the address on the card. Or scan the QR code with a device plugged into the TV.
+1. On the TV, open the web browser and go to the address in the window. Or scan the QR code with a device plugged into the TV.
 
 2. Type the 6-digit code with the keypad on the screen, then select **Join**.
 
@@ -46,11 +44,13 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 
    ![A TV after Join during a session: Trampoline, Tumbling, Double Mini and Synchro, each with the latest score, Up now and the top 4](./images/set-up-venue-tvs-tv-showing.png)
 
-4. In Command Center, check that the card now says **Online**.
+4. In Command Center, check that the window closed and the **TV 1** card says **Connected**.
 
-   ![The TV 1 card under Displays reading Online, with Setup, Rename, New code and Remove](./images/set-up-venue-tvs-online.png)
+   ![The TV 1 card under TVs reading Connected, with Set up and the ⋯ menu](./images/set-up-venue-tvs-online.png)
 
 </Steps>
+
+To give the TV a name the crew knows, for example "Trampoline TV", select **⋯** on its card, then **Rename**. Type the name, then select **Save name**.
 
 ## Choose what the TV shows
 
@@ -58,7 +58,7 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 
 <Steps>
 
-1. On the display's card, select **Setup**.
+1. On the TV's card, select **Set up**.
 
    ![The TV 1 Setup panel: Events TRA, TUM, DMT and SYN, Station set to All stations, Shows with All stations ticked, then Score flash, Leaderboard, Slides and Warm-up timer, Seconds per screen 20, Look Dark or Light, and Cancel and Save](./images/set-up-venue-tvs-setup.png)
 
@@ -74,7 +74,7 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 
 7. Select **Save**. The TV changes in a few seconds.
 
-8. To check your choices, select **Setup** again. The panel shows what you saved.
+8. To check your choices, select **Set up** again. The panel shows what you saved.
 
 </Steps>
 
@@ -82,7 +82,7 @@ A display is a TV or big screen at the venue that shows scores as they come in. 
 
 ![A TV showing Open warm-up, Demo Session, and 44:49 in large numbers](./images/set-up-venue-tvs-warmup.png)
 
-**Slides**, next to **Displays**, is where you make the slides the TVs show between scores, for example a sponsor or the results QR code. **Athlete photos** shows the photos athletes added on scorsync.com.
+**Slides**, next to **TVs**, is where you make the slides the TVs show between scores, for example a sponsor or the results QR code. **Athlete photos** shows the photos athletes added on scorsync.com.
 
 :::review
 Athlete photos and families' privacy: check what the **Athlete photos** switch shows before this ships.
@@ -90,9 +90,10 @@ Athlete photos and families' privacy: check what the **Athlete photos** switch s
 
 ## If something goes wrong
 
-- **"That code did not work. Check the code on the host screen."** Check the 6 digits on the card. If the card shows no code, the TV already joined: select **New code** to get one.
+- **"That code did not work. Check the code on the host screen."** Check the 6 digits in the window. If the window is closed, the TV already joined: select **⋯** on its card, then **Replace the code**.
 - **The card says "Last seen … ago".** The TV lost its connection. Check its Wi-Fi, then reload the page on the TV.
-- **A TV you don't know joined.** Select **New code** on its card. The TV goes back to the code page, and the old code and link stop working. To take a display away for good, select **Remove**.
+- **The card says "Waiting for the TV to connect".** The TV hasn't typed the code yet. Select **Show code** on the card to see it again.
+- **A TV you don't know joined.** Select **⋯** on its card, then **Replace the code**. The TV goes back to the code page, and the old code and link stop working. To take a TV away for good, select **⋯**, then **Remove**.
 
 ## Related
 
