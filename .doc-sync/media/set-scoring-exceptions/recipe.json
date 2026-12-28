@@ -1,0 +1,146 @@
+{
+  "slug": "set-scoring-exceptions",
+  "kind": "walkthrough",
+  "title": "Set scoring exceptions",
+  "page": "src/content/docs/host/before-meet-day/scoring-settings.mdx",
+  "anchor": "## Scoring exceptions",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'], [data-testid='host-tour'], [data-checklist-offer], .sc-toast, .sc-tooltip, [popover=hint], .sc-help-card { display: none !important; } [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important} .fi-no{padding-bottom:150px !important} [data-testid='meet.scoringExceptions']{margin-bottom:360px !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/settings/scoring"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "wait": "[data-testid='scoring-exceptions-open']"
+    },
+    {
+      "scroll": "[data-testid='scoring-exceptions-open']"
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "wait": "[data-testid='scoring-exceptions-open']",
+      "caption": "Select Set exceptions.",
+      "zoom": 1.4,
+      "hold": 1000,
+      "checkpoint": "start"
+    },
+    {
+      "click": "[data-testid='scoring-exceptions-open']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "scroll": "#scoring-exceptions-grid table",
+      "caption": "A grid opens: levels down the side, events across the top.",
+      "hold": 0
+    },
+    {
+      "wait": "#scoring-exceptions-grid table",
+      "zoom": 1.2,
+      "hold": 3700,
+      "checkpoint": "grid"
+    },
+    {
+      "hover": "role=button[name='Select Level 5']",
+      "caption": "Select the cell for the level and event.",
+      "zoom": 1.3,
+      "hold": 700
+    },
+    {
+      "click": "role=button[name^='Level 5 Trampoline:']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid='scoring-exceptions-bar']",
+      "caption": "Under the grid, select Median, then Element.",
+      "zoom": 1.3,
+      "hold": 500,
+      "checkpoint": "bar"
+    },
+    {
+      "click": "[data-testid='scoring-exceptions-bar'] >> role=button[name='Median']",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "[data-testid='scoring-exceptions-bar'] >> role=button[name='Element']",
+      "zoom": 1.3,
+      "hold": 500,
+      "checkpoint": "picked"
+    },
+    {
+      "hover": "role=button[name='Save']",
+      "caption": "Select Save.",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Save']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": ".fi-no >> text=Scoring saved",
+      "hold": 0
+    },
+    {
+      "wait": ".fi-no >> text=Scoring saved",
+      "caption": "The message says Scoring saved.",
+      "zoom": 1.4,
+      "hold": 2300,
+      "checkpoint": "saved"
+    },
+    {
+      "eval": "document.querySelectorAll('.fi-no-notification').forEach(e=>e.remove())",
+      "hold": 0
+    },
+    {
+      "scroll": "#scoring-exceptions-grid table",
+      "caption": "Scoring exceptions shows 1: Median · Element.",
+      "hold": 0
+    },
+    {
+      "wait": "#scoring-exceptions-grid table",
+      "zoom": 1.2,
+      "hold": 3000,
+      "checkpoint": "result"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),"
+  ],
+  "end_hold": 300
+}
