@@ -1,0 +1,93 @@
+{
+  "slug": "table-mark-athlete-dns",
+  "kind": "clip",
+  "title": "Mark an athlete DNS from the start list",
+  "page": "src/content/docs/scoring-table/run-the-table.mdx",
+  "anchor": "## Mark an athlete DNS",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/data_entry"
+    },
+    {
+      "goto": "{{state:data_entry.start_list_url}}"
+    },
+    {
+      "wait": "role=button[name='Reorder' s]"
+    },
+    {
+      "hover": "role=heading[level=1]"
+    }
+  ],
+  "steps": [
+    {
+      "pause": 300,
+      "checkpoint": "start-list"
+    },
+    {
+      "hover": "role=row[name*='Kit Lowe'] >> role=cell >> nth=1",
+      "zoom": 1.2,
+      "hold": 400
+    },
+    {
+      "click": "role=button[name='Actions for Kit Lowe']",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "wait": "role=menu[name='Actions for Kit Lowe'] >> text=Mark DNS",
+      "hold": 0
+    },
+    {
+      "wait": "role=menu[name='Actions for Kit Lowe'] >> text=Mark DNS",
+      "zoom": 1.3,
+      "hold": 400,
+      "checkpoint": "row-menu"
+    },
+    {
+      "click": "role=menu[name='Actions for Kit Lowe'] >> text=Mark DNS",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Mark athlete DNS']",
+      "hold": 0
+    },
+    {
+      "wait": "role=button[name='Mark athlete DNS']",
+      "zoom": 1.25,
+      "hold": 400,
+      "checkpoint": "dns-confirm"
+    },
+    {
+      "click": "role=button[name='Mark athlete DNS']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "waitHidden": "role=button[name='Mark athlete DNS']",
+      "hold": 0
+    },
+    {
+      "wait": "role=row[name*='Kit Lowe'] >> text=DNS",
+      "hold": 0
+    },
+    {
+      "wait": "role=row[name*='Kit Lowe'] >> text=DNS",
+      "zoom": 1.4,
+      "hold": 1700,
+      "checkpoint": "dns-marked"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?",
+    "[A-Z][a-z]{2},? \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 300
+}
