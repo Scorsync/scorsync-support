@@ -1,0 +1,127 @@
+{
+  "slug": "judge-print-meet-documents",
+  "kind": "walkthrough",
+  "title": "Print start lists and results as a judge",
+  "page": "src/content/docs/judges/print-meet-documents.mdx",
+  "anchor": "## Start lists, judge schedule and results",
+  "seed_stage": "run",
+  "viewport": "1194x834",
+  "scale": 1,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} .fi-no{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} [data-testid=meet-documents]{margin-bottom:340px !important} [data-testid=meet-documents] summary{width:fit-content !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/judge"
+    },
+    {
+      "wait": "role=button[name='User menu']"
+    },
+    {
+      "wait": "text=Needs your sign-off >> visible=true"
+    },
+    {
+      "waitHidden": ".sc-skeleton >> nth=0",
+      "optional": true
+    },
+    {
+      "pause": 600
+    }
+  ],
+  "steps": [
+    {
+      "hover": "text=Leora Slocum >> visible=true",
+      "zoom": 1.5,
+      "hold": 1600,
+      "caption": "Select your initials at the top right.",
+      "checkpoint": "dashboard"
+    },
+    {
+      "click": "role=button[name='User menu']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "role=menuitem[name='My day']",
+      "zoom": 1.3,
+      "hold": 0,
+      "checkpoint": "user-menu"
+    },
+    {
+      "hover": "role=menuitem[name='My day']",
+      "zoom": 1.3,
+      "hold": 500,
+      "caption": "Select My day."
+    },
+    {
+      "click": "role=menuitem[name='My day']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=meet-documents] summary",
+      "hold": 0,
+      "checkpoint": "my-day"
+    },
+    {
+      "scroll": "[data-testid=meet-documents]",
+      "hold": 0
+    },
+    {
+      "hover": "[data-testid=meet-documents] summary",
+      "zoom": 1.3,
+      "hold": 1200,
+      "caption": "Select Meet documents to open the list."
+    },
+    {
+      "eval": "document.querySelectorAll('[data-testid=meet-documents] a[target]').forEach(a => { a.removeAttribute('target'); if (a.href.includes('.pdf')) a.href += '#zoom=150&navpanes=0'; })",
+      "hold": 0
+    },
+    {
+      "click": "[data-testid=meet-documents] summary",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=link[name='Judge schedule']",
+      "hold": 0
+    },
+    {
+      "hover": "[data-testid=meet-documents-session] >> nth=0 >> span >> nth=0",
+      "zoom": 1.2,
+      "hold": 2200,
+      "caption": "Select what you need. Each one opens as a PDF.",
+      "checkpoint": "documents-list"
+    },
+    {
+      "hover": "[data-testid=meet-documents-session] >> nth=0 >> role=link[name='Start lists']",
+      "zoom": 1.2,
+      "hold": 1500,
+      "caption": "Select Start lists next to the session."
+    },
+    {
+      "click": "[data-testid=meet-documents-session] >> nth=0 >> role=link[name='Start lists']",
+      "zoom": 1.1,
+      "hold": 0
+    },
+    {
+      "pause": 2600,
+      "caption": "The start lists open as a PDF.",
+      "checkpoint": "pdf"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(on time|(\\d+[dhm] )+(ahead|behind))",
+    "\\d+ devices? connected",
+    "\\d+ min (late|early)",
+    "DOB [A-Z][a-z]{2} \\d{1,2}",
+    "since \\d",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? [A-Z][a-z]{2},? \\d{1,2}(, \\d{4})?",
+    "\\+\\d+"
+  ],
+  "end_hold": 300
+}
