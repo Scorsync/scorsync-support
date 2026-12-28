@@ -2,6 +2,59 @@
   "slug": "sign-off-a-division",
   "history": [
     {
+      "version": "v202612241354",
+      "reason": "reshoot: header drift at app 66c87139",
+      "recorded_at": "2026-12-24T13:56:20Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-off-a-division/v202612241354/sign-off-a-division.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-off-a-division/v202612241354/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 18.107,
+      "bytes": 1863475,
+      "sha256": "8cc63d06c6f62949410a4dc44e903e5b7db2777312b31d88726d513103c52a61",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+        "version": "v1.1.46",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4015665cce6d598923c16aef23ce13341506a232",
+        "video": "support-sign-off-a-division",
+        "render": "2026-12-24T13-55-44-398Z-1280x800.mp4"
+      },
+      "docs_base_sha": "da3be0e3fa891bb8a79b7b89227b025809fa8f03",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 2,
+        "frames": 274,
+        "checkpoints": [
+          "run",
+          "finalize",
+          "view",
+          "confirm",
+          "marked"
+        ],
+        "recorded_seconds": 18.23
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.24.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/sign-off-a-division/v202612241354/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612220822",
       "reason": "reshoot: SCO-3646 Finalize on the rail; start on Command Center",
       "recorded_at": "2026-12-22T08:28:16Z",
@@ -112,33 +165,33 @@
   "page": "src/content/docs/scoring-table/mark-divisions-official.mdx",
   "anchor": "## Sign off one division",
   "current": {
-    "version": "v202612241354",
-    "reason": "reshoot: header drift at app 66c87139",
-    "recorded_at": "2026-12-24T13:56:20Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-off-a-division/v202612241354/sign-off-a-division.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-off-a-division/v202612241354/poster.jpg",
+    "version": "v202612281334",
+    "reason": "drift: sign-off confirm dialog text now says 'Reopen it here if a score changes.'",
+    "recorded_at": "2026-12-28T13:36:31Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-off-a-division/v202612281334/sign-off-a-division.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/sign-off-a-division/v202612281334/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 18.107,
-    "bytes": 1863475,
-    "sha256": "8cc63d06c6f62949410a4dc44e903e5b7db2777312b31d88726d513103c52a61",
+    "seconds": 17.359,
+    "bytes": 1841591,
+    "sha256": "ee7d31919a7280fe81dfa49a2e7df396c1502d4da6eae1a1279ec3af8a960c7d",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
-      "version": "v1.1.46",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=run",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "4015665cce6d598923c16aef23ce13341506a232",
+      "sha": "92440cf4d401dda9d6b8819c3b7370d2fa26509b",
       "video": "support-sign-off-a-division",
-      "render": "2026-12-24T13-55-44-398Z-1280x800.mp4"
+      "render": "2026-12-28T13-35-49-923Z-1280x800.mp4"
     },
-    "docs_base_sha": "da3be0e3fa891bb8a79b7b89227b025809fa8f03",
+    "docs_base_sha": "e38d552f5bfaffd185756f6313ddddd8c34f0a31",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -147,7 +200,7 @@
         "height": 800
       },
       "scale": 2,
-      "frames": 274,
+      "frames": 232,
       "checkpoints": [
         "run",
         "finalize",
@@ -155,13 +208,13 @@
         "confirm",
         "marked"
       ],
-      "recorded_seconds": 18.23
+      "recorded_seconds": 17.44
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/sign-off-a-division/v202612241354/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/sign-off-a-division/v202612281334/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
