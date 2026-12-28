@@ -196,7 +196,7 @@
     "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-all-credentials.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
-      "description": "Judges › Panels with the Print menu open at the top right: Assignment sheet and Credentials",
+      "description": "Judges › Panels: Credentials at the top right, next to Sign in…",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -211,8 +211,7 @@
         "goto /admin/judge-assignments-page",
         "clickif role=button[name='Close checklist']",
         "wait role=button[name='Sign in…']",
-        "click role=button[name='Print']",
-        "wait text=Credentials >> visible=true",
+        "wait role=link[name='Credentials']",
         "screenshot fullPage=false"
       ],
       "crop": {
@@ -221,7 +220,7 @@
         "width": 1280,
         "height": 284
       },
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/scoring-table/images/sign-in-from-a-seat.png": {
       "type": "screenshot",
@@ -256,7 +255,7 @@
     "src/content/docs/host/before-meet-day/images/print-start-lists-print-menu.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
-      "description": "The Print menu opened from Meet Builder Reports: Whole meet, then By session",
+      "description": "The Print window opened from Meet Builder: printouts on the left, the Session packet for Demo Session on the right",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -267,21 +266,21 @@
       },
       "steps": [
         "goto /admin/meet-picker",
-        "click role=button[name='Scorsync Demo Invitational']",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name=/^Reports/]",
-        "click role=button[name='All printouts…']",
-        "wait text=Whole meet",
-        "screenshot element=section.sc-printouts >> visible=true"
+        "click role=button[name='Print'] >> nth=0",
+        "wait role=dialog >> role=heading[name='Session packet']",
+        "wait text=Start lists 12",
+        "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "62739684cdff0f1315ca7889b42836c10c0a3c31"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/help/images/tips-paper-backup.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/help/tips.mdx",
-      "description": "The Print menu opened from Meet Builder Reports: Whole meet, then By session",
+      "description": "The Print window opened from Meet Builder: printouts on the left, the Session packet for Demo Session on the right",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -292,21 +291,21 @@
       },
       "steps": [
         "goto /admin/meet-picker",
-        "click role=button[name='Scorsync Demo Invitational']",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name=/^Reports/]",
-        "click role=button[name='All printouts…']",
-        "wait text=Whole meet",
-        "screenshot element=section.sc-printouts >> visible=true"
+        "click role=button[name='Print'] >> nth=0",
+        "wait role=dialog >> role=heading[name='Session packet']",
+        "wait text=Start lists 12",
+        "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/print-start-lists-session-print.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
-      "description": "Sessions page with the row's Print menu open: Start lists PDF, Score sheets PDF, Execution sheets PDF",
+      "description": "The Print window on Score sheets: Session, For Chair judge or Execution judges, Flight, and the blank sheet preview",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -317,20 +316,18 @@
       },
       "steps": [
         "goto /admin/meet-picker",
-        "click role=button[name='Scorsync Demo Invitational']",
-        "goto /admin/sessions",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Print']",
-        "wait text=Score sheets PDF",
+        "click role=button[name='Print'] >> nth=0",
+        "wait role=dialog >> role=heading[name='Session packet']",
+        "click role=dialog >> text=Score sheets >> nth=0",
+        "wait role=dialog >> role=heading[name='Score sheets']",
+        "wait text=Print 12 pages",
         "screenshot fullPage=false"
       ],
-      "crop": {
-        "x": 64,
-        "y": 45,
-        "width": 1216,
-        "height": 440
-      },
-      "last_updated_commit": "5d5a6c8dadfc0eec7b32d7699c0d1c4e865067e8"
+      "crop": null,
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/judges/images/score-when-wifi-drops-held.png": {
       "type": "screenshot",
@@ -401,10 +398,10 @@
     "src/content/docs/host/before-meet-day/images/print-start-lists-score-sheet.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
-      "description": "Page 1 of the session's Score sheets PDF: Flight A on Trampoline A, boxes in USAG sheet order (E1, E2, HD, ToF, DD, Total, ND, Score), chair signature line",
-      "generator": "playwright+pdftoppm",
+      "description": "Page 1 of Demo Session's blank score sheets PDF (Flight A, Trampoline)",
+      "generator": "playwright",
       "environment": {
-        "seed": "php artisan demo:reset --stage=run",
+        "seed": "php artisan demo:reset --stage=build",
         "login_role": "admin",
         "viewport": "1280x800",
         "device_scale_factor": 1,
@@ -413,11 +410,12 @@
       "steps": [
         "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
-        "goto /admin/sessions",
+        "goto /admin/meet-builder",
         "clickif role=button[name='Close checklist']",
-        "click role=button[name='Print']",
-        "wait text=Score sheets PDF",
-        "pdfshot link=a:has-text('Score sheets PDF') page=1 width=1210"
+        "click role=button[name='Print'] >> nth=0",
+        "wait role=dialog >> role=heading[name='Session packet']",
+        "eval (()=>{const l=[...document.querySelectorAll('a')].find(a=>a.textContent.trim()==='Open Demo Session');const id=l.href.match(/sessions\\/(\\d+)/)[1];const x=document.createElement('a');x.id='doc-sync-pdf';x.href='/admin/sessions/'+id+'/score-sheets.pdf';document.body.append(x);})()",
+        "pdfshot link=#doc-sync-pdf page=1 width=1210"
       ],
       "crop": {
         "x": 0,
@@ -425,7 +423,7 @@
         "width": 1210,
         "height": 900
       },
-      "last_updated_commit": "28135d45cb0090b4e8cf4a57c1301612cd7c1bf3"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-seat-own-devices.png": {
       "type": "screenshot",
@@ -673,7 +671,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/help/images/tips-run-triage-view.png": {
       "type": "screenshot",
@@ -708,7 +706,7 @@
     "src/content/docs/scoring-table/images/open-a-station-stations.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/scoring-table/open-a-station.mdx",
-      "description": "Command Center › Stations: Station codes cards (Athlete check-in, Flight staging, Awards desk, Announcer) with Show QR, then Judge panels, Data entry and Scoreboard",
+      "description": "Stations: the four station cards (Athlete check-in, Flight staging, Awards desk, Announcer) with Open and Show code, and the Judges link",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run",
@@ -721,17 +719,18 @@
         "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /meet-control/stations",
-        "wait text=Station codes",
+        "wait role=heading[name='Stations']",
+        "wait [data-testid=station-row-announcer]",
         "wait networkidle",
         "screenshot fullPage=false"
       ],
       "crop": {
         "x": 64,
-        "y": 44,
+        "y": 78,
         "width": 1216,
-        "height": 312
+        "height": 318
       },
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/scoring-table/images/sign-in-a-judge-search.png": {
       "type": "screenshot",
@@ -923,38 +922,10 @@
       "crop": null,
       "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
     },
-    "src/content/docs/scoring-table/images/open-a-station-active.png": {
-      "type": "screenshot",
-      "doc_file": "src/content/docs/scoring-table/open-a-station.mdx",
-      "description": "Announcer card under Station codes after the station was opened: Active, its code, Show QR, Open here, New code, Revoke",
-      "generator": "playwright",
-      "environment": {
-        "seed": "php artisan demo:reset --stage=run",
-        "login_role": "admin",
-        "viewport": "1280x800",
-        "device_scale_factor": 1,
-        "color_scheme": "light"
-      },
-      "steps": [
-        "goto /admin/meet-picker",
-        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
-        "goto /meet-control/stations",
-        "wait text=Station codes",
-        "clickif role=button[name='Show QR'] >> nth=3",
-        "clickif role=button[name='Done']",
-        "wait [data-testid=station-code-announcer]",
-        "redeem [data-testid=station-code-announcer]",
-        "goto /meet-control/stations",
-        "wait [data-testid=station-row-announcer] >> text=Opened",
-        "screenshot element=[data-testid=station-row-announcer]"
-      ],
-      "crop": null,
-      "last_updated_commit": "b37e63cc0e87e86404e7d450ca6b3041105dfba5"
-    },
     "src/content/docs/host/before-meet-day/images/print-judge-sign-in-sheets-data-entry-cards.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
-      "description": "Judges › People with the Print menu open: Judge cards and Data entry cards (after Add person › Data entry person added Jamie Lane)",
+      "description": "Judges › People with its Print menu (left of Add person) open: Judge cards and Data entry cards (after Add person › Data entry person added Jamie Lane)",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -977,7 +948,7 @@
         "wait text=Jamie Lane >> visible=true",
         "clickif role=button[name='Close'] >> visible=true",
         "press Escape",
-        "click role=button[name='Print']",
+        "click [data-testid=people-print]",
         "wait text=Data entry cards >> visible=true",
         "screenshot fullPage=false"
       ],
@@ -987,7 +958,7 @@
         "width": 1280,
         "height": 304
       },
-      "last_updated_commit": "268cbf0d37edc3deddc3ab777b0e57ff2167ad7c"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/lock-the-schedule-lock-button.png": {
       "type": "screenshot",
@@ -1176,7 +1147,7 @@
     "src/content/docs/host/before-meet-day/images/rehearse-start-confirm.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
-      "description": "Ready to start? with two rows to fix, and 'Open judge panels for practice scores?' with Cancel and Start rehearsal",
+      "description": "Start check with two rows to fix, and 'Open judge panels for practice scores?' with Cancel and Start rehearsal",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -1201,12 +1172,12 @@
         "width": 1280,
         "height": 610
       },
-      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/rehearse-simulate-switch.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
-      "description": "Ready to start? during a rehearsal: the Rehearsal bar at the top, and the Rehearsing card with Simulate judges, End rehearsal and Open Command Center",
+      "description": "Start check during a rehearsal: the Rehearsal bar at the top, and the Rehearsing card with Simulate judges, End rehearsal and Open Command Center",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -1233,7 +1204,7 @@
         "width": 1280,
         "height": 590
       },
-      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/rehearse-simulate-scores.png": {
       "type": "screenshot",
@@ -1503,7 +1474,7 @@
     "src/content/docs/scoring-table/images/open-a-station-qr.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/scoring-table/open-a-station.mdx",
-      "description": "Show QR on the Announcer card opens the code panel at the top of Stations: address, 6-digit code, Copy, QR code and Done",
+      "description": "The Announcer code window after Show code: QR code, the /go address, the 6-digit code and Copy link",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run",
@@ -1516,14 +1487,15 @@
         "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /meet-control/stations",
-        "wait text=Station codes",
+        "wait role=heading[name='Stations']",
         "click [data-testid=show-qr-announcer]",
         "wait [data-testid=access-modal]",
+        "wait [data-testid=access-code]",
         "wait networkidle",
         "screenshot element=[data-testid=access-modal]"
       ],
       "crop": null,
-      "last_updated_commit": "0c5de73d32921215ccfe5a971f636d25aae3fe54"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/judges/images/ask-the-button.png": {
       "type": "screenshot",
@@ -1714,7 +1686,7 @@
     "src/content/docs/host/before-meet-day/images/go-live-ready-to-start.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/go-live.mdx",
-      "description": "Ready to start? with one red row, Confirm the scoring method, and its Confirm button",
+      "description": "Start check with one red row, Confirm the scoring method, and its Confirm button",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -1729,13 +1701,12 @@
         "goto /meet-control/run",
         "clickif role=button[name='Close checklist']",
         "click [data-testid=go-live][data-state=blocked] >> visible=true",
-        "wait text=Ready to start?",
+        "wait role=heading[name='Start check']",
         "wait networkidle",
-        "dump",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "fb29ea834700d99664339d9b675b38627ca79d64"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/go-live-confirm.png": {
       "type": "screenshot",
@@ -2042,7 +2013,7 @@
     "src/content/docs/host/before-meet-day/images/build-your-meet-create-a-meet.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/build-your-meet.mdx",
-      "description": "Choose a meet with New meet at the top right and the meet list",
+      "description": "Meets, with New meet at the top right, the last opened meet, a search box and the meet list",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -2053,12 +2024,12 @@
       },
       "steps": [
         "goto /admin/meet-picker",
-        "wait text=Choose a meet",
+        "wait text=Continue",
         "wait networkidle",
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "f1110bb2126b3dd3292da7d180a15cad123172fd"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/build-your-meet-create-sanction.png": {
       "type": "screenshot",
@@ -2166,7 +2137,7 @@
     "src/content/docs/host/before-meet-day/images/rehearse-awards-locked.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
-      "description": "Ready to start? before a rehearsal, pointer on the grey Awards item: tip 'Awards opens when the meet starts.'",
+      "description": "Start check before a rehearsal, pointer on the grey Awards item: tip 'Awards opens when the meet starts.'",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=build",
@@ -2186,7 +2157,7 @@
         "screenshot fullPage=false"
       ],
       "crop": null,
-      "last_updated_commit": "432486159b80cf3df95b93c989f0e49e84938f76"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/meet-day-changes/images/add-a-late-entry-same-name.png": {
       "type": "screenshot",
@@ -2252,10 +2223,10 @@
     "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-add-display.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
-      "description": "Stations > Displays after Add display: the TV 1 card, Not joined, the /tv address, the 6-digit code with Copy and a QR code, Setup, Rename, New code, Remove",
+      "description": "The TV 1 code window after Add a TV: QR code, the /tv address and the 6-digit code",
       "generator": "playwright",
       "environment": {
-        "seed": "php artisan demo:reset --stage=run",
+        "seed": "php artisan demo:reset --stage=run (no TV added yet, so the new one is TV 1)",
         "login_role": "admin",
         "viewport": "1280x800",
         "device_scale_factor": 1,
@@ -2265,13 +2236,15 @@
         "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /meet-control/stations",
-        "clickif role=button[name='Close checklist']",
+        "wait role=heading[name='Stations']",
         "click [data-testid=add-display]",
-        "wait [data-testid^=display-code-]",
-        "screenshot element=[data-testid^=display-card-]"
+        "wait [data-testid=access-modal]",
+        "wait [data-testid=access-code]",
+        "wait networkidle",
+        "screenshot element=[data-testid=access-modal]"
       ],
       "crop": null,
-      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-code-page.png": {
       "type": "screenshot",
@@ -2295,10 +2268,10 @@
     "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-online.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/set-up-venue-tvs.mdx",
-      "description": "Stations > Displays after the TV joined: the TV 1 card reads Online, with Setup, Rename, New code and Remove",
+      "description": "The TV 1 card under TVs reading Connected, with Set up and the ⋯ menu button",
       "generator": "playwright",
       "environment": {
-        "seed": "php artisan demo:reset --stage=run",
+        "seed": "php artisan demo:reset --stage=run (no TV added yet: run before set-up-venue-tvs-add-display.png, or remove TV 1 first)",
         "login_role": "admin",
         "viewport": "1280x800",
         "device_scale_factor": 1,
@@ -2308,17 +2281,17 @@
         "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /meet-control/stations",
-        "clickif role=button[name='Close checklist']",
+        "wait role=heading[name='Stations']",
         "click [data-testid=add-display]",
-        "wait [data-testid^=display-code-]",
-        "tvjoin [data-testid^=display-code-]",
-        "back",
-        "clickif role=button[name='Close checklist']",
-        "wait [data-testid^=display-state-]:has-text('Online')",
+        "wait [data-testid=access-modal]",
+        "tvjoin [data-testid=access-code]",
+        "main",
+        "goto /meet-control/stations",
+        "wait [data-testid^=display-state-]:has-text('Connected')",
         "screenshot element=[data-testid^=display-card-]"
       ],
       "crop": null,
-      "last_updated_commit": "bc19d897f028eeb36f068d4f20a0d8f5b9365cf4"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/set-up-venue-tvs-tv-showing.png": {
       "type": "screenshot",
@@ -2899,7 +2872,7 @@
       "description": "Flight lists PDF for Session 2: the session strip reads Early warm-up 2:40 PM · TRA, DMT, TUM before Warm-up and Competition",
       "generator": "playwright",
       "environment": {
-        "seed": "php artisan demo:reset --stage=build, then the build-your-meet-early-warmup-bar.png recipe (adds Session 2 with a 30 min early warm-up), then php artisan tinker --execute '$f=App\\Models\\Flight::whereHas(\"session\",fn($q)=>$q->where(\"title\",\"Demo Session\"))->orderByDesc(\"id\")->first(); $f->session_id=App\\Models\\Session::where(\"title\",\"like\",\"Session 2%\")->value(\"id\"); $f->save();' (moves Flight L into Session 2)",
+        "seed": "php artisan demo:reset --stage=build, then the build-your-meet-early-warmup-bar.png recipe (adds Session 2 with a 30 min early warm-up), then php artisan tinker --execute '$f=App\\Models\\Flight::whereHas(\"session\",fn($q)=>$q->where(\"title\",\"Demo Session\"))->orderByDesc(\"id\")->first(); $f->session_id=App\\Models\\Session::where(\"title\",\"like\",\"Session 2 ·%\")->where(\"meet_id\",$f->session->meet_id)->value(\"id\"); $f->save();' (moves Flight L into Session 2)",
         "login_role": "admin",
         "viewport": "1280x800",
         "device_scale_factor": 1,
@@ -2909,19 +2882,24 @@
         "goto /admin/meet-picker",
         "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
         "goto /admin/meet-builder",
-        "eval location.href = document.querySelector(\"a[href*='/reports/flight-lists']\").href",
-        "wait [data-report-download]",
-        "select select[name=covers] label=Session 2",
-        "wait [data-report-download][href*='session']",
-        "pdfshot link=[data-report-download] page=1 width=1210"
+        "clickif role=button[name='Close checklist']",
+        "eval (()=>{const x=document.createElement('a');x.id='doc-sync-pdf';x.textContent='pdf';x.style.cssText='position:fixed;left:0;top:0;z-index:99999';document.body.append(x);const f=window.fetch;window.fetch=(u,o)=>{const s=String(u&&u.url||u);if(/flight-lists/.test(s)&&/pdf/.test(s)){x.href=s;}return f(u,o);};})()",
+        "click role=button[name='Print'] >> nth=0",
+        "wait role=dialog >> role=heading[name='Session packet']",
+        "click role=dialog >> text=Flight lists >> nth=0",
+        "wait role=dialog >> role=heading[name='Flight lists']",
+        "click [data-testid=print-covers] >> visible=true",
+        "click role=menuitemradio[name^='Session 2'] >> visible=true",
+        "wait #doc-sync-pdf[href*='session']",
+        "pdfshot link=#doc-sync-pdf page=1 width=1210"
       ],
       "crop": {
         "x": 60,
-        "y": 120,
+        "y": 125,
         "width": 1090,
-        "height": 125
+        "height": 135
       },
-      "last_updated_commit": "824cd8ec11d03834357e8ba26b132b2a73e89283"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/host/before-meet-day/images/invite-a-co-host-form.png": {
       "type": "screenshot",
@@ -3894,7 +3872,7 @@
     "src/content/docs/host/before-meet-day/images/rehearse-delete-scores-confirm.png": {
       "type": "screenshot",
       "doc_file": "src/content/docs/host/before-meet-day/rehearse.mdx",
-      "description": "Ready to start? on a Build meet that holds scores: 'Delete … scores and rehearse?' with Cancel and Delete and rehearse",
+      "description": "Start check on a Build meet that holds scores: 'Delete … scores and rehearse?' with Cancel and Delete and rehearse",
       "generator": "playwright",
       "environment": {
         "seed": "php artisan demo:reset --stage=run && php artisan tinker --execute '$m=App\\Models\\Meet::where(\"title\",\"like\",\"%Demo Invitational%\")->first(); App\\Models\\Meet::query()->whereKey($m->id)->update([\"stage\"=>\"build\"]); App\\Models\\AwardPresentation::whereIn(\"award_ceremony_id\",App\\Models\\AwardCeremony::where(\"meet_id\",$m->id)->pluck(\"id\"))->update([\"status\"=>\"pending\",\"called_at\"=>null]);' && php artisan cache:clear",
@@ -3921,7 +3899,7 @@
         "width": 1280,
         "height": 610
       },
-      "last_updated_commit": "621cad23e8828e820ba965256e894a0d92f65ea8"
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     },
     "src/content/docs/scoring-table/images/mark-divisions-official-confirm.png": {
       "type": "screenshot",
@@ -4423,6 +4401,66 @@
         "height": 220
       },
       "last_updated_commit": "83c05b6c48303731bba6a3254345ef2ccc6a1f3b"
+    },
+    "src/content/docs/host/images/getting-started-choose-a-meet.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/host/index.mdx",
+      "description": "Meets: the last opened meet with Continue, a search box and the meet list",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "wait text=Continue",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 540
+      },
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
+    },
+    "src/content/docs/help/images/tips-simulate-other-judges.png": {
+      "type": "screenshot",
+      "doc_file": "src/content/docs/help/tips.mdx",
+      "description": "The Rehearsing card on Start check with Simulate judges switched on, End rehearsal and Open Command Center, under the Rehearsal bar",
+      "generator": "playwright",
+      "environment": {
+        "seed": "php artisan demo:reset --stage=build",
+        "login_role": "admin",
+        "viewport": "1280x800",
+        "device_scale_factor": 1,
+        "color_scheme": "light"
+      },
+      "steps": [
+        "goto /admin/meet-picker",
+        "click [data-testid=meet-picker-open]:has-text('Scorsync Demo Invitational')",
+        "goto /meet-control/build-readiness",
+        "wait networkidle",
+        "clickif role=button[name='Close checklist']",
+        "click role=button[name='Start rehearsal']",
+        "wait text=Open judge panels for practice scores?",
+        "click role=button[name='Start rehearsal'] >> visible=true",
+        "wait text=Open Command Center",
+        "click [data-testid=rehearsal-autopilot-switch] >> visible=true",
+        "wait [data-testid=rehearsal-autopilot-switch][aria-checked=true] >> visible=true",
+        "wait networkidle",
+        "screenshot fullPage=false"
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 590
+      },
+      "last_updated_commit": "7dfe706daafe41198fd18a0230c4aad26833b23a"
     }
   }
 }

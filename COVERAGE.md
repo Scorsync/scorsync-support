@@ -48,7 +48,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/offline-host/score-without-internet/` | Score with no internet | Offline host | 28, 122, 123 | 2 | yes | 0 |
 | `/scoring-table/` | Getting started at the scoring table | Scoring table | 78, 79 | 4 | yes | 0 |
 | `/scoring-table/get-judges-signed-in/` | Get judges signed in and scoring | Scoring table, host | 59–62 | 14 | yes | 1 |
-| `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 4 | partly | 1 |
+| `/scoring-table/open-a-station/` | Open a station | Scoring table, host | 59, 87 | 3 | partly | 1 |
 | `/scoring-table/show-or-reset-a-pin/` | Show or reset a judge's PIN | Scoring table, host | 59, 65 | 3 | yes | 0 |
 | `/scoring-table/start-a-session/` | Start a session | Scoring table, chair | 74 | 4 | yes | 0 |
 | `/scoring-table/run-warm-up-timers/` | Run warm-up timers | Host, chair | New (warm-up timers, PR #3797) | 6 | yes | 0 |
@@ -58,7 +58,7 @@ The For writers section (`/style-guide/`) is internal guidance and isn't listed.
 | `/scoring-table/free-a-stuck-panel/` | Free a stuck panel or nudge a station | Scoring table, host | 76, 77 | 5 | yes | 1 |
 | `/scoring-table/replace-a-judge/` | Replace a judge mid-meet | Scoring table, host, meet referee | 64 | 4 | yes | 0 |
 | `/scoring-table/watch-publishing/` | Watch publishing on the Sync Rail | Host, scoring table | 123 | 3 | partly | 1 |
-| `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 4 | yes | 1 |
+| `/scoring-table/mark-divisions-official/` | Mark divisions official | Host, scoring table | 109 | 4 | partly | 2 |
 | `/judges/` | Getting started as a judge | Judges | 57, 58, 91 | 6 | yes | 0 |
 | `/judges/enter-your-marks/` | Enter your marks at each seat | Judges | 57, 58, 91 | 24 | yes | 3 |
 | `/judges/fix-a-score/` | Fix a score you submitted | Judges | 93 | 3 | yes | 0 |

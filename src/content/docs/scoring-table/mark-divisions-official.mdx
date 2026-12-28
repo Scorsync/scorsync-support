@@ -23,7 +23,7 @@ Use this page when a division's scores are all in, but the chair hasn't signed i
 
 <Steps>
 
-1. In the **Command Center**, select **Finalize** on the left. On a meet with no awards, select **Results** › **Finalize**.
+1. In the **Command Center**, select **Finalize** on the left.
 
 2. Find the division in its event's table. Its **Status** says **Waiting on chair**.
 
@@ -81,20 +81,26 @@ Reopen a signed division when something must change after you signed it off, suc
 | -- | -- |
 | **Not started** | Nothing yet. |
 | **Scoring**, with "N routines left" | Wait for the last scores, or [key them](/scoring-table/key-scores/). |
+| **Scoring**, with "Waits for the final" | The division has a final on the schedule. It isn't official until the final is scored. Prelims can still be signed. Then select **Seed finals**. |
 | **Waiting on chair** | The chair signs it off. If they can't, select **Sign off as host**. |
 | **Inquiry open** | Select **Go to inquiry**. The meet referee rules on it first. |
 | **Ready to confirm** | Rare: every routine is signed, but the division isn't on the awards desk. Select **Confirm official**, type a **Reason**, then select **Yes, confirm official**. |
 | **Official** | Nothing. Select **Go to awards** to present it. To change it, see [Reopen a division](#reopen-a-division). |
 
-Awards don't wait for Official: the awards desk follows the divisions whose scores are all in. The awards desk is one queue, grouped by session and flight. A division that can't be awarded yet shows a chip: **Not started**, **In progress**, **Not official** or **Missing scores**, with "N of M scored". A custom award group (for example, mixed gender or per session) is different: it keeps its chip until every division in it is scored and official. If the meet publishes, scorsync.com shows an official division's results as final. See [What families see on scorsync.com](/start-here/what-families-see/).
+Awards don't wait for Official: the awards desk follows the divisions whose scores are all in. A division with a final on the schedule is the exception: its awards wait for the final. On **Awards**, one card holds the next division, with **Start awarding**. Below it, one list holds the rest, by session, and each row names its session and flight. A division you can award says **Ready**. One that can't be awarded yet says **Not started**, **In progress** or **Missing scores**. A custom award group (for example, mixed gender or per session) is different: it says **Not official yet** until every division in it is scored and official. If the meet publishes, scorsync.com shows an official division's results as final. See [What families see on scorsync.com](/start-here/what-families-see/).
 
 :::review
 Awards start from scored divisions, not official ones (SCO-2547). Sign-off by the host is for when the chair can't. Check both are pilot policy.
 :::
 
+:::review
+"Waits for the final" comes from scorsync PR #3992 (ADR 0121), not from walking the app: the demo seed has no division with a scheduled final. It applies to every rules body. A division stops waiting when the final is taken off the schedule, the meet has finals off, nobody can advance, or the meet is over. Check the wording, and whether Division results reads "Routines left" for a signed division that still has routines.
+:::
+
 ## If something goes wrong
 
-- **There's no Finalize on the left.** It shows when the meet starts. On a meet with no awards, it's in **Results**. Only a host sees it. Ask the host.
+- **There's no Finalize on the left.** It shows once the meet starts or a rehearsal runs. Only a host sees it. Ask the host.
+- **A division says "Waits for the final".** Its final is on the schedule, so it can't be official yet. Sign the prelims, select **Seed finals**, and score the final.
 - **"Only a host of this meet, signed in with their own password, can confirm results official."** You signed in with a PIN or a code. Sign out, then sign in with your email and password.
 - **"Scores changed since your confirm".** A score changed after you selected it. Check the division, then sign it off again.
 - **A score is wrong after the division is official.** The chair reopens the flight and fixes the score. See [Reopen an official flight to fix a score](/judges/chair/reopen-official-flight/).
