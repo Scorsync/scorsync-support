@@ -1,0 +1,62 @@
+{
+  "slug": "set-scoring-exceptions",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Set scoring exceptions",
+  "page": "src/content/docs/host/before-meet-day/scoring-settings.mdx",
+  "anchor": "## Scoring exceptions",
+  "current": {
+    "version": "v202612281021",
+    "reason": "new",
+    "recorded_at": "2026-12-28T10:23:14Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/set-scoring-exceptions/v202612281021/set-scoring-exceptions.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/set-scoring-exceptions/v202612281021/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/set-scoring-exceptions/v202612281021/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 28.364,
+    "bytes": 1044174,
+    "sha256": "c375e52dc3765684fbeae79587342d660bb06450d8a43a7fe53cb688dd23bc7e",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-set-scoring-exceptions",
+      "render": "2026-12-28T10-22-17-208Z-1280x800.mp4"
+    },
+    "docs_base_sha": "262613f647b0aaaafe03f32224e08d0a2969e729",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 139,
+      "checkpoints": [
+        "start",
+        "grid",
+        "bar",
+        "picked",
+        "saved",
+        "result"
+      ],
+      "recorded_seconds": 26.76
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/set-scoring-exceptions/v202612281021/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
