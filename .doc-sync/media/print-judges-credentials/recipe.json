@@ -1,0 +1,109 @@
+{
+  "slug": "print-judges-credentials",
+  "kind": "clip",
+  "title": "Print the judges' sign-in sheet",
+  "page": "src/content/docs/host/before-meet-day/print-judge-sign-in-sheets.mdx",
+  "anchor": "## Print the judges' sheet",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-checklist-offer],[data-testid='host-tour-offer'],[data-testid='host-tour'],.sc-help-card{display:none !important} .fi-no,.fi-no-notification,.sc-toast{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "wait": "role=link[name='Judges'] >> visible=true >> nth=0"
+    },
+    {
+      "pause": 500
+    }
+  ],
+  "steps": [
+    {
+      "pause": 300,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "hover": "role=link[name='Judges'] >> visible=true >> nth=0",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=link[name='Judges'] >> visible=true >> nth=0",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=heading[name='Judges'][level=1]",
+      "hold": 0,
+      "checkpoint": "judges"
+    },
+    {
+      "eval": "document.querySelectorAll('a[target=_blank]').forEach(a => a.removeAttribute('target'))",
+      "hold": 0
+    },
+    {
+      "hover": "role=button[name='Print'] >> visible=true",
+      "zoom": 1.3,
+      "hold": 300
+    },
+    {
+      "click": "role=button[name='Print'] >> visible=true",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "role=menuitem[name='Credentials']",
+      "zoom": 1.3,
+      "hold": 400,
+      "checkpoint": "print-menu"
+    },
+    {
+      "click": "role=menuitem[name='Credentials']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=heading[name='Judge sign-in credentials']",
+      "hold": 0,
+      "checkpoint": "credentials"
+    },
+    {
+      "wait": "role=heading[name='Judge sign-in credentials']",
+      "zoom": 1.45,
+      "hold": 1700,
+      "checkpoint": "credentials-zoom"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\b\\d{4,8}\\b",
+    "\\d+\\s?(s|m|h|min|sec|hr)s? ago",
+    "[\\w.+-]+@[\\w-]+(\\.[\\w-]+)+",
+    "(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \\d{1,2}\\b",
+    "(on time|(\\d+[dhm] )+(ahead|behind))",
+    "\\d+ devices? connected",
+    "\\d+ min (late|early)",
+    "DOB [A-Z][a-z]{2} \\d{1,2}",
+    "since \\d",
+    "Generated on: .*",
+    "[A-Z][a-z]{2} \\d{1,2}(\u2013\\d{1,2})?, \\d{4}",
+    "[A-Z][a-z]{2} \\d{1,2}\u2013[A-Z]?[a-z]{0,2} ?\\d{1,2}, \\d{4}"
+  ],
+  "end_hold": 300
+}
