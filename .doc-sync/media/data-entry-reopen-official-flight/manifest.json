@@ -1,22 +1,78 @@
 {
   "slug": "data-entry-reopen-official-flight",
-  "history": [],
+  "history": [
+    {
+      "version": "v202612270833",
+      "reason": "new: retro idea",
+      "recorded_at": "2026-12-27T08:38:30Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612270833/data-entry-reopen-official-flight.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612270833/poster.jpg",
+      "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612270833/captions.vtt",
+      "width": 1194,
+      "height": 834,
+      "seconds": 40.836,
+      "bytes": 1617146,
+      "sha256": "8984f3aeb2364d3d4d59ad589975d717f4470e034fe7298f16b364e2f9eb380d",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+        "version": "v1.1.52",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=run",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+        "video": "support-data-entry-reopen-official-flight",
+        "render": "2026-12-27T08-37-07-794Z-1194x834.mp4"
+      },
+      "docs_base_sha": "a22a1d67ccb6cef7debd029cf0e0ba8e930cd142",
+      "capture": {
+        "browser": "chromium 153.0.8010.12",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1194,
+          "height": 834
+        },
+        "scale": 2,
+        "frames": 378,
+        "checkpoints": [
+          "official",
+          "reopen-sheet",
+          "reopened",
+          "edit-score",
+          "back-to-review",
+          "confirm-dialog",
+          "official-again"
+        ],
+        "recorded_seconds": 41.45
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.24.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/data-entry-reopen-official-flight/v202612270833/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    }
+  ],
   "kind": "walkthrough",
   "title": "Reopen an official flight from the start list",
   "page": "src/content/docs/scoring-table/run-the-table.mdx",
   "anchor": "## Reopen an official flight",
   "current": {
-    "version": "v202612270833",
-    "reason": "new: retro idea",
-    "recorded_at": "2026-12-27T08:38:30Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612270833/data-entry-reopen-official-flight.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612270833/poster.jpg",
-    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612270833/captions.vtt",
+    "version": "v202612280842",
+    "reason": "reshoot: stale camera after Yes, reopen; split Edit cue; lift dock",
+    "recorded_at": "2026-12-28T08:48:54Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612280842/data-entry-reopen-official-flight.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612280842/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/data-entry-reopen-official-flight/v202612280842/captions.vtt",
     "width": 1194,
     "height": 834,
-    "seconds": 40.836,
-    "bytes": 1617146,
-    "sha256": "8984f3aeb2364d3d4d59ad589975d717f4470e034fe7298f16b364e2f9eb380d",
+    "seconds": 37.815,
+    "bytes": 1897163,
+    "sha256": "edfeb01fdcb173013ff4bc76f9aab82400c40be26a21cb21dc591e017f66fd7d",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
@@ -30,9 +86,9 @@
       "repo": "Scorsync/reel",
       "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
       "video": "support-data-entry-reopen-official-flight",
-      "render": "2026-12-27T08-37-07-794Z-1194x834.mp4"
+      "render": "2026-12-28T08-47-18-143Z-1194x834.mp4"
     },
-    "docs_base_sha": "a22a1d67ccb6cef7debd029cf0e0ba8e930cd142",
+    "docs_base_sha": "2f3b7e9aadfd355f61d6062434b886b26d08df8f",
     "capture": {
       "browser": "chromium 153.0.8010.12",
       "playwright": "1.63.0",
@@ -41,7 +97,7 @@
         "height": 834
       },
       "scale": 2,
-      "frames": 378,
+      "frames": 322,
       "checkpoints": [
         "official",
         "reopen-sheet",
@@ -51,13 +107,13 @@
         "confirm-dialog",
         "official-again"
       ],
-      "recorded_seconds": 41.45
+      "recorded_seconds": 35.89
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/data-entry-reopen-official-flight/v202612270833/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/data-entry-reopen-official-flight/v202612280842/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
