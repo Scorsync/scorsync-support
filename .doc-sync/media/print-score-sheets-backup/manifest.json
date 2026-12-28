@@ -1,0 +1,61 @@
+{
+  "slug": "print-score-sheets-backup",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Print the paper backup score sheets",
+  "page": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+  "anchor": "## Print the paper backup",
+  "current": {
+    "version": "v202612281440",
+    "reason": "new: attempt 2, stale zoom after page-changing clicks",
+    "recorded_at": "2026-12-28T14:42:17Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-score-sheets-backup/v202612281440/print-score-sheets-backup.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-score-sheets-backup/v202612281440/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-score-sheets-backup/v202612281440/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 27.249,
+    "bytes": 1714252,
+    "sha256": "5195e2daa62cff797810f3a0d6bf97bd326379261584e3d44383cfe113fc80de",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "92440cf4d401dda9d6b8819c3b7370d2fa26509b",
+      "video": "support-print-score-sheets-backup",
+      "render": "2026-12-28T14-41-14-971Z-1280x800.mp4"
+    },
+    "docs_base_sha": "91c48a6fae39f25e6a6cab08a84b903531024f95",
+    "capture": {
+      "browser": "chromium 159.0.8154.113",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 1,
+      "frames": 162,
+      "checkpoints": [
+        "meet-builder",
+        "checklist-printouts",
+        "sessions",
+        "print-menu",
+        "pdf"
+      ],
+      "recorded_seconds": 26.47
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/print-score-sheets-backup/v202612281440/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}

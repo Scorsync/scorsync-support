@@ -1,0 +1,129 @@
+{
+  "slug": "print-score-sheets-backup",
+  "kind": "walkthrough",
+  "title": "Print the paper backup score sheets",
+  "page": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
+  "anchor": "## Print the paper backup",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 1,
+  "style": "#herd-ai-host{content-visibility:hidden !important;contain:strict !important;clip-path:inset(50%) !important} .fi-no{display:none !important} [data-testid='host-tour']{display:none !important} [data-checklist-offer]{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/admin/meet-builder"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "wait": "[data-test=checklist-open]"
+    },
+    {
+      "eval": "document.addEventListener('click', e => { const a = e.target.closest('a[target]'); if (a) a.removeAttribute('target'); }, true)"
+    }
+  ],
+  "steps": [
+    {
+      "pause": 300,
+      "checkpoint": "meet-builder"
+    },
+    {
+      "hover": "[data-test=checklist-open-count]",
+      "zoom": 1.3,
+      "hold": 900,
+      "caption": "Select Checklist at the top."
+    },
+    {
+      "click": "[data-test=checklist-open]",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "[data-checklist-link=printouts] >> text=Score sheets",
+      "hold": 0
+    },
+    {
+      "scroll": "[data-checklist-link=printouts] >> text=Score sheets",
+      "zoom": 1
+    },
+    {
+      "hover": "[data-checklist-link=printouts] >> text=Score sheets",
+      "zoom": 1.3,
+      "hold": 1700,
+      "caption": "Under Printouts ready, select Score sheets.",
+      "checkpoint": "checklist-printouts"
+    },
+    {
+      "click": "[data-checklist-link=printouts] >> text=Score sheets",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "caption": "The Sessions page opens."
+    },
+    {
+      "wait": "role=button[name='Print'] >> nth=0",
+      "hold": 600
+    },
+    {
+      "eval": "document.querySelectorAll('a[href*=\"score-sheets.pdf\"]').forEach(a => { a.removeAttribute('target'); if (!a.href.includes('#')) a.href += '#zoom=150&navpanes=0'; })",
+      "hold": 0,
+      "checkpoint": "sessions"
+    },
+    {
+      "hover": "role=row[name*='Demo Session'] >> role=button[name='Print'] >> svg",
+      "zoom": 1.3,
+      "hold": 1300,
+      "caption": "On the session's row, select Print."
+    },
+    {
+      "click": "role=row[name*='Demo Session'] >> role=button[name='Print']",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "a[href*=\"score-sheets.pdf\"]:not([href*=execution]) >> visible=true",
+      "hold": 0
+    },
+    {
+      "hover": "a[href*=\"score-sheets.pdf\"]:not([href*=execution]) svg >> visible=true",
+      "zoom": 1.3,
+      "hold": 1000,
+      "caption": "Then select Score sheets PDF.",
+      "checkpoint": "print-menu"
+    },
+    {
+      "click": "a[href*=\"score-sheets.pdf\"]:not([href*=execution]) >> visible=true",
+      "zoom": 1,
+      "hold": 0
+    },
+    {
+      "caption": "The PDF opens, one blank sheet per flight."
+    },
+    {
+      "pause": 3200,
+      "checkpoint": "pdf"
+    }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?",
+    "(SUN|MON|TUE|WED|THU|FRI|SAT) (JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) \\d{1,2}",
+    "[A-Z][a-z]{2} \\d{1,2}(–\\d{1,2})?(, \\d{4})?",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\d+/\\d+"
+  ],
+  "end_hold": 500
+}
