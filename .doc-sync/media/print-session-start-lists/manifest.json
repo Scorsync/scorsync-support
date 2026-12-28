@@ -2,6 +2,57 @@
   "slug": "print-session-start-lists",
   "history": [
     {
+      "version": "v202612241407",
+      "reason": "reshoot: audit header drift; PDF did not open (REEL_CHROME), Start lists c4=0",
+      "recorded_at": "2026-12-24T14:08:14Z",
+      "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612241407/print-session-start-lists.mp4",
+      "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612241407/poster.jpg",
+      "captions": null,
+      "width": 1280,
+      "height": 800,
+      "seconds": 8.552,
+      "bytes": 526393,
+      "sha256": "de66e38dd8d0c290f1e3fa089f8f2acb684c67d90a711ad5bffb4bbd099a182d",
+      "app": {
+        "repo": "Scorsync/scorsync",
+        "ref": "production",
+        "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
+        "version": "v1.1.46",
+        "base_url": "https://media-sync.test",
+        "seed": "php artisan demo:reset --stage=build",
+        "database": "scorsync_wt_media_sync_64bf11d7"
+      },
+      "reel": {
+        "repo": "Scorsync/reel",
+        "sha": "4015665cce6d598923c16aef23ce13341506a232",
+        "video": "support-print-session-start-lists",
+        "render": "2026-12-24T14-07-54-186Z-1280x800.mp4"
+      },
+      "docs_base_sha": "2ba16140e2f0b237c72a2f378d205b8dba24cb44",
+      "capture": {
+        "browser": "chromium 159.0.8154.113",
+        "playwright": "1.63.0",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scale": 1,
+        "frames": 33,
+        "checkpoints": [
+          "print-menu",
+          "by-session",
+          "pdf"
+        ],
+        "recorded_seconds": 8.79
+      },
+      "tools": {
+        "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+        "node": "v24.24.0",
+        "php": "8.4.22"
+      },
+      "audit": "s3://scorsync-support-media/support/print-session-start-lists/v202612241407/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    },
+    {
       "version": "v202612201024",
       "reason": "new",
       "recorded_at": "2026-12-20T10:24:59Z",
@@ -57,33 +108,33 @@
   "page": "src/content/docs/host/before-meet-day/print-start-lists.mdx",
   "anchor": "## Print a session's start lists",
   "current": {
-    "version": "v202612241407",
-    "reason": "reshoot: audit header drift; PDF did not open (REEL_CHROME), Start lists c4=0",
-    "recorded_at": "2026-12-24T14:08:14Z",
-    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612241407/print-session-start-lists.mp4",
-    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612241407/poster.jpg",
+    "version": "v202612281330",
+    "reason": "drift: print menu copy now says '1 session' (was '1 sessions')",
+    "recorded_at": "2026-12-28T13:31:09Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612281330/print-session-start-lists.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/print-session-start-lists/v202612281330/poster.jpg",
     "captions": null,
     "width": 1280,
     "height": 800,
-    "seconds": 8.552,
-    "bytes": 526393,
-    "sha256": "de66e38dd8d0c290f1e3fa089f8f2acb684c67d90a711ad5bffb4bbd099a182d",
+    "seconds": 8.424,
+    "bytes": 542226,
+    "sha256": "afa4ad83f03a16ad3a9959e889cc15dbffc59a06dac6ad76f5369b1df9f61939",
     "app": {
       "repo": "Scorsync/scorsync",
       "ref": "production",
-      "sha": "66c87139a062e63c8373514c5a24ac2b08244b70",
-      "version": "v1.1.46",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
       "base_url": "https://media-sync.test",
       "seed": "php artisan demo:reset --stage=build",
       "database": "scorsync_wt_media_sync_64bf11d7"
     },
     "reel": {
       "repo": "Scorsync/reel",
-      "sha": "4015665cce6d598923c16aef23ce13341506a232",
+      "sha": "92440cf4d401dda9d6b8819c3b7370d2fa26509b",
       "video": "support-print-session-start-lists",
-      "render": "2026-12-24T14-07-54-186Z-1280x800.mp4"
+      "render": "2026-12-28T13-30-48-822Z-1280x800.mp4"
     },
-    "docs_base_sha": "2ba16140e2f0b237c72a2f378d205b8dba24cb44",
+    "docs_base_sha": "e38d552f5bfaffd185756f6313ddddd8c34f0a31",
     "capture": {
       "browser": "chromium 159.0.8154.113",
       "playwright": "1.63.0",
@@ -92,19 +143,19 @@
         "height": 800
       },
       "scale": 1,
-      "frames": 33,
+      "frames": 35,
       "checkpoints": [
         "print-menu",
         "by-session",
         "pdf"
       ],
-      "recorded_seconds": 8.79
+      "recorded_seconds": 8.66
     },
     "tools": {
       "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
       "node": "v24.24.0",
       "php": "8.4.22"
     },
-    "audit": "s3://scorsync-support-media/support/print-session-start-lists/v202612241407/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+    "audit": "s3://scorsync-support-media/support/print-session-start-lists/v202612281330/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
   }
 }
