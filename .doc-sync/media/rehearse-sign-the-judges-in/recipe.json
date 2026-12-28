@@ -1,0 +1,180 @@
+{
+  "slug": "rehearse-sign-the-judges-in",
+  "kind": "walkthrough",
+  "title": "Sign the judges in for a rehearsal",
+  "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
+  "anchor": "## Sign the judges in",
+  "seed_stage": "build",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour-offer'], [data-testid='host-tour'], [data-checklist-offer], .fi-no, .sc-toast, .sc-tooltip, [popover=hint], .sc-help-card { display: none !important; } [data-testid='meet-clock']{visibility:hidden !important} [wire\\:loading\\.delay]{display:none !important} .sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important} .sc-btn{-webkit-text-fill-color:currentColor !important} .sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    {
+      "goto": "/dev-login/admin"
+    },
+    {
+      "goto": "/admin/meet-picker"
+    },
+    {
+      "click": "role=button[name='Scorsync Demo Invitational' s]"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Close checklist']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Not now']",
+      "optional": true
+    },
+    {
+      "click": "role=button[name='Got it']",
+      "optional": true
+    },
+    {
+      "click": "role=navigation[name='Command Center'] >> role=link[name='Start check']"
+    },
+    {
+      "click": "role=button[name='Start rehearsal']"
+    },
+    {
+      "click": "role=button[name='Start rehearsal']"
+    },
+    {
+      "wait": "[data-testid='rehearsal-banner']"
+    },
+    {
+      "goto": "/meet-control/run"
+    },
+    {
+      "click": "role=button[name='Warm-up timers'][expanded=true]",
+      "optional": true
+    },
+    {
+      "pause": 800
+    }
+  ],
+  "steps": [
+    {
+      "wait": "role=navigation[name='Command Center'] >> role=link[name='Stations']",
+      "caption": "In Command Center, select Stations on the left.",
+      "zoom": 1.5,
+      "hold": 1900,
+      "checkpoint": "start"
+    },
+    {
+      "click": "role=navigation[name='Command Center'] >> role=link[name='Stations']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "role=link[name='Sign in someone'] >> nth=0",
+      "hold": 0,
+      "checkpoint": "stations"
+    },
+    {
+      "wait": "role=link[name='Sign in someone'] >> nth=0",
+      "caption": "On the Judge panels card, select Sign in someone.",
+      "zoom": 1.4,
+      "hold": 1900
+    },
+    {
+      "click": "role=link[name='Sign in someone'] >> nth=0",
+      "zoom": 1.2,
+      "hold": 0
+    },
+    {
+      "wait": "role=searchbox[name='Judge name, seat code or station']",
+      "hold": 0,
+      "caption": "Type the judge's name, then select the judge in the list."
+    },
+    {
+      "waitHidden": ".sc-skeleton >> nth=0",
+      "hold": 0,
+      "checkpoint": "desk"
+    },
+    {
+      "type": "role=searchbox[name='Judge name, seat code or station']",
+      "text": "Leora",
+      "zoom": 1.3,
+      "hold": 1500
+    },
+    {
+      "hover": "role=dialog >> text=Leora Slocum",
+      "zoom": 1.3,
+      "hold": 600
+    },
+    {
+      "click": "role=dialog >> text=Leora Slocum",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=sign-in-code]",
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid=sign-in-code]",
+      "caption": "Read the judge the address and the six-digit code.",
+      "zoom": 1.3,
+      "hold": 3900,
+      "checkpoint": "code"
+    },
+    {
+      "eval": "(async()=>{window.name=document.querySelector('[data-testid=sign-in-code]').innerText.replace(/\\D/g,''); const t=decodeURIComponent(document.cookie.match(/XSRF-TOKEN=([^;]+)/)[1]); await fetch('/logout',{method:'POST',headers:{'X-XSRF-TOKEN':t,'Accept':'text/html'},credentials:'include'});})()",
+      "hold": 0
+    },
+    {
+      "goto": "/go",
+      "caption": "On the tablet, open the address, type the code under Sign-in code, then select Sign in.",
+      "hold": 800,
+      "checkpoint": "go"
+    },
+    {
+      "click": "role=textbox[name='Sign-in code']",
+      "zoom": 1.3,
+      "hold": 500
+    },
+    {
+      "eval": "(async()=>{const i=document.querySelector('input[name=code]')||document.activeElement; for(const ch of window.name){i.value+=ch; i.dispatchEvent(new Event('input',{bubbles:true})); await new Promise(r=>setTimeout(r,150));}})()",
+      "hold": 500
+    },
+    {
+      "click": "role=button[name='Sign in']",
+      "zoom": 1.3,
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid='rehearsal-banner']",
+      "hold": 0
+    },
+    {
+      "wait": "[data-testid='rehearsal-banner'] svg >> nth=0",
+      "caption": "The Dashboard opens. The Rehearsal bar shows at the top.",
+      "zoom": 1.5,
+      "hold": 4300,
+      "checkpoint": "signed-in"
+    }
+  ],
+  "mask": [
+    "[data-testid=sign-in-code]",
+    "text=/\\d+ devices? connected/",
+    "[data-testid=sign-in-code-qr]",
+    "[data-testid=sign-in-code-fallback]",
+    "input[name=code]"
+  ],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "\\d{3} ?\\d{3}",
+    "\\b\\d{5}\\b",
+    "Code( \\d){6}",
+    "\\d+ devices? connected",
+    "[A-Z][a-z]{2} \\d{1,2}\\b",
+    "\\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun),",
+    "\\d+ (seconds?|minutes?|hours?) ago",
+    "\\b(Up next|Not started|On deck|In progress)\\b"
+  ],
+  "end_hold": 300
+}

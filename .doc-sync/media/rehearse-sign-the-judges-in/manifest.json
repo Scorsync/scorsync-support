@@ -1,0 +1,62 @@
+{
+  "slug": "rehearse-sign-the-judges-in",
+  "history": [],
+  "kind": "walkthrough",
+  "title": "Sign the judges in for a rehearsal",
+  "page": "src/content/docs/host/before-meet-day/rehearse.mdx",
+  "anchor": "## Sign the judges in",
+  "current": {
+    "version": "v202612281034",
+    "reason": "new",
+    "recorded_at": "2026-12-28T10:36:28Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/rehearse-sign-the-judges-in/v202612281034/rehearse-sign-the-judges-in.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/rehearse-sign-the-judges-in/v202612281034/poster.jpg",
+    "captions": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/rehearse-sign-the-judges-in/v202612281034/captions.vtt",
+    "width": 1280,
+    "height": 800,
+    "seconds": 32.758,
+    "bytes": 2055725,
+    "sha256": "0d8c03cc307d8efb052307464ffe7ed90bc85f52d57a944c5a2a54b0fa731117",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=build",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-rehearse-sign-the-judges-in",
+      "render": "2026-12-28T10-35-27-327Z-1280x800.mp4"
+    },
+    "docs_base_sha": "262613f647b0aaaafe03f32224e08d0a2969e729",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 182,
+      "checkpoints": [
+        "start",
+        "stations",
+        "desk",
+        "code",
+        "go",
+        "signed-in"
+      ],
+      "recorded_seconds": 30.77
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/rehearse-sign-the-judges-in/v202612281034/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
