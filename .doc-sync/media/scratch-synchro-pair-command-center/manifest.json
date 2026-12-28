@@ -1,0 +1,62 @@
+{
+  "slug": "scratch-synchro-pair-command-center",
+  "history": [],
+  "kind": "clip",
+  "title": "Scratch a synchro pair from Command Center",
+  "page": "src/content/docs/host/meet-day-changes/scratch-an-athlete.mdx",
+  "anchor": "## Scratch a synchro pair",
+  "current": {
+    "version": "v202612281046",
+    "reason": "new",
+    "recorded_at": "2026-12-28T10:59:54Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-synchro-pair-command-center/v202612281046/scratch-synchro-pair-command-center.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/scratch-synchro-pair-command-center/v202612281046/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 19.025,
+    "bytes": 1404785,
+    "sha256": "ee42f2f677fa02e1b8aee2b013f3b4deeb81767a693cf6431b7a0abbcf599df6",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "0d08ca0a9817f46a56a98b13a8c511f6f93a4f58",
+      "video": "support-scratch-synchro-pair-command-center",
+      "render": "2026-12-28T10-58-58-154Z-1280x800.mp4"
+    },
+    "docs_base_sha": "262613f647b0aaaafe03f32224e08d0a2969e729",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 467,
+      "checkpoints": [
+        "run-screen",
+        "search-open",
+        "athlete-page",
+        "changes-drawer",
+        "scratch-sheet",
+        "scratched"
+      ],
+      "recorded_seconds": 21.34
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/scratch-synchro-pair-command-center/v202612281046/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
