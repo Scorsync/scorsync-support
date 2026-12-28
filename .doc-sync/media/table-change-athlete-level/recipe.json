@@ -1,0 +1,41 @@
+{
+  "slug": "table-change-athlete-level",
+  "kind": "clip",
+  "title": "Change an athlete's level from the start list",
+  "page": "src/content/docs/scoring-table/run-the-table.mdx",
+  "anchor": "## Change an athlete's level",
+  "seed_stage": "run",
+  "viewport": "1280x800",
+  "scale": 2,
+  "style": "#herd-ai-host{display:none !important;clip-path:inset(50%) !important;content-visibility:hidden !important} [data-testid='host-tour']{display:none !important} .sc-tooltip,[popover=hint]{display:none !important} [wire\\:loading\\.delay]{display:none !important}.sc-spinner,.fi-loading-indicator,.sc-skeleton{visibility:hidden !important}.sc-btn{-webkit-text-fill-color:currentColor !important}.sc-btn--busy > *{visibility:visible !important}",
+  "setup": [
+    { "goto": "/dev-login/data_entry" },
+    { "goto": "{{state:data_entry.start_list_url}}" },
+    { "wait": "role=button[name='Reorder' s]" },
+    { "hover": "role=heading[level=1]" }
+  ],
+  "steps": [
+    { "pause": 300, "checkpoint": "start-list" },
+    { "hover": "role=row[name*='Kit Lowe'] >> role=cell >> nth=1", "zoom": 1.2, "hold": 400 },
+    { "click": "role=button[name='Actions for Kit Lowe']", "zoom": 1, "hold": 0 },
+    { "wait": "role=menu[name='Actions for Kit Lowe'] >> text=Change level", "hold": 0 },
+    { "wait": "role=menu[name='Actions for Kit Lowe'] >> text=Change level", "zoom": 1.3, "hold": 400, "checkpoint": "row-menu" },
+    { "click": "role=menu[name='Actions for Kit Lowe'] >> text=Change level", "zoom": 1.2, "hold": 0 },
+    { "wait": "[data-testid=entry-fix-level]", "hold": 0 },
+    { "wait": "[data-testid=entry-fix-level]", "zoom": 1.25, "hold": 300, "checkpoint": "level-sheet" },
+    { "select": "[data-testid=entry-fix-level]", "value": "Level 10", "zoom": 1.25, "hold": 100 },
+    { "hover": "[data-testid=entry-fix-level]", "zoom": 1.3, "hold": 600, "checkpoint": "level-picked" },
+    { "click": "role=button[name='Save level']", "zoom": 1.2, "hold": 0 },
+    { "waitHidden": "[data-testid=entry-fix-sheet] >> visible=true", "hold": 0 },
+    { "wait": ".fi-no >> text=/moved to .* for this event/", "hold": 0 },
+    { "wait": ".fi-no >> text=/moved to .* for this event/", "zoom": 1.6, "hold": 1700, "checkpoint": "level-saved" }
+  ],
+  "mask": [],
+  "text_mask": [
+    "\\d{1,2}:\\d{2}(:\\d{2})?( ?[AP]M)?",
+    "(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?",
+    "[A-Z][a-z]{2},? \\d{1,2}\\b",
+    "\\d+ (seconds?|minutes?|hours?|days?) ago"
+  ],
+  "end_hold": 300
+}

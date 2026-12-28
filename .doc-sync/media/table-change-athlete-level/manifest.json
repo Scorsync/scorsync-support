@@ -1,0 +1,61 @@
+{
+  "slug": "table-change-athlete-level",
+  "history": [],
+  "kind": "clip",
+  "title": "Change an athlete's level from the start list",
+  "page": "src/content/docs/scoring-table/run-the-table.mdx",
+  "anchor": "## Change an athlete's level",
+  "current": {
+    "version": "v202612281424",
+    "reason": "new",
+    "recorded_at": "2026-12-28T14:27:03Z",
+    "url": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/table-change-athlete-level/v202612281424/table-change-athlete-level.mp4",
+    "poster": "https://scorsync-support-media.sfo3.cdn.digitaloceanspaces.com/support/table-change-athlete-level/v202612281424/poster.jpg",
+    "captions": null,
+    "width": 1280,
+    "height": 800,
+    "seconds": 14.071,
+    "bytes": 716392,
+    "sha256": "1b6798b66729083df61a4d8fe882d6f80ccd39bd02c482851026700361a0019f",
+    "app": {
+      "repo": "Scorsync/scorsync",
+      "ref": "production",
+      "sha": "7868caaeac8a3f00734e4d645c7a3490930fc864",
+      "version": "v1.1.52",
+      "base_url": "https://media-sync.test",
+      "seed": "php artisan demo:reset --stage=run",
+      "database": "scorsync_wt_media_sync_64bf11d7"
+    },
+    "reel": {
+      "repo": "Scorsync/reel",
+      "sha": "92440cf4d401dda9d6b8819c3b7370d2fa26509b",
+      "video": "support-table-change-athlete-level",
+      "render": "2026-12-28T14-26-40-968Z-1280x800.mp4"
+    },
+    "docs_base_sha": "91c48a6fae39f25e6a6cab08a84b903531024f95",
+    "capture": {
+      "browser": "chromium 153.0.8010.12",
+      "playwright": "1.63.0",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "scale": 2,
+      "frames": 77,
+      "checkpoints": [
+        "start-list",
+        "row-menu",
+        "level-sheet",
+        "level-picked",
+        "level-saved"
+      ],
+      "recorded_seconds": 14.07
+    },
+    "tools": {
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "node": "v24.24.0",
+      "php": "8.4.22"
+    },
+    "audit": "s3://scorsync-support-media/support/table-change-athlete-level/v202612281424/audit/ (private: recipe.resolved.json, capture/capture.json, capture/checkpoints/*)"
+  }
+}
